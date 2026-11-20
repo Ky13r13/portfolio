@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Biomimetic</title>
+
+  <style>
+    body {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 24px;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      color: #192039;
+      background: white;
+    }
+
+    a {
+      color: #4338ca;
+      text-underline-offset: 4px;
+    }
+
+    h1 {
+      line-height: 1.2;
+      margin: 32px 0 16px;
+    }
+
+    .project-meta,
+    figcaption {
+      color: #60677d;
+      font-size: 0.9rem;
+    }
+
+    section {
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid #e1e4ef;
+    }
+
+    figure {
+      margin: 24px 0;
+    }
+
+    figure img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    figcaption {
+      margin-top: 8px;
+    }
+
+    .note {
+      margin-top: 36px;
+      padding-left: 16px;
+      border-left: 2px solid #4338ca;
+      color: #60677d;
+      font-size: 0.9rem;
+    }
+    .requirements-scroll {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.requirements-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.requirements-table caption {
+  text-align: left;
+  color: #60677d;
+  margin-bottom: 12px;
+}
+
+.requirements-table th,
+.requirements-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e1e4ef;
+  vertical-align: top;
+}
+
+.requirements-table thead {
+  background: #f3f3fc;
+  color: #010588;
+}
+
+.idea-figure {
+  margin: 24px 0;
+}
+
+.idea-figure img {
+  display: block;
+  max-width: 50%;
+  height: auto;
+  width: 200;
+  height: 250;
+}
+
+.requirement-figure figcaption {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #60677d;
+}
+  </style>
+</head>
+
+<body>
+  <nav aria-label="Back navigation">
+    <a href="../index.html3#work-projects">
+      &larr; Back to work-related projects
+    </a>
+  </nav>
+
+  <main>
+    <h1>Biomimetic Anuerysm Test Chamber &amp; Materials Research | SDSU Senior Design Project</h1>
+
+    <p class="project-meta">
+      Research · Solidworks · Hydrogels · Silicon · Biocompatibility
+    </p>
+
+  <section id="requirements" aria-labelledby="requirements-title">
+  <h2 id="requirements-title">Design Brief &amp; Requirements</h2>
+
+  <h3>Problem</h3>
+  <p>
+    Cerebral aneurysm geometry and mechanical behavior vary between
+    patients. Direct physical investigation in patients is invasive
+    and difficult, creating a need for accessible laboratory models
+    that support controlled, repeatable experiments.
+  </p>
+
+  <h3>Objective</h3>
+  <p>
+    Design a controlled physical model of a cerebral aneurysm that
+    represents vascular geometry and the mechanical properties of
+    the vessel wall and surrounding tissue. The system is intended
+    to support mechanical studies, medical-device testing, and
+    patient-specific research.
+  </p>
+
+  <h3>Required Design Targets</h3>
+
+  <div class="requirements-scroll">
+    <table class="requirements-table">
+      <caption>
+        Project specifications supplied at the start of development.
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">ID</th>
+          <th scope="col">Requirement</th>
+          <th scope="col">Specified target</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>R1</td>
+          <td>Optical access</td>
+          <td>
+            Transparent acrylic (plexiglass) enclosure providing
+            visual access to the aneurysm model.
+          </td>
+        </tr>
+        <tr>
+          <td>R2</td>
+          <td>Surrounding tissue mimic</td>
+          <td>
+            Non-toxic hydrogel with a Young’s modulus
+            of 1–3 kPa.
+          </td>
+        </tr>
+        <tr>
+          <td>R3</td>
+          <td>Arterial wall mimic</td>
+          <td>
+            Silicone with a Young’s modulus of 50–1,000 kPa.
+          </td>
+        </tr>
+        <tr>
+          <td>R4</td>
+          <td>Parent vessel size</td>
+          <td>Diameter no greater than 30 mm.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">
+    These values are project design specifications, not independently
+    verified physiological properties or demonstrated prototype results.
+    Validation results are presented separately.
+  </p>
+  <h3>Design Criteria</h3>
+  <ul>
+    <li>
+      Target an overall system cost of $1,000–$2,000 and minimize
+      per-unit cost for additional model systems.
+    </li>
+    <li>
+      Scale the parent vessel diameter proportionally to the
+      aneurysm geometry.
+    </li>
+    <li>
+      Follow the supplied reference geometry.
+    </li>
+    <li>
+      Provide an assembly manual supporting repeatable construction.
+    </li>
+    <li>
+      Maximize modularity to simplify assembly and component replacement.
+    </li>
+  </ul>
+
+  <h3>Optional Capabilities &amp; Future Compatibility</h3>
+  <ul>
+    <li>
+      Pressure and/or flow sensing at the aneurysm inlet.
+    </li>
+    <li>
+      Connection to a pump-driven flow loop with adjustable pressure,
+      pulsatility, and flow rate, targeting a Reynolds number
+      comparable to the intended physiological condition.
+    </li>
+    <li>
+      Accommodation of flow-diverting or flow-disrupting medical devices.
+    </li>
+    <li>
+      Consideration of compatibility with cell culture.
+    </li>
+  </ul>
+
+  <h3>Reference Geometry</h3>
+  <p>
+    The supplied diagram defined the initial idea for the design.
+  </p>
+
+  <!-- Uncomment after adding the approved reference diagram. -->
+  
+  <figure class="idea-figure">
+    <img
+      src="../assets/bio-mim/drawingidea.png"
+      alt="Reference diagram showing the specified aneurysm and parent vessel geometry"
+      loading="lazy">
+    <figcaption>
+      Project reference drawing
+    </figcaption>
+  </figure>
+  
+
+
+</section>
+
+    <section>
+      <h2>Why</h2>
+      <p>
+        A professor at SDSU required a test setup for their research in cerebral anuerysms. The purpose of this test chamber is to provide an interface for the testing of different silicon aneurysm models within a biomimetic environment consisting of varying mixtures of agarose and gelatin. Cerebral arterial aneurysms are unique to each individual and depend on biology and blood pressure, while aneurysm formation and rupture are not fully understood. A physical study of a cerebral aneurysm in a patient is invasive, inaccessible, and difficult for research.
+
+
+      </p>
+      <p>Arterial aneurysms are life-threatening vascular conditions whose progression is governed by complex biomechanical interactions between vessel walls, patient health, surrounding tissue, and hemodynamic forces. Existing aneurysm research is insufficient when attempting to further understand this disease due to the aneurysm being highly patient specific. The goal was to design a physiologically accurate physical model that simultaneously mimics aneurysm geometry, wall compliance, tissue environment, and flow conditions. The absence of such a system limits both fundamental biomechanical research and pre-clinical medical device evaluation.
+This engineering project will be a biomimetic aneurysm model system composed of three integrated subsystems: a brain tissue hydrogel, a silicone aneurysm phantom, and a sealed acrylic containment chamber. The design objective was to replicate the mechanical and geometric conditions of cerebral aneurysms in a controlled, optically clear, and cell-compatible environment.
+	The hydrogel represents the surrounding brain tissue. It must be soft enough to approximate brain tissue, optically clear enough to view the aneurysm phantom, and stable enough to hold the silicone vessel in place during testing. The target Young’s modulus is 1–10 kPa. Additionally, it should be tunable to adjust the physical properties during testing to better replicate physiological conditions. Our team investigated multi-part mixtures in order to have the greatest amount of control over the mechanical properties of the hydrogel. Originally, the research was leading towards the use of a cross-linking agent in the mixture. Hydrogels intended for biomedical purposes can also be synthesized in phosphate buffered saline (PBS) instead of water. This ensures a physiological pH and ion balance in the gel, better suiting it for cell culture. Because synthesizing a hydrogel in PBS can also lead to reduced optical clarity, both conditions can be tested. 
+The silicone aneurysm phantom is the flexible vessel that fluid will flow through. It is shaped like a simplified fusiform cerebral aneurysm and is embedded inside the hydrogel. As the primary test section, this component must accurately replicate the complex geometry and physiological elasticity of in vivo aneurysms The aneurysm is going to be made of Sorta Clear 40 Silicone. The model is intended to replicate an idealized model of in vivo cerebral aneurysms.The geometric parameters for this design are strictly derived from published clinical studies of unruptured intradural fusiform aneurysms. We have established a parent vessel diameter between 3.0 and 5.0 mm to align with typical middle cerebral artery dimensions, while the maximum outer diameter is specified between 8.7 and 13.4 mm. These dimensions are strategically significant as clinical data identifies that fusiform aneurysms exceeding a 7 mm threshold are at a significantly higher risk for continuous expansion and rupture. The geometry is generated in SolidWorks using a revolved spline profile. This specific CAD implementation facilitates a continuous, tapered transition rather than a necked saccular body, which is critical for preventing artificial flow separation at the inlet. Furthermore, the targeted phantom wall thickness of 0.35 to 0.55 mm is based on 7T MRI data that records a mean thickness of 0.49 mm for large intracranial aneurysms. This thickness provides the necessary structural integrity to support the through-wall tank connections and the hydraulic pressure from the Kamoer DIP1500 pump while maintaining the mechanical compliance required for realistic pulsatile flow analysis. 
+</p>
+    </section>
+
+    <section>
+      <h2>How</h2>
+      <p>
+       
+      </p>
+
+    </section>
+
+    <section>
+      <h2>Results</h2>
+      <p>
+Takeaways
+Running a SolidWorks linear buckling analysis teaches you to spot the lowest critical mode and adjust geometry before prototyping.
+
+
+Learning mesh refinement near fillets and supports ensures accurate stress distribution and reliable safety margins.
+
+
+Challenges
+Defining realistic boundary conditions and constraints dramatically changes buckling loads and requires careful judgment.
+
+
+Balancing mesh density for convergence without exploding solve time tested patience and forced efficient modeling.
+
+
+Designing manufacturable parts that meet project requirements is a skill I had to learn and work closely with manufacturing to develop. 
+
+      </p>
+    </section>
+
+    <section>
+      <h2>Project images</h2>
+
+      <!--
+        Uncomment after adding an approved image at:
+        assets/projects/rate-table/setup.jpg
+      -->
+
+      <!--
+      <figure>
+        <a href="../assets/projects/fin-spar/setup.jpg">
+          <img
+            src="../assets/projects/fin-spar/setup.jpg"
+            alt="Rate table test setup with the controller and fixture"
+            loading="lazy">
+        </a>
+
+        <figcaption>
+          Describe the approved setup and what the image demonstrates.
+          Click to view the full image.
+        </figcaption>
+      </figure>
+      -->
+    </section>
+
+    <p class="note">
+      Proprietary implementation: source code, command strings,
+      network settings, and internal test procedures are not published.
+    </p>
+  </main>
+</body>
+</html>
