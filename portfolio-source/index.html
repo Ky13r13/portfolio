@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kyler Bock — mechanical engineering, fabrication, programming, and analysis.">
+  <title>Kyler Bock | Mechanical Engineer</title>
+  <style>
+    /* EDIT: change the accent color here to personalize the site. */
+    :root { --paper:#f8f7f3; --ink:#202d30; --muted:#566568; --accent:#176454; --line:#d7ded9; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Arial,Helvetica,sans-serif; line-height:1.65; }
+    a { color:var(--accent); text-underline-offset:5px; }
+    a:focus-visible,summary:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }
+    .wrap { width:min(1080px,90%); margin:auto; }
+    .skip { position:absolute; top:-100px; background:white; padding:12px; }
+    .skip:focus { top:10px; }
+    header { border-bottom:1px solid var(--line); }
+    header .wrap { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:23px 0; }
+    .brand { font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-.5px; }
+    nav { display:flex; flex-wrap:wrap; gap:24px; font-size:.9rem; }
+    nav a { color:var(--ink); text-decoration:none; }
+    nav a:hover { text-decoration:underline; }
+    .hero { padding:95px 0 75px; max-width:850px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:2px; font-size:.75rem; font-weight:700; }
+    h1 { font-size:clamp(2.7rem,6.5vw,5rem); line-height:1.08; letter-spacing:-2.5px; margin:20px 0 25px; font-weight:600; }
+    .intro { max-width:620px; color:var(--muted); font-size:1.15rem; }
+    .button { display:inline-block; background:var(--accent); color:white; padding:11px 22px; margin-top:18px; border-radius:4px; text-decoration:none; font-size:.9rem; }
+    .button:hover { background:#104c40; }
+    section { padding:50px 0; border-top:1px solid var(--line); scroll-margin-top:20px; }
+    h2 { font-size:1.85rem; font-weight:600; letter-spacing:-.7px; margin:0 0 10px; }
+    .section-intro { color:var(--muted); margin:0 0 30px; max-width:630px; }
+    .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
+    article { background:white; border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+    .placeholder { min-height:175px; display:flex; align-items:center; justify-content:center; background:#edf1ec; border-bottom:1px solid var(--line); color:var(--muted); font-size:.82rem; }
+    .placeholder.code { background:#eaf0f2; }
+    .placeholder.analysis { background:#f2eee5; }
+    .project-image { width:100%; aspect-ratio:16/10; object-fit:cover; display:block; }
+    .card-body { padding:23px; }
+    .tag { font-size:.7rem; text-transform:uppercase; letter-spacing:1.2px; color:var(--accent); font-weight:700; }
+    h3 { font-size:1.18rem; line-height:1.35; margin:10px 0; }
+    article p { color:var(--muted); font-size:.9rem; }
+    details { border-top:1px solid var(--line); margin-top:20px; padding-top:12px; font-size:.86rem; }
+    summary { cursor:pointer; color:var(--accent); font-weight:600; }
+    .about-grid { display:grid; grid-template-columns:1fr 1.5fr; gap:60px; }
+    .about-grid p { margin-top:0; color:var(--muted); }
+    .skills { display:flex; flex-wrap:wrap; gap:9px; margin-top:22px; }
+    .skills span { border:1px solid var(--line); border-radius:4px; padding:5px 12px; font-size:.8rem; }
+    .contact-note { color:var(--muted); }
+    footer { padding:28px 0; border-top:1px solid var(--line); color:var(--muted); font-size:.8rem; }
+    @media(max-width:760px) { .grid,.about-grid { grid-template-columns:1fr; } .about-grid { gap:16px; } .hero { padding:60px 0; } .placeholder { min-height:155px; } header .wrap { flex-wrap:wrap; } nav { gap:20px; } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap">
+    <!-- EDIT: your name and navigation. -->
+    <a class="brand" href="#main">Kyler Bock<span aria-hidden="true" style="color:var(--accent)">.</span></a>
+    <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <main id="main" class="wrap">
+    <div class="hero">
+      <p class="eyebrow">Mechanical engineering · Portfolio</p>
+      <h1>Everything Relevent</h1>
+      <p class="intro">I'm Kyler, a mechanical engineer with interests spanning FILL IN.</p>
+      <a class="button" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+    </div>
+    <section id="about" aria-labelledby="about-title"><div class="about-grid">
+      <div><p class="eyebrow">About me</p><h2 id="about-title">Engineering across disciplines.</h2></div>
+      <div><p>I'm a mechanical engineer interested in both physical systems and the software used to study them. This portfolio brings together my mechanical projects, fabrication work, programming, and analysis.</p>
+      <!-- EDIT: add a short paragraph about your current role and approved accomplishments here. -->
+      <div class="skills" aria-label="Areas of interest"><span>CAD</span><span>3D printing</span><span>Mechanical design</span><span>Programming</span><span>Financial analysis</span></div></div>
+
+       <section id ="timeline">
+      <h2 id="timeline">Timeline</h2>
+      <li>SDSU Fall 2022-December 2026</li>
+      <li>Parker Aerospace SUmmer 2024</li>
+      <li>Tesla Fall 2025</li>
+      <li>Terran Orbital June 2023 - now (Intern-  mechanical engineer)</li>
+
+    <section>
+<h2>Work-Related Projects</h2>
+
+<article class="project-card">
+  <div class="project-label">Proprietary Implementation</div>
+
+  <div class="card-body">
+    <div class="tags">
+      <span class="tag">Python /</span>
+      <span class="tag">Test Automation /</span>
+      <span class="tag">  Network Communication</span>
+    </div>
+
+    <h3>Python Communication Interface for Rate Table Controller</h3>
+
+    <p>
+      Replaced reliance on external controller software by developing a Python
+      interface for a 1921BLX rate table controller. The interface allowed the
+      controller to be operated directly from automated test scripts.
+    </p>
+
+    <details>
+      <summary>Case study</summary>
+
+      <h4>Why</h4>
+      <p>
+        Manual operation and dependence on external software limited the
+        repeatability and scalability of testing. Reliance on external software was also a security concern. A programmable interface was
+        needed to integrate the rate table into larger automated test systems.
+      </p>
+
+      <h4>How</h4>
+      <p>
+        I configured the communication port and network address, established
+        communication with the controller, and implemented a Python class based
+        on the controller's documented text-command protocol. The interface
+        encoded movement commands, transmitted them over the network, and
+        monitored the controller's response character to verify communication.
+        Response messages were also decoded and exposed for troubleshooting and
+        debugging.
+      </p>
+
+      <h4>Results</h4>
+      <ul>
+        <li>Removed the need for external controller software during testing.</li>
+        <li>Enabled rate-table motion to be controlled through automated scripts.</li>
+        <li>Improved test repeatability and integration with other equipment.</li>
+        <li>Added communication feedback that simplified debugging and fault identification.</li>
+      </ul>
+
+      <p class="confidential-note">
+        <strong>Confidentiality:</strong> Specific command strings, source code, network
+        settings, and controller procedures are omitted because they are
+        proprietary.
+      </p>
+    </details>
+  </div>
+</article>
+      
+    </section>
+    <section id ="wip">
+      <h2 id="wip">WIP</h2>
+      <li>Skills</li>
+      <li>Resume</li>
+      <li>IMU Gimbal</li>
+
+    </section>
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <p class="section-intro">A place for the things I design, build, and investigate. Project write-ups are coming soon.</p>
+      <article class="project-card">
+  <div class="project-label">IMU Powered Servo Gimbal</div>
+
+  <div class="card-body">
+    <div class="tags">
+      <span class="tag">Python /</span>
+      <span class="tag">Controls/GNC /</span>
+      <span class="tag">Arduino</span>
+    </div>
+
+    <h3>IMU Gimbal</h3>
+
+    <p>
+      Gimbal driven by two servos and an (IMU MODULE).
+
+    </p>
+
+    <details>
+      <summary>Case study</summary>
+
+      <h4>Why</h4>
+      <p>
+        Wanted to continue my education in controls and give my portfolio another project as I was prepping to graduate.
+      </p>
+
+      <h4>How</h4>
+      <p>
+     detail
+      </p>
+
+      <h4>Results</h4>
+      <ul>
+        <li>learned</li>
+        <li>d</li>
+        <li>d</li>
+        <li>d</li>
+      </ul>
+
+   
+    </details>
+  </div>
+</article>
+      <div class="grid">
+        <!-- EDIT: replace each placeholder with a real project. Duplicate an article to add one.
+        Replace the placeholder div with: <img class="project-image" src="images/your-project.jpg" alt="Describe what the image shows"> -->
+        <article>
+          <div class="placeholder">Project photo coming soon</div>
+          <div class="card-body"><span class="tag">Signal Processing &amp; Electronics Design</span><h3>Gain and Distorion Guitar Pedal</h3>
+            <p>As a guitar player with way too many electrolytic capacitors and resistors sitting around (what engineer doesnt have too many of those), I wanted to look at creating my own guitar pedal. This is the first iteration!</p>
+            <details><summary>Outline</summary><p><strong>Problem:</strong> Need more grit out of my old 1992 guitar amp. </p><p><strong>Solution:</strong> I used an LM324 op amp to create a simple gain stage. Experimented with many resistor values, including a 1kOhm resistor which gave me a 101x gain - which was so loud the amp could not produce any real sound. Fun time. Added potentiometer for gain control over the op amp. Once that worked, added two clipping diodes for distortion. </p><p><strong>Validation:</strong> Functional tests: does it play? Some troubleshooting: only a clean guitar tone went through with no change -> check if op amp is creating gain -> DMM to see ref and in/out voltages -> change resistance if needed. No sound: check polarity of caps, simple change and easy to mess up. </p><p><strong>Next Steps:</strong>Want to experiment with more clipping diodes, as well as tone control. I know of some ICs that can create an 8bit pixelated sound, and want to explore those as well. Want to produce a full pedal end to end, make a pcb, enclosure, and "product."</p></details>
+          </div>
+        </article>
+        <article>
+          <div class="placeholder code">Demo image coming soon</div>
+          <div class="card-body"><span class="tag">Software &amp; tools</span><h3>Programming</h3>
+            <p>Project placeholder · Software that processes data, automates tasks, or makes a system easier to use.</p>
+            <details><summary>Case study outline</summary><p><strong>Problem:</strong> What task did the software solve?</p><p><strong>Implementation:</strong> What did I build, and why?</p><p><strong>Validation:</strong> What tests or examples demonstrate that it works?</p></details>
+          </div>
+        </article>
+        <article>
+          <div class="placeholder analysis">Analysis figure coming soon</div>
+          <div class="card-body"><span class="tag">Data &amp; finance</span><h3>Quantitative analysis</h3>
+            <p>Project placeholder · Investigations supported by data, clear assumptions, and reproducible methods.</p>
+            <details><summary>Case study outline</summary><p><strong>Question:</strong> What did I want to understand?</p><p><strong>Method:</strong> What data and assumptions did I use?</p><p><strong>Findings:</strong> What does the evidence support, and what are its limitations?</p></details>
+          </div>
+        </article>
+      </div>
+    </section>
+    
+          <section id ="skilz">
+      <h2 id="skilz">Skills</h2>
+      <li>Langs: Python, C++, Arduino, Javascript, HTML</li>
+      <li>OS: WIndows 10/11, Linux (Fedora KDE Plasma)</li>
+      <li>Sofware: Solidworks, Catia, Onshape, Altium</li>
+     
+
+    </section>
+    </div></section>
+    <section id="contact" aria-labelledby="contact-title">
+      <p class="eyebrow">Get in touch</p><h2 id="contact-title">Let's connect.</h2>
+      <p class="contact-note">Contact details and résumé coming soon.</p>
+      <!-- EDIT: remove the note above and uncomment these links after replacing all example values.
+      <p><a href="mailto:YOUR_EMAIL">Email me</a> · <a href="https://github.com/YOUR_USERNAME">GitHub</a> · <a href="https://www.linkedin.com/in/YOUR_PROFILE/">LinkedIn</a></p>
+      <p><a href="resume.pdf">Download my résumé (PDF)</a></p>
+      Place your real resume.pdf next to index.html before enabling its link.
+      -->
+    </section>
+  </main>
+  <footer><div class="wrap">Kyler Bock · Mechanical engineer</div></footer>
+</body>
+</html>
