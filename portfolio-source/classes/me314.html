@@ -3,128 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>ME 314 | Mechanical Component Design</title>
-
-  <style>
-    body {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 40px 24px;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.7;
-      color: #192039;
-      background: white;
-    }
-
-    a {
-      color: #4338ca;
-      text-underline-offset: 4px;
-    }
-
-    h1 {
-      margin-bottom: 12px;
-    }
-
-    section {
-      margin-top: 40px;
-      padding-top: 24px;
-      border-top: 1px solid #e1e4ef;
-    }
-
-    .pdf-viewer {
-      display: block;
-      width: 100%;
-      height: 75vh;
-      border: 1px solid #e1e4ef;
-    }
-
-    figure {
-      margin: 24px 0;
-    }
-
-    figure img {
-      display: block;
-      max-width: 100%;
-      height: auto;
-    }
-
-    figcaption {
-      margin-top: 8px;
-      font-size: 0.9rem;
-      color: #60677d;
-    }
-  </style>
+  <meta name="theme-color" content="#0d0d11">
+  <title>Mechanical component design · Kyler Bock</title>
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <script defer src="../assets/liquid/motion.js"></script>
 </head>
-
 <body>
-  <nav aria-label="Back navigation">
-    <a href="../index3.html">← Back to classes</a>
-  </nav>
+  <div class="liquid-field" aria-hidden="true">
+    <div class="flow-light"></div>
+    <div class="field-drop field-drop-near"></div>
+    <div class="field-drop field-drop-far"></div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
+    <nav aria-label="Main navigation"><a href="../index3.html#classes">Back to coursework</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
+  </div></header>
+  <main id="main" class="case-main">
+    <p class="label accent">ME 314 / Spring 2025</p>
+    <h1>Mechanical component design</h1>
+    <p class="case-lead">Two design reports that turn load and service requirements into component geometry, material selections, and documented safety factors.</p>
+    <div class="reading-layout">
+    <nav class="case-nav" aria-label="On this page"><a href="#suspension">Individual project · Torsion-bar suspension</a><a href="#gearbox">Team project · Accessory gearbox</a></nav>
+    <div class="case-body">
 
-  <main>
-    <h1>ME 314 | Mechanical Component Design</h1>
+    <section id="suspension"><h2>Individual project · Torsion-bar suspension</h2>
+<p>The conceptual design follows loads through the axle, torsion bar, spline, and bearing-support lug. The design distinguishes static checks at maximum load from fatigue checks for repeated service. MATLAB calculations support the component-by-component analysis and make it easier to revisit assumptions as the geometry changes.</p>
+<p>The axle design reports a factor of safety of 2.25. The appendices show the assumptions, loads, stress equations, and margins for the axle, shaft, spline, and support. These are calculated design results for the modeled loads.</p><p><a href="../assets/me314/ME_314_SPRING_2025_INDIVIDUAL_REPORT.pdf">Read the individual torsion-bar report (PDF)</a></p>
 
-    <p>
-      A report based class on the end to end of mechanical systems and components based on initial requirements
-    </p>
-
-    <section>
-      <h2>What I learned</h2>
-      <p>
-        Matlab, gear stress, FOS calculations.
-      </p>
-    </section>
-
-    <section>
-      <h2>Individual Report </h2>
-      <p>
-        Design of a torque bar suspension
-      </p>
-
-      <!-- Keep this link: embedded PDFs may not display on every device. -->
-      <p>
-        <a href="../assets/me314/ME_314_SPRING_2025_INDIVIDUAL_REPORT.pdf">
-          Open or download the report (PDF)
-        </a>
-      </p>
-
-      <iframe
-        class="pdf-viewer"
-        src="../assets/me314/ME_314_SPRING_2025_INDIVIDUAL_REPORT.pdf"
-        title="me 314 individual report">
-      </iframe>
-    </section>
-          <p>
-        <a href="../assets/me314/ME 314 GEARBOX FINAL DESIGN REPORT.pdf">
-          Open or download the report (PDF)
-        </a>
-      </p>
-
-      <iframe
-        class="pdf-viewer"
-        src="../assets/me314/ME 314 GEARBOX FINAL DESIGN REPORT.pdf"
-        title="me 314 individual report">
-      </iframe>
-    </section>
-
-    <section>
-      <h2>Experiment images</h2>
-
-      <figure>
-        <a href="../assets/optics/experiment.png">
-          <img
-            src="../assets/optics/experiment.png"
-            alt="Replace with a description of the experiment shown"
-            loading="lazy">
-        </a>
-
-        <figcaption>
-          Describe the setup, what this image demonstrates,
-          and any relevant result. Click to view the full image.
-        </figcaption>
+      <figure class="evidence-figure">
+        <a href="../assets/visuals/torsion-assembly.webp"><img src="../assets/visuals/torsion-assembly.webp" alt="Dimensioned torsion bar and torsion bar assembly drawing" loading="lazy" decoding="async"></a>
+        <figcaption>Individual report, Figure 9. The detailed shaft and assembly views relate the calculated component sizes to their physical interfaces.</figcaption>
       </figure>
-    </section>
+</section>
+    <section id="gearbox"><h2>Team project · Accessory gearbox</h2>
+<p>The team designed an accessory gearbox driven from an engine compressor shaft. The gearbox transmits power to downstream accessories while meeting packaging constraints and gear and shaft strength requirements. The final report documents load cases, gear tooth bending and contact checks, shaft fatigue, and bearing and housing integration.</p>
+<p>Contact and bending are distinct failure mechanisms. Tooth contact loads drive surface stress, while tooth-root stresses can drive fatigue cracking. The analysis uses different allowable values and safety checks for each mechanism.</p><p><a href="../assets/me314/ME 314 GEARBOX FINAL DESIGN REPORT.pdf">Read the team gearbox report (PDF)</a></p>
+
+      <figure class="evidence-figure">
+        <a href="../assets/visuals/gearbox-layout.webp"><img src="../assets/visuals/gearbox-layout.webp" alt="Isometric accessory gearbox and gear-center layout" loading="lazy" decoding="async"></a>
+        <figcaption>Team report, Figures 7–8. The assembly view shows the power path in three dimensions, while the drawing below locates the gear centers.</figcaption>
+      </figure>
+</section>
+    </div>
+    </div>
   </main>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>
 </body>
 </html>

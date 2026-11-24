@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d11">
+  <title>Gain &amp; distortion pedal · Kyler Bock</title>
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <script defer src="../assets/liquid/motion.js"></script>
+</head>
+<body>
+  <div class="liquid-field" aria-hidden="true">
+    <div class="flow-light"></div>
+    <div class="field-drop field-drop-near"></div>
+    <div class="field-drop field-drop-far"></div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
+    <nav aria-label="Main navigation"><a href="../index3.html#personal-projects">Back to projects</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
+  </div></header>
+  <main id="main" class="case-main">
+    <p class="label accent">Personal build / Analog audio</p>
+    <h1>Gain &amp; distortion pedal</h1>
+    <p class="case-lead">A first-pass guitar effect using an LM324 gain stage and diode clipping to explore how analog circuits alter a waveform.</p>
+    <div class="reading-layout">
+    <nav class="case-nav" aria-label="On this page"><a href="#circuit">Gain and clipping</a><a href="#debug">Bench debugging</a><a href="#result">First-iteration outcome</a></nav>
+    <div class="case-body">
+
+    <section id="circuit"><h2>Gain and clipping</h2>
+<p>I experimented with feedback resistor values and added a potentiometer to adjust gain. Increasing gain makes the signal larger at the gain stage output. The clipping diodes then limit larger excursions, reshaping the waveform and changing its harmonic content.</p>
+
+      <figure class="evidence-figure">
+        <a href="../assets/visuals/pedal-clipping.webp"><img src="../assets/visuals/pedal-clipping.webp" alt="Illustrated sinusoidal input and a clipped output" loading="lazy" decoding="async"></a>
+        <figcaption>Idealized waveforms. The flat peaks show where an amplitude limit reshapes the signal. The curves illustrate the circuit principle.</figcaption>
+      </figure>
+</section>
+    <section id="debug"><h2>Bench debugging</h2>
+<p>I used a multimeter to check the reference and signal voltages and traced problems with grounding and capacitor polarity. Excess gain could also drive the op-amp into saturation, so the circuit could produce distortion even when the diode stage was not the only source of clipping.</p>
+    </section>
+    <section id="result"><h2>First-iteration outcome</h2>
+<p>The prototype produced audible distortion and exposed the need for a more controllable gain range. A scope comparison at the input, op-amp output, and diode stage would make it possible to separate the two clipping mechanisms.</p>
+    </section>
+    </div>
+    </div>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>
+</body>
+</html>

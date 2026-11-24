@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d11">
+  <title>Two-axis IMU gimbal · Kyler Bock</title>
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <script defer src="../assets/liquid/motion.js"></script>
+</head>
+<body>
+  <div class="liquid-field" aria-hidden="true">
+    <div class="flow-light"></div>
+    <div class="field-drop field-drop-near"></div>
+    <div class="field-drop field-drop-far"></div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
+    <nav aria-label="Main navigation"><a href="../index3.html#personal-projects">Back to projects</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
+  </div></header>
+  <main id="main" class="case-main">
+    <p class="label accent">Personal build / Embedded controls</p>
+    <h1>Two-axis IMU gimbal</h1>
+    <p class="case-lead">A handheld bench rig that uses orientation feedback to keep a fixture level while the base moves in pitch and roll.</p>
+    <div class="reading-layout">
+    <nav class="case-nav" aria-label="On this page"><a href="#mechanical">Mechanical build</a><a href="#feedback">How the feedback loop works</a><a href="#debug">Telemetry and fault isolation</a><a href="#evidence">What the demo establishes</a></nav>
+    <div class="case-body">
+    <figure class="case-visual"><video controls playsinline preload="none" poster="../assets/showcase/gimbal.webp" aria-label="Two-axis stabilization bench demonstration"><source src="../assets/showcase/gimbal.mp4" type="video/mp4"></video><figcaption>Two-axis stabilization bench demonstration · <a href="../assets/showcase/gimbal.mp4">Open video</a></figcaption></figure>
+    <section id="mechanical"><h2>Mechanical build</h2>
+<p>Two small servos rotate the fixture about perpendicular axes. I printed adapters and mounts to position the servos, sensor, and electronics. The CAD folder contains OpenSCAD assembly and mount files alongside printable revisions. Separating the bracket geometry from the electronics let me change the mechanical layout while keeping the same test setup.</p>
+    </section>
+    <section id="feedback"><h2>How the feedback loop works</h2>
+<p>The ICM-20948 measures acceleration, angular rate, and magnetic field. An orientation estimate combines those measurements so the controller can act on pitch and roll angles. An earlier project description mentions Madgwick filtering. The supplied two-axis PID sketch uses Adafruit’s NXP fusion implementation, and a separate bench revision uses a different estimation path.</p>
+<p>The two-axis sketch establishes a reference orientation at startup, calculates pitch and roll errors independently, and updates the corresponding servo command. The proportional term responds to present error, the integral term accumulates persistent offset, and the derivative term responds to how quickly the error changes. Command limits keep the servo requests within the configured range.</p>
+
+      <figure class="evidence-figure">
+        <a href="../assets/visuals/gimbal-wiring.webp"><img src="../assets/visuals/gimbal-wiring.webp" alt="Electrical diagram from the gimbal project" loading="lazy" decoding="async"></a>
+        <figcaption>The project wiring drawing shows the controller and servo connections. It provides the hardware context for interpreting the feedback loop.</figcaption>
+      </figure>
+</section>
+    <section id="debug"><h2>Telemetry and fault isolation</h2>
+<p>The sketch prints estimated angles, PID corrections, and servo positions. Comparing those three values with actual fixture movement helped separate sensor faults from control tuning. I identified a faulty sensor after the displayed orientation and physical motion disagreed.</p>
+    <figure class="evidence-figure"><video controls playsinline preload="none" poster="../assets/visuals/gimbal-bench.webp" aria-label="Gimbal test recorded during debugging"><source src="../assets/visuals/gimbal-bench.mp4" type="video/mp4"></video><figcaption>Bench footage from the clip labeled “unstable.” Watch the fixture while the base moves, then compare its response with the demonstration above.</figcaption></figure>
+    </section>
+    <section id="evidence"><h2>What the demo establishes</h2>
+<p>The bench video shows the rig responding to manual movement. A quantitative evaluation would require an independent angle reference and repeatable inputs to measure settling time, residual angle error, and axis coupling.</p><div class="gallery"><figure class="case-visual"><a href="../assets/showcase/gimbal.webp"><img src="../assets/showcase/gimbal.webp" alt="Gimbal electronics and servo wiring" loading="lazy"></a><figcaption>Electronics and wiring on the bench.</figcaption></figure><figure class="case-visual"><a href="../assets/showcase/gimbal-mechanics.webp"><img src="../assets/showcase/gimbal-mechanics.webp" alt="Printed gimbal components and mount parts" loading="lazy"></a><figcaption>Printed components from the prototype iterations.</figcaption></figure></div>
+    </section>
+    </div>
+    </div>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>
+</body>
+</html>

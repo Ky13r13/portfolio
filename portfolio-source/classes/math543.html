@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d11">
+  <title>Numerical matrix analysis · Kyler Bock</title>
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <script defer src="../assets/liquid/motion.js"></script>
+</head>
+<body>
+  <div class="liquid-field" aria-hidden="true">
+    <div class="flow-light"></div>
+    <div class="field-drop field-drop-near"></div>
+    <div class="field-drop field-drop-far"></div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
+    <nav aria-label="Main navigation"><a href="../index3.html#classes">Back to coursework</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
+  </div></header>
+  <main id="main" class="case-main">
+    <p class="label accent">MATH 543 / Graduate numerical methods</p>
+    <h1>Numerical matrix analysis</h1>
+    <p class="case-lead">Computational experiments on conditioning, orthogonality, and the accuracy of eigenvalue algorithms.</p>
+    <div class="reading-layout">
+    <nav class="case-nav" aria-label="On this page"><a href="#conditioning">Conditioning and polynomial approximation</a><a href="#qr">Orthogonality and QR</a><a href="#eigen">Final project · Eigenvalue recovery</a></nav>
+    <div class="case-body">
+
+    <section id="conditioning"><h2>Conditioning and polynomial approximation</h2>
+<p>Conditioning describes how strongly a solution can change in response to a small input perturbation. The homework includes matrix conditioning versus polynomial degree and approximation error for Legendre polynomials. Those are separate questions. A polynomial may approximate the target well in principle while a particular representation yields coefficients that are sensitive to rounding or data error.</p><figure class="case-visual"><a href="../assets/showcase/math-conditioning.webp"><img src="../assets/showcase/math-conditioning.webp" alt="Matrix condition number plotted versus polynomial degree" loading="lazy"></a><figcaption>Conditioning experiment from the numerical analysis coursework.</figcaption></figure>
+    </section>
+    <section id="qr"><h2>Orthogonality and QR</h2>
+<p>The class experiments compare classical and modified Gram–Schmidt and inspect the resulting QR factors. Both aim to construct an orthogonal basis and an upper-triangular factor. In finite precision, the order of the projection operations matters, especially when columns are nearly dependent. Checking orthogonality and reconstruction separately helps show where numerical error enters.</p><p><a href="../assets/math543/hw_7.pdf">Read selected numerical analysis work (PDF)</a></p>
+    </section>
+    <section id="eigen"><h2>Final project · Eigenvalue recovery</h2>
+<p>The final constructs matrices with prescribed eigenvalues, then compares computed eigenvalues with known values. The algorithm uses orthogonal similarity transformations and shifted QR iteration. Inverse iteration estimates eigenvectors for selected eigenvalues, and the Rayleigh quotient provides a way to check the eigenvalue associated with each vector. A shift close to a true eigenvalue can make the inverse-iteration solve nearly singular, which the final report discusses.</p><p><a href="../assets/math543/M543_Final.pdf">Read the final project report (PDF)</a></p>
+    </section>
+    </div>
+    </div>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>
+</body>
+</html>

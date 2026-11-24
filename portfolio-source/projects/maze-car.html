@@ -3,135 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Autonomous maze solving car</title>
-
-  <style>
-    body {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 40px 24px;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.7;
-      color: #192039;
-      background: white;
-    }
-
-    a {
-      color: #4338ca;
-      text-underline-offset: 4px;
-    }
-
-    h1 {
-      line-height: 1.2;
-      margin: 32px 0 16px;
-    }
-
-    .project-meta,
-    figcaption {
-      color: #60677d;
-      font-size: 0.9rem;
-    }
-
-    section {
-      margin-top: 36px;
-      padding-top: 24px;
-      border-top: 1px solid #e1e4ef;
-    }
-
-    figure {
-      margin: 24px 0;
-    }
-
-    figure img {
-      display: block;
-      max-width: 100%;
-      height: auto;
-    }
-
-    figcaption {
-      margin-top: 8px;
-    }
-
-    .note {
-      margin-top: 36px;
-      padding-left: 16px;
-      border-left: 2px solid #4338ca;
-      color: #60677d;
-      font-size: 0.9rem;
-    }
-  </style>
+  <meta name="theme-color" content="#0d0d11">
+  <title>Maze-solving robot · Kyler Bock</title>
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <script defer src="../assets/liquid/motion.js"></script>
 </head>
-
 <body>
-  <nav aria-label="Back navigation">
-    <a href="../index3.html">
-      &larr; Back to work-related projects
-    </a>
-  </nav>
-
-  <main>
-    <h1>Maze solving car</h1>
-
-    <p class="project-meta">
-      Python · Arduino · PyFirmata
-    </p>
-
-    <p>
-      car
-    </p>
-
-    <section>
-      <h2>Why</h2>
-      <p>
-       car
-      </p>
+  <div class="liquid-field" aria-hidden="true">
+    <div class="flow-light"></div>
+    <div class="field-drop field-drop-near"></div>
+    <div class="field-drop field-drop-far"></div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
+    <nav aria-label="Main navigation"><a href="../index3.html#personal-projects">Back to projects</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
+  </div></header>
+  <main id="main" class="case-main">
+    <p class="label accent">CS 496 / Robotics and algorithms</p>
+    <h1>Maze-solving robot</h1>
+    <p class="case-lead">A small rover that explored a 3 × 3 cardboard maze using ultrasonic clearance readings, timed motion commands, and depth-first search.</p>
+    <div class="reading-layout">
+    <nav class="case-nav" aria-label="On this page"><a href="#architecture">Hardware and software boundary</a><a href="#search">How depth-first search maps to a real maze</a><a href="#calibration">Calibration and demonstrated scope</a></nav>
+    <div class="case-body">
+    <figure class="case-visual"><video controls playsinline preload="none" poster="../assets/showcase/maze.webp" aria-label="Rover navigating the cardboard maze"><source src="../assets/maze-car/Car.mp4" type="video/mp4"></video><figcaption>Rover navigating the cardboard maze · <a href="../assets/maze-car/Car.mp4">Open video</a></figcaption></figure>
+    <section id="architecture"><h2>Hardware and software boundary</h2>
+<p>The Arduino sketch operates the motors and reads ultrasonic range. Python sends movement commands over a serial connection, requests distance readings, and maintains the search state. The supplied final archive uses pySerial. Separate CS 496 lab materials document PyFirmata as another way of connecting Python to Arduino hardware.</p>
     </section>
-
-    <section>
-      <h2>How</h2>
-      <p>
-        car
-      </p>
-  
+    <section id="search"><h2>How depth-first search maps to a real maze</h2>
+<p>The program stores the current row, column, and heading. It records visited cells and considers directions relative to the heading. Candidate moves must stay within the grid and lead to unvisited cells. Range measurements help distinguish an open direction from a nearby wall. When a branch is exhausted, the robot physically retraces its route and restores its heading before exploring the next branch.</p>
     </section>
-
-    <section>
-      <h2>Results</h2>
-      <p>
-        car
-      </p>
+    <section id="calibration"><h2>Calibration and demonstrated scope</h2>
+<p>The hardest part was translating one logical cell into consistent physical motion. The build notes call out faulty components and the difficulty of setting a reliable movement distance. Timed turns and forward moves are sensitive to surface friction and wheel behavior. The demo shows the robot operating in the classroom maze. A larger maze would benefit from wheel feedback and tests that measure how pose error accumulates across multiple moves.</p>
     </section>
-
-    <section>
-      <h2>Project images</h2>
-
-      <!--
-        Uncomment after adding an approved image at:
-        assets/projects/maze-car/image.jpg
-      -->
-
-      <!--
-      <figure>
-        <a href="../assets/projects/rate-table/setup.jpg">
-          <img
-            src="../assets/projects/rate-table/setup.jpg"
-            alt="Rate table test setup with the controller and fixture"
-            loading="lazy">
-        </a>
-
-        <figcaption>
-          Describe the approved setup and what the image demonstrates.
-          Click to view the full image.
-        </figcaption>
-      </figure>
-      -->
-    </section>
-
-    <p class="note">
-      Proprietary implementation: source code, command strings,
-      network settings, and internal test procedures are not published.
-    </p>
+    </div>
+    </div>
   </main>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>
 </body>
 </html>

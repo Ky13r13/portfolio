@@ -3,137 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>JK Jeep Headlight Mount | Kyler Bock</title>
-
-  <style>
-    body {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 40px 24px;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.7;
-      color: #192039;
-      background: white;
-    }
-
-    a {
-      color: #4338ca;
-      text-underline-offset: 4px;
-    }
-
-    h1 {
-      line-height: 1.2;
-      margin: 32px 0 16px;
-    }
-
-    .project-meta,
-    figcaption {
-      color: #60677d;
-      font-size: 0.9rem;
-    }
-
-    section {
-      margin-top: 36px;
-      padding-top: 24px;
-      border-top: 1px solid #e1e4ef;
-    }
-
-    figure {
-      margin: 24px 0;
-    }
-
-    figure img {
-      display: block;
-      max-width: 100%;
-      height: auto;
-    }
-
-    figcaption {
-      margin-top: 8px;
-    }
-
-    .note {
-      margin-top: 36px;
-      padding-left: 16px;
-      border-left: 2px solid #4338ca;
-      color: #60677d;
-      font-size: 0.9rem;
-    }
-  </style>
+  <meta name="theme-color" content="#0d0d11">
+  <title>Jeep headlight mount · Kyler Bock</title>
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <script defer src="../assets/liquid/motion.js"></script>
 </head>
-
 <body>
-  <nav aria-label="Back navigation">
-    <a href="../index.html3#work-projects">
-      &larr; Back to work-related projects
-    </a>
-  </nav>
-
-  <main>
+  <div class="liquid-field" aria-hidden="true">
+    <div class="flow-light"></div>
+    <div class="field-drop field-drop-near"></div>
+    <div class="field-drop field-drop-far"></div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
+    <nav aria-label="Main navigation"><a href="../index3.html#personal-projects">Back to projects</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
+  </div></header>
+  <main id="main" class="case-main">
+    <p class="label accent">Personal build / CAD and rapid prototyping</p>
     <h1>Jeep headlight mount</h1>
+    <p class="case-lead">A replacement mounting ring for a 7-inch headlight on a Wrangler JK. The build progressed through multiple SolidWorks revisions, physical fit checks, and installation.</p>
+    <div class="reading-layout">
+    <nav class="case-nav" aria-label="On this page"><a href="#fit">Packaging and fit</a><a href="#simulation">What simulation contributed</a><a href="#outcome">Prototype and installation</a></nav>
+    <div class="case-body">
 
-    <p class="project-meta">
-      Rapid Prototyping · Solidworks · 3D Printing   
-     </p>
+    <section id="fit"><h2>Packaging and fit</h2>
+<p>The original fixture broke. The replacement had to locate the lamp in its existing opening and connect to the Jeep’s mounting points. The ring and screw fixture were modeled separately so the lamp interface and fastening features could be iterated independently. The source folder records six numbered revisions with CAD or printable exports.</p>
 
-    <p>
-      Designed new headlight fixture for a jeep
-    </p>
-
-    <section>
-      <h2>Why</h2>
-      <p>
-        Old one broke
-      </p>
-    </section>
-
-    <section>
-      <h2>How</h2>
-      <p>
-        designed printed and etc
-      </p>
-      <p>
-        ao;iefnawef
-      </p>
-    </section>
-
-    <section>
-      <h2>Results</h2>
-      <p>
-        It worked but found warping, learned why PLA bad 
-      </p>
-    </section>
-
-    <section>
-      <h2>Project images</h2>
-
-      <!--
-        Uncomment after adding an approved image at:
-        assets/projects/rate-table/setup.jpg
-      -->
-
-      <!--
-      <figure>
-        <a href="../assets/projects/jk-jeep-mt/setup.jpg">
-          <img
-            src="../assets/projects/jk-jeep-mt/setup.jpg"
-            alt="Rate table test setup with the controller and fixture"
-            loading="lazy">
-        </a>
-
-        <figcaption>
-          Describe the approved setup and what the image demonstrates.
-          Click to view the full image.
-        </figcaption>
+      <figure class="evidence-figure">
+        <video controls playsinline preload="none" poster="../assets/visuals/headlight-ring.webp" aria-label="Turntable of the revision-six headlight mounting ring"><source src="../assets/visuals/headlight-ring.mp4" type="video/mp4"></video>
+        <figcaption>Rotation of the sixth STL revision. Follow the perimeter to see where the mounting tabs meet the lamp ring.</figcaption>
       </figure>
-      -->
+</section>
+    <section id="simulation"><h2>What simulation contributed</h2>
+<p>The SolidWorks project includes a frequency study and separate result captures. The frequency study shows a deformation mode under the modeled constraints. The plotted displacement is a way to inspect the mode shape. Actual in-service vibration and mount durability require measured loading, representative material properties, and a physical test.</p><div class="gallery"><figure class="case-visual"><a href="../assets/showcase/jeep-solidworks.webp"><img src="../assets/showcase/jeep-solidworks.webp" alt="SolidWorks model of replacement headlight ring" loading="lazy"></a><figcaption>CAD geometry used to check the lamp and fastening interfaces.</figcaption></figure><figure class="case-visual"><a href="../assets/showcase/jeep-cad.webp"><img src="../assets/showcase/jeep-cad.webp" alt="SolidWorks simulation result for the headlight ring" loading="lazy"></a><figcaption>Simulation visualization for the mounting ring.</figcaption></figure></div>
     </section>
-
-    <p class="note">
-      Proprietary implementation: source code, command strings,
-      network settings, and internal test procedures are not published.
-    </p>
+    <section id="outcome"><h2>Prototype and installation</h2>
+<p>The printed prototype held the lamp in position during installation. The initial PLA part exhibited warping, which showed that a successful fit check was only one part of the design problem. The next evaluation would compare material and print orientation under sustained heat and fastening loads.</p><div class="gallery"><figure class="case-visual"><a href="../assets/showcase/jeep-build.webp"><img src="../assets/showcase/jeep-build.webp" alt="Printed ring fitted onto the headlight" loading="lazy"></a><figcaption>Physical fit check before installation.</figcaption></figure><figure class="case-visual"><a href="../assets/showcase/jeep-installed.webp"><img src="../assets/showcase/jeep-installed.webp" alt="Wrangler headlight after installation" loading="lazy"></a><figcaption>Installed prototype.</figcaption></figure></div>
+    </section>
+    </div>
+    </div>
   </main>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>
 </body>
 </html>

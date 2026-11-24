@@ -3,135 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Material Pallet</title>
-
-  <style>
-    body {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 40px 24px;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.7;
-      color: #192039;
-      background: white;
-    }
-
-    a {
-      color: #4338ca;
-      text-underline-offset: 4px;
-    }
-
-    h1 {
-      line-height: 1.2;
-      margin: 32px 0 16px;
-    }
-
-    .project-meta,
-    figcaption {
-      color: #60677d;
-      font-size: 0.9rem;
-    }
-
-    section {
-      margin-top: 36px;
-      padding-top: 24px;
-      border-top: 1px solid #e1e4ef;
-    }
-
-    figure {
-      margin: 24px 0;
-    }
-
-    figure img {
-      display: block;
-      max-width: 100%;
-      height: auto;
-    }
-
-    figcaption {
-      margin-top: 8px;
-    }
-
-    .note {
-      margin-top: 36px;
-      padding-left: 16px;
-      border-left: 2px solid #4338ca;
-      color: #60677d;
-      font-size: 0.9rem;
-    }
-  </style>
+  <meta name="theme-color" content="#0d0d11">
+  <title>Modular material pallet · Kyler Bock</title>
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <script defer src="../assets/liquid/motion.js"></script>
 </head>
-
 <body>
-  <nav aria-label="Back navigation">
-    <a href="../index3.html">
-      &larr; Back to work-related projects
-    </a>
-  </nav>
+  <div class="liquid-field" aria-hidden="true">
+    <div class="flow-light"></div>
+    <div class="field-drop field-drop-near"></div>
+    <div class="field-drop field-drop-far"></div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
+    <nav aria-label="Main navigation"><a href="../index3.html#work-projects">Back to experience</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
+  </div></header>
+  <main id="main" class="case-main">
+    <p class="label accent">Tesla / Equipment engineering</p>
+    <h1>Modular material pallet</h1>
+    <p class="case-lead">An adjustable, stackable pallet designed to accommodate different material sizes in a manufacturing environment.</p>
+    <div class="reading-layout">
+    <nav class="case-nav" aria-label="On this page"><a href="#problem">Standardizing the fixture</a><a href="#analysis">CAD, simulation, and fabrication</a><a href="#integration">Equipment integration</a></nav>
+    <div class="case-body">
 
-  <main>
-    <h1>Material Pallet</h1>
-
-    <p class="project-meta">
-      Tesla · Solidworks · Ansys · Welding
-    </p>
-
-    <p>
-      Designed pallet
-    </p>
-
-    <section>
-      <h2>Why</h2>
-      <p>
-       resuable 
-      </p>
+    <section id="problem"><h2>Standardizing the fixture</h2>
+<p>An adaptable pallet can support multiple material sizes without introducing a different pallet design for every setup. I modeled adjustable clamping and considered stacking, equipment clearance, and how technicians would assemble and handle the pallet.</p>
     </section>
-
-    <section>
-      <h2>How</h2>
-      <p>
-        design + simulate + order
-      </p>
-  
+    <section id="analysis"><h2>CAD, simulation, and fabrication</h2>
+<p>I developed the design in SolidWorks and evaluated the structure in ANSYS. The simulation helped inspect the load path and evaluate candidate geometry before fabrication. I worked with technicians on welding and assembly to connect the design assumptions with what could be built and handled on the floor.</p>
     </section>
+    <section id="integration"><h2>Equipment integration</h2>
+<p>I integrated SICK sensing with PLC logic for interference detection. The fixture and control logic address complementary parts of the same problem. The geometry establishes clearance, while the detection logic adds a check during equipment operation.</p>
 
-    <section>
-      <h2>Results</h2>
-      <p>
-        held
-      </p>
-    </section>
-
-    <section>
-      <h2>Project images</h2>
-
-      <!--
-        Uncomment after adding an approved image at:
-        assets/projects/rate-table/setup.jpg
-      -->
-
-      <!--
-      <figure>
-        <a href="../assets/projects/rate-table/setup.jpg">
-          <img
-            src="../assets/projects/rate-table/setup.jpg"
-            alt="Rate table test setup with the controller and fixture"
-            loading="lazy">
-        </a>
-
-        <figcaption>
-          Describe the approved setup and what the image demonstrates.
-          Click to view the full image.
-        </figcaption>
+      <figure class="evidence-figure">
+        <a href="../assets/visuals/pallet-concept.webp"><img src="../assets/visuals/pallet-concept.webp" alt="Concept illustration of an adjustable pallet with side clamps and a clearance sensor" loading="lazy" decoding="async"></a>
+        <figcaption>Functional illustration. The clamps locate the stack, and a separate sensing path checks equipment clearance. The drawing is schematic.</figcaption>
       </figure>
-      -->
-    </section>
-
-    <p class="note">
-      Proprietary implementation: source code, command strings,
-      network settings, and internal test procedures are not published.
-    </p>
+</section>
+    </div>
+    </div>
   </main>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>
 </body>
 </html>

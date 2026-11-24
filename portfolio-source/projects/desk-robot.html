@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d11">
+  <title>Local LLM desk robot · Kyler Bock</title>
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <script defer src="../assets/liquid/motion.js"></script>
+</head>
+<body>
+  <div class="liquid-field" aria-hidden="true">
+    <div class="flow-light"></div>
+    <div class="field-drop field-drop-near"></div>
+    <div class="field-drop field-drop-far"></div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
+    <nav aria-label="Main navigation"><a href="../index3.html#personal-projects">Back to projects</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
+  </div></header>
+  <main id="main" class="case-main">
+    <p class="label accent">Personal build / In progress</p>
+    <h1>Local LLM desk robot</h1>
+    <p class="case-lead">A small desk-assistant concept with OLED displays and a language model running locally on a GTX 1080 Ti.</p>
+    <div class="reading-layout">
+    <nav class="case-nav" aria-label="On this page"><a href="#concept">Interface and compute</a><a href="#status">Where the build stands</a></nav>
+    <div class="case-body">
+
+    <section id="concept"><h2>Interface and compute</h2>
+<p>The project notes describe using OLED screens as the robot’s visible interface and the existing desktop GPU for model inference. Keeping those responsibilities distinct makes it possible to prototype the display behavior independently of the model runtime.</p>
+
+      <figure class="evidence-figure">
+        <a href="../assets/visuals/desk-concept.webp"><img src="../assets/visuals/desk-concept.webp" alt="Concept diagram linking a GTX 1080 Ti computer to an OLED face" loading="lazy" decoding="async"></a>
+        <figcaption>Proposed architecture. The desktop handles model inference and the small display gives the assistant a visible state.</figcaption>
+      </figure>
+</section>
+    <section id="status"><h2>Where the build stands</h2>
+<p>The portfolio records the concept and intended hardware. The supplied materials do not establish a working assistant, a selected model, or measured response times. A useful first milestone is a desktop process that generates a response and a bench display that presents its state.</p>
+    </section>
+    </div>
+    </div>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>
+</body>
+</html>
