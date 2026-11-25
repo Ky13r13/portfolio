@@ -1,0 +1,8 @@
+#generate { margin-top: .8rem; }
+#generate input { margin-top: 0; }
+#story-title { font-size: clamp(1.45rem, 5vw, 2.1rem); line-height: 1.15; }
+#scene { white-space: pre-wrap; overflow-wrap: anywhere; }
+.rpg-choices { display: grid; gap: .65rem; }
+.rpg-choices button { text-align: left; overflow-wrap: anywhere; }
+.rpg-actions { margin-top: 1rem; }
+#local-setup code { overflow-wrap: anywhere; }

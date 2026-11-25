@@ -3,10 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d0d11">
+  <meta name="theme-color" content="#050506">
   <title>Maze-solving robot · Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <link rel="stylesheet" href="../styles/site-theme.css">
+  <link rel="stylesheet" href="../styles/project-detail.css">
   <script defer src="../assets/liquid/motion.js"></script>
 </head>
 <body>
@@ -25,17 +27,117 @@
     <h1>Maze-solving robot</h1>
     <p class="case-lead">A small rover that explored a 3 × 3 cardboard maze using ultrasonic clearance readings, timed motion commands, and depth-first search.</p>
     <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#architecture">Hardware and software boundary</a><a href="#search">How depth-first search maps to a real maze</a><a href="#calibration">Calibration and demonstrated scope</a></nav>
+    <nav class="case-nav" aria-label="On this page">
+      <a href="#why">Why</a>
+      <a href="#build">How</a>
+      <a href="#architecture">Arduino firmware</a>
+      <a href="#search">Python search</a>
+      <a href="#solution">Solution</a>
+      <a href="#calibration">Takeaways</a>
+    </nav>
     <div class="case-body">
     <figure class="case-visual"><video controls playsinline preload="none" poster="../assets/showcase/maze.webp" aria-label="Rover navigating the cardboard maze"><source src="../assets/maze-car/Car.mp4" type="video/mp4"></video><figcaption>Rover navigating the cardboard maze · <a href="../assets/maze-car/Car.mp4">Open video</a></figcaption></figure>
-    <section id="architecture"><h2>Hardware and software boundary</h2>
-<p>The Arduino sketch operates the motors and reads ultrasonic range. Python sends movement commands over a serial connection, requests distance readings, and maintains the search state. The supplied final archive uses pySerial. Separate CS 496 lab materials document PyFirmata as another way of connecting Python to Arduino hardware.</p>
+    <section id="why">
+      <h2>Why I built it</h2>
+      <p>I wanted to program a car that could solve a 2D maze using ultrasonic sensing and graph traversal. I started with a simple DIY chassis so I could spend most of the project connecting Python’s search logic to the Arduino motor and sensor controls.</p>
     </section>
-    <section id="search"><h2>How depth-first search maps to a real maze</h2>
-<p>The program stores the current row, column, and heading. It records visited cells and considers directions relative to the heading. Candidate moves must stay within the grid and lead to unvisited cells. Range measurements help distinguish an open direction from a nearby wall. When a branch is exhausted, the robot physically retraces its route and restores its heading before exploring the next branch.</p>
+    <section id="build">
+      <h2>How I built and tested it</h2>
+      <p>I checked ultrasonic ranging on the bench, wired the motor driver and controller onto the chassis, then tested the timing and turns against a small maze. I swept the car back and forth during range tests to see how the sensor’s conical beam picked up walls.</p>
+      <div class="build-gallery">
+        <figure class="evidence-figure">
+          <a href="../assets/maze-car/build-ultrasonic.webp"><img src="../assets/maze-car/build-ultrasonic.webp" alt="Ultrasonic modules wired to an Uno-compatible controller on the workbench" loading="lazy" decoding="async" width="1080" height="1440"></a>
+          <figcaption><strong>Sensor bench test</strong>The ultrasonic modules were wired to an Uno-compatible board for range testing.</figcaption>
+        </figure>
+        <figure class="evidence-figure">
+          <a href="../assets/maze-car/build-assembly.webp"><img src="../assets/maze-car/build-assembly.webp" alt="Rover chassis with yellow wheels, jumper wires, a motor driver, and a front ultrasonic sensor" loading="lazy" decoding="async" width="1080" height="1440"></a>
+          <figcaption><strong>Chassis assembly</strong>The drive motors, motor driver, and front-facing range sensor came together on the acrylic chassis.</figcaption>
+        </figure>
+        <figure class="evidence-figure">
+          <a href="../assets/maze-car/build-testing.webp"><img src="../assets/maze-car/build-testing.webp" alt="Laptop and rover beside a temporary maze made from foam and cardboard" loading="lazy" decoding="async" width="1080" height="1440"></a>
+          <figcaption><strong>Maze test setup</strong>Foam and cardboard walls provided a course for checking turns and forward travel.</figcaption>
+        </figure>
+      </div>
     </section>
-    <section id="calibration"><h2>Calibration and demonstrated scope</h2>
-<p>The hardest part was translating one logical cell into consistent physical motion. The build notes call out faulty components and the difficulty of setting a reliable movement distance. Timed turns and forward moves are sensitive to surface friction and wheel behavior. The demo shows the robot operating in the classroom maze. A larger maze would benefit from wheel feedback and tests that measure how pose error accumulates across multiple moves.</p>
+    <section id="architecture">
+      <h2>Arduino firmware</h2>
+      <p>The Arduino sketch operates the motors and reads ultrasonic range. Python sends movement commands over a serial connection, requests distance readings, and maintains the search state. The supplied final archive uses pySerial. Separate CS 496 lab materials document PyFirmata as another way of connecting Python to Arduino hardware.</p>
+      <h3 id="serial-dispatch">Serial command dispatch</h3>
+      <p>Each character from Python triggers a movement routine or a distance measurement. In this sketch, <code>B</code> turns the rover around and <code>D</code> requests the range.</p>
+        <pre class="project-code" tabindex="0" aria-labelledby="serial-dispatch"><code class="language-cpp">void loop() {
+  if (Serial.available() &gt; 0) {
+    char cmd = Serial.read();
+
+    switch (cmd) {
+      case 'F': moveForward(); break;
+      case 'L': turnLeft(); break;
+      case 'R': turnRight(); break;
+      case 'B': turnAround(); break;
+      case 'D': sendDistance(); break;
+
+    }
+  }
+}</code></pre>
+      <h3 id="ultrasonic-reading">Ultrasonic ranging</h3>
+      <p>The sketch sends a trigger pulse, measures the echo time, and returns the calculated distance in centimeters over serial.</p>
+        <pre class="project-code" tabindex="0" aria-labelledby="ultrasonic-reading"><code class="language-cpp">void sendDistance() {
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(2);
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(trigPin, LOW);
+
+  long duration = pulseIn(echoPin, HIGH);
+  float distance = duration * 0.034 / 2;
+
+  Serial.println(distance);  // ✅ JUST the number (e.g. 13.7)
+}</code></pre>
+      <p><a href="../assets/maze-car/car_code/car%20arduino" download="maze-car.ino">Download the Arduino sketch</a></p>
+    </section>
+    <section id="search">
+      <h2>Python search and backtracking</h2>
+      <p>The program stores the current row, column, and heading. It records visited cells and considers directions relative to the heading. Candidate moves must stay within the grid and lead to unvisited cells. Range measurements help distinguish an open direction from a nearby wall. When a branch is exhausted, the robot physically retraces its route and restores its heading before exploring the next branch.</p>
+      <h3 id="dfs-excerpt">Inside the recursive search</h3>
+      <p>This excerpt shows how a recursive return becomes a physical move. The rover turns around, drives back to the previous cell, and restores its heading for the next candidate.</p>
+        <pre class="project-code" tabindex="0" aria-labelledby="dfs-excerpt"><code class="language-python">visited.add((r, c))
+orig = ori  # Store original orientation
+
+for i in range(4):  # Try all four directions
+    nd = (orig + i) % 4        # New direction to try
+    dr, dc = dirs[nd]
+    nr, nc = r + dr, c + dc    # Next row, col
+
+    if not (0 &lt;= nr &lt; ROWS and 0 &lt;= nc &lt; COLS) or (nr, nc) in visited:
+        continue  # Skip out-of-bounds or visited cells
+
+    # Check for wall in the direction
+    while get_distance() &lt; DIST_THRESHOLD:
+        rotate(nd, ori)      # Rotate until sensor faces correct direction
+        get_distance()       # Refresh sensor value
+
+    move_forward()           # Move into next cell
+    dfs(nr, nc, nd, visited) # Recurse
+
+    time.sleep(CELL_DELAY)   # Small delay after returning
+
+    # Backtrack to previous cell
+    turn_around()
+    move_forward()
+    turn_around()
+
+    # Re-orient to original direction before next iteration
+    rotate(nd, orig)
+    ori = orig</code></pre>
+      <p><a href="../assets/maze-car/car_code/python%20ctrl%20code" download="maze-controller.py">Download the Python controller</a></p>
+    </section>
+    <section id="solution">
+      <h2>Solution and maze run</h2>
+      <p>I represented the maze as a graph on a 3 × 3 grid. Python selected the next neighboring cell and sent an Arduino command for each physical move. The rover used range readings for wall checks and retraced its path when it reached the end of a branch. The video above shows the successful run in my test maze.</p>
+    </section>
+    <section id="calibration">
+      <h2>Takeaways and challenges</h2>
+      <p>I learned to adapt algorithms and logic to match real-world sensor behavior. If I had to do this over again with a higher success rate, I would use a simpler wall-following algorithm. The experience I gained from using depth-first search was worth the struggle and reinforced my understanding of Python data structures.</p>
+      <p>Readings became unreliable past about 200 cm in my tests, and I had to tune the motors to different PWM values to get the car to drive straight. Some motors arrived with mismatched or incomplete wiring. I used temporary crimped connections, which could loosen when the car hit a wall. On a larger maze, I would add wheel feedback and measure how position error builds up over successive moves.</p>
     </section>
     </div>
     </div>

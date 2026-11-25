@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d0d11">
+  <meta name="theme-color" content="#050506">
   <title>Fin spar · Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <link rel="stylesheet" href="../styles/site-theme.css">
   <script defer src="../assets/liquid/motion.js"></script>
 </head>
 <body>
@@ -25,17 +26,22 @@
     <h1>Fin spar</h1>
     <p class="case-lead">A student rocketry structural study focused on the connection between a fin support and its surrounding assembly.</p>
     <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#context">Design problem</a><a href="#methods">Interpreting the analysis</a><a href="#limits">What the evidence shows</a></nav>
+    <nav class="case-nav" aria-label="On this page"><a href="#context">Why</a><a href="#methods">How</a><a href="#solution">Solution</a><a href="#limits">Takeaways</a></nav>
     <div class="case-body">
 
-    <section id="context"><h2>Design problem</h2>
-<p>The design work balanced structural rigidity, mass, and manufacturability. The CAD captures show different viewing angles of the component and its supports. I used structural simulation to compare how the modeled support responded to the assumed constraints.</p>
+    <section id="context"><h2>Why I designed the spar</h2>
+      <p>I designed a fin spar to transfer and distribute loads into the airframe and keep the fins rigidly in place. The primary challenge was choosing a lightweight material and cross-section that could withstand the modeled compression and shear while remaining manufacturable with our shop constraints.</p>
     </section>
-    <section id="methods"><h2>Interpreting the analysis</h2>
-<p>A linear buckling study predicts how the idealized structure begins to lose stability under the model assumptions. The mode shape helps identify where the structure first deflects. Changing the way supports are represented, or refining the mesh near a transition, can change the predicted result. The analysis helped prioritize which changes to inspect and which geometry to discuss with manufacturing.</p>
+    <section id="methods"><h2>How I compared designs</h2>
+      <p>I used MATLAB calculations and SolidWorks to iterate on the geometry. One linear buckling study constrained the spar at the top and applied load from below. The mode shape helped me identify where the modeled part first deflected and decide which areas to inspect before prototyping.</p>
     </section>
-    <section id="limits"><h2>What the evidence shows</h2>
-<p>The references document CAD and simulation images. The engineering takeaway was to check how much a conclusion depends on boundary conditions and mesh resolution before using it to select a design. The supplied captures do not establish a test correlation or a flight-qualified load rating.</p><div class="gallery"><figure class="case-visual"><a href="../assets/showcase/fin-spar-cad.webp"><img src="../assets/showcase/fin-spar-cad.webp" alt="CAD model of the fin support" loading="lazy"></a><figcaption>SolidWorks design view.</figcaption></figure><figure class="case-visual"><a href="../assets/showcase/fin-spar.webp"><img src="../assets/showcase/fin-spar.webp" alt="Colored deformation plot on the fin support" loading="lazy"></a><figcaption>Simulation result showing the modeled deformation pattern.</figcaption></figure></div>
+    <section id="solution"><h2>Solution and final revision</h2>
+      <p>Originally, a crosshatch support system on the sides yielded better results but was impractical for our team to manufacture. I opted for a simpler revision in 6061-T6 aluminum after working through the geometry and shop constraints.</p>
+      <div class="gallery"><figure class="case-visual"><a href="../assets/showcase/fin-spar-cad.webp"><img src="../assets/showcase/fin-spar-cad.webp" alt="CAD model of the fin support" loading="lazy"></a><figcaption>SolidWorks view of the final revision.</figcaption></figure><figure class="case-visual"><a href="../assets/showcase/fin-spar.webp"><img src="../assets/showcase/fin-spar.webp" alt="Colored deformation plot on the fin support" loading="lazy"></a><figcaption>Linear buckling result showing the modeled deformation pattern.</figcaption></figure></div>
+    </section>
+    <section id="limits"><h2>Takeaways</h2>
+      <p>Running a SolidWorks linear buckling analysis taught me to spot the lowest critical mode and adjust geometry before prototyping. Defining realistic boundary conditions was the hardest judgment call because the constraints changed the calculated buckling loads. I also learned to refine the mesh near fillets and supports and balance convergence against solve time.</p>
+      <p>Working with manufacturing helped me understand which geometry we could actually make. The results document a coursework design study. Test correlation and flight qualification would require separate evidence.</p>
     </section>
     </div>
     </div>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Blackjack · Kyler Bock</title>
+  <link rel="stylesheet" href="../demo.css">
+  <script defer src="engine.js"></script>
+  <script defer src="blackjack.js"></script>
+</head>
+<body>
+  <main>
+    <nav class="demo-nav" aria-label="Portfolio">
+      <a class="back" href="../../classes/computing.html#cs420">CS 420 coursework</a>
+      <a class="back" href="../../index3.html#demos">All demos</a>
+    </nav>
+    <h1>Blackjack</h1>
+    <p class="intro">My CS 420 console game, compiled from C++ to run in the browser.</p>
+    <section class="table" aria-labelledby="round-title">
+      <h2 id="round-title">Round log</h2>
+      <pre id="transcript" class="console-output" tabindex="0" aria-labelledby="round-title">No cards dealt yet</pre>
+      <p id="status" role="status">Loading the game…</p>
+      <div class="controls">
+        <button id="deal" class="primary" type="button" disabled>Deal</button>
+        <button id="hit" type="button" disabled>Hit</button>
+        <button id="stand" type="button" disabled>Stand</button>
+      </div>
+    </section>
+    <noscript><p>Enable JavaScript to play the WebAssembly build.</p></noscript>
+  </main>
+</body>
+</html>

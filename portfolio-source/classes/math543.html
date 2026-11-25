@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d0d11">
+  <meta name="theme-color" content="#050506">
   <title>Numerical matrix analysis · Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <link rel="stylesheet" href="../styles/site-theme.css">
   <script defer src="../assets/liquid/motion.js"></script>
 </head>
 <body>
@@ -23,21 +24,106 @@
   <main id="main" class="case-main">
     <p class="label accent">MATH 543 / Graduate numerical methods</p>
     <h1>Numerical matrix analysis</h1>
-    <p class="case-lead">Computational experiments on conditioning, orthogonality, and the accuracy of eigenvalue algorithms.</p>
+    <p class="case-lead">Python and MATLAB experiments on how rounding and small input changes affect matrix factorizations, least-squares solutions, and computed eigenvalues.</p>
     <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#conditioning">Conditioning and polynomial approximation</a><a href="#qr">Orthogonality and QR</a><a href="#eigen">Final project · Eigenvalue recovery</a></nav>
-    <div class="case-body">
+      <nav class="case-nav" aria-label="On this page">
+        <a href="#overview">Course overview</a>
+        <a href="#resources">Homework and code</a>
+        <a href="#eigen">Final project</a>
+      </nav>
+      <div class="case-body">
+        <section id="overview">
+          <h2>Course overview</h2>
+          <p>MATH 543 studied what happens when linear algebra is carried out in finite precision. I used Python and MATLAB to implement algorithms, compare them with library routines, and design experiments that separate sensitivity in the problem from errors introduced by the algorithm.</p>
+          <ul>
+            <li><strong>Matrix structure and factorization</strong> included singular value decomposition, classical and modified Gram–Schmidt, QR, and discrete orthogonal polynomial bases.</li>
+            <li><strong>Linear systems and least squares</strong> covered pseudoinverses, projections, condition numbers, and how much entries grow during elimination with partial pivoting.</li>
+            <li><strong>Eigenvalues and stability</strong> included random matrix spectra, Hessenberg reduction, shifted QR, inverse iteration, Rayleigh quotient iteration, and the effect of perturbations on eigenvalues.</li>
+          </ul>
+        </section>
 
-    <section id="conditioning"><h2>Conditioning and polynomial approximation</h2>
-<p>Conditioning describes how strongly a solution can change in response to a small input perturbation. The homework includes matrix conditioning versus polynomial degree and approximation error for Legendre polynomials. Those are separate questions. A polynomial may approximate the target well in principle while a particular representation yields coefficients that are sensitive to rounding or data error.</p><figure class="case-visual"><a href="../assets/showcase/math-conditioning.webp"><img src="../assets/showcase/math-conditioning.webp" alt="Matrix condition number plotted versus polynomial degree" loading="lazy"></a><figcaption>Conditioning experiment from the numerical analysis coursework.</figcaption></figure>
-    </section>
-    <section id="qr"><h2>Orthogonality and QR</h2>
-<p>The class experiments compare classical and modified Gram–Schmidt and inspect the resulting QR factors. Both aim to construct an orthogonal basis and an upper-triangular factor. In finite precision, the order of the projection operations matters, especially when columns are nearly dependent. Checking orthogonality and reconstruction separately helps show where numerical error enters.</p><p><a href="../assets/math543/hw_7.pdf">Read selected numerical analysis work (PDF)</a></p>
-    </section>
-    <section id="eigen"><h2>Final project · Eigenvalue recovery</h2>
-<p>The final constructs matrices with prescribed eigenvalues, then compares computed eigenvalues with known values. The algorithm uses orthogonal similarity transformations and shifted QR iteration. Inverse iteration estimates eigenvectors for selected eigenvalues, and the Rayleigh quotient provides a way to check the eigenvalue associated with each vector. A shift close to a true eigenvalue can make the inverse-iteration solve nearly singular, which the final report discusses.</p><p><a href="../assets/math543/M543_Final.pdf">Read the final project report (PDF)</a></p>
-    </section>
-    </div>
+        <section id="resources">
+          <h2>Homework and code</h2>
+          <nav class="course-file-links" aria-label="Homework assignments">
+            <a href="#hw2">HW 2</a><a href="#hw3">HW 3</a><a href="#qr">HW 4</a><a href="#hw5">HW 5</a><a href="#conditioning">HW 6</a><a href="#hw65">HW 6.5</a><a href="#hw7">HW 7</a>
+          </nav>
+
+        <article class="course-assignment" id="hw2">
+          <h3>HW 2 · Singular value decomposition</h3>
+          <p>I used NumPy to factor small square and rectangular matrices into left singular vectors, singular values, and right singular vectors. The plots connect points on a unit circle to their images under each matrix, showing how the singular directions stretch.</p>
+          <p>For a rank-deficient example, a zero singular value collapses one direction. The image of the circle becomes a line segment.</p>
+          <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW2/Math543_HW2_Complete_KylerBock.pdf">HW 2 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW2/HW%202.py" download>Download Python script</a></div>
+        </article>
+
+        <article class="course-assignment" id="hw3">
+          <h3>HW 3 · Classical Gram–Schmidt</h3>
+          <p>I implemented classical Gram–Schmidt in Python and tested it on 3×3, 5×5, and 251×251 matrices. The checks measure whether the columns of Q are orthonormal and whether QR reconstructs the input matrix.</p>
+          <p>Comparing with NumPy’s QR routine exposed a sign ambiguity: flipping a column of Q and the corresponding row of R leaves the product intact. The nearly dependent test case illustrates why a small reconstruction error alone does not establish that Q is orthogonal.</p>
+          <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW3/M543_Hw3.pdf">HW 3 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW3/HW3-GS-Process.py" download>Download Python script</a></div>
+        </article>
+
+        <article class="course-assignment" id="qr">
+          <h3>HW 4 · Modified Gram–Schmidt</h3>
+          <p>I compared classical and modified Gram–Schmidt on sampled monomials and on a test matrix with decaying scales. The first experiment compares the discrete QR basis with continuous Legendre polynomials. The second checks how far the diagonal of R follows the expected decay before rounding error dominates.</p>
+          <p>A separate exercise examines an upper-bidiagonal Toeplitz matrix and its computed inverse, using heat maps to compare their structure.</p>
+          <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW4/M543_Hw_4.pdf">HW 4 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW4/HW4.py" download>Download Python script</a></div>
+          <figure class="evidence-figure">
+            <a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW4/Diagonal%20Elements%20of%20R%20for%20CGS%20and%20MGS%20Experiment%202.png"><img src="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW4/Diagonal%20Elements%20of%20R%20for%20CGS%20and%20MGS%20Experiment%202.png" alt="Log-scale plot showing modified Gram–Schmidt following the expected decay of the R diagonal longer than classical Gram–Schmidt" loading="lazy" decoding="async"></a>
+            <figcaption>In this experiment, modified Gram–Schmidt follows the expected decay much farther before reaching a rounding-error floor.</figcaption>
+          </figure>
+        </article>
+
+        <article class="course-assignment" id="hw5">
+          <h3>HW 5 · Spectra of random matrices</h3>
+          <p>I sampled 100 scaled Gaussian matrices per size in MATLAB, from 8×8 through 512×512. I plotted their complex eigenvalues and compared distributions for the spectral radius, the 2-norm, and the smallest singular value.</p>
+          <p>As the matrices grew, the eigenvalue cloud became more circular. The box plots show the spectral radius clustering near 1 while the 2-norm moves toward 2. The report also considers what changes for triangular matrices, whose eigenvalues are their diagonal entries.</p>
+          <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW5/M543_Hw5.pdf">HW 5 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW5/hw5.m" download>Download MATLAB script</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW5/HW5.py" download>Download Python script</a></div>
+          <figure class="evidence-figure">
+            <a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW5/fig2.png"><img src="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW5/fig2.png" alt="Box plots showing spectral radii near 1 and matrix 2-norms approaching 2 as sample matrix size grows" loading="lazy" decoding="async"></a>
+            <figcaption>The spectral radius and the 2-norm measure different aspects of the same matrices.</figcaption>
+          </figure>
+        </article>
+
+        <article class="course-assignment" id="conditioning">
+          <h3>HW 6 · Least squares and conditioning</h3>
+          <p>I used MATLAB’s symbolic tools to compute the pseudoinverse and projection matrix for a 3×2 system with nearly identical columns. I then perturbed the data vector and the matrix separately along directions associated with the smallest singular value and compared the resulting changes in the fitted coefficients.</p>
+          <p>A second experiment used evenly spaced points to build Vandermonde matrices of increasing polynomial degree. The condition-number plot shows why adding more terms can make the coefficients harder to compute reliably.</p>
+          <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW6/hw6complete.pdf">HW 6 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW6/hw6.m" download>Download MATLAB script</a></div>
+          <figure class="evidence-figure">
+            <a href="../assets/showcase/math-conditioning.webp"><img src="../assets/showcase/math-conditioning.webp" alt="Matrix condition number plotted versus polynomial degree" loading="lazy" decoding="async"></a>
+            <figcaption>Conditioning of the sampled monomial basis as polynomial degree increases.</figcaption>
+          </figure>
+        </article>
+
+        <article class="course-assignment" id="hw65">
+          <h3>HW 6.5 · Growth during elimination</h3>
+          <p>I used Gaussian elimination with partial pivoting on matrices drawn from normal and uniform distributions. Scatter plots track the growth factor with matrix size, and density plots show how much it varies across samples at fixed sizes.</p>
+          <p>The reported samples show larger growth factors as matrix size increases. The normal samples have a wider spread in parts of the experiment, which illustrates why a typical result and an occasional large result are both worth measuring.</p>
+          <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW6.5/hw_6_5.pdf">HW 6.5 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW6.5/homework6_5_FIXED.m" download>Download MATLAB script</a></div>
+        </article>
+
+        <article class="course-assignment" id="hw7">
+          <h3>HW 7 · Eigenvalue algorithms and sensitivity</h3>
+          <p>I implemented Householder reduction to upper Hessenberg form and compared it with MATLAB’s <code>hess</code>. I also tested Rayleigh quotient iteration on a symmetric matrix against <code>eig</code> and compared the norm of the matrix exponential with the trend suggested by the eigenvalues.</p>
+          <p>The perturbation experiment plots Bauer–Fike disks around the original eigenvalues. The disks connect the size of an input perturbation and the conditioning of the eigenvectors to how far eigenvalues can move.</p>
+          <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW7/hw_7-2.pdf">HW 7 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW7/hw7.m" download>Download MATLAB script</a></div>
+          <figure class="evidence-figure">
+            <a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW7/hw7last.jpg"><img src="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW7/hw7last.jpg" alt="Complex plane with original and perturbed eigenvalues and dashed Bauer–Fike disks" loading="lazy" decoding="async"></a>
+            <figcaption>The crosses show the perturbed eigenvalues. The dashed disks show the bounds computed for this example.</figcaption>
+          </figure>
+        </article>
+        </section>
+
+        <section id="eigen">
+          <h2>Final project · Eigenvalue recovery</h2>
+          <p>I built symmetric and nonsymmetric 20×20 test matrices in MATLAB, reduced them to Hessenberg form, and ran QR iteration with Wilkinson shifts. I recorded the relative eigenvalue errors and iteration counts, then used inverse iteration and Rayleigh quotients to check selected eigenpairs. The inverse-iteration solves can become nearly singular when the shift is close to an eigenvalue.</p>
+          <p>The symmetric construction preserves the prescribed values of 3, 6, and so on up to 60. The nonsymmetric script takes the real part after a complex similarity transform, which can change the spectrum. MATLAB’s eigenvalues for the resulting matrix provide a better reference for that case.</p>
+          <ul class="course-files">
+            <li><strong>Final project report</strong><span class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/FinalExam/M543_Final.pdf">Read report (PDF)</a></span></li>
+            <li><strong>Final MATLAB implementation</strong><span class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/FinalExam/final.m" download>Download final.m</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/FinalExam/Math%20Final%20Code.pdf">Code listing (PDF)</a></span></li>
+          </ul>
+        </section>
+      </div>
     </div>
   </main>
   <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>

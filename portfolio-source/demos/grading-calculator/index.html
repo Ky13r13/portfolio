@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Grading Calculator · Kyler Bock</title>
+  <link rel="stylesheet" href="../demo.css">
+  <script defer src="engine.js"></script>
+  <script defer src="grading-calculator.js"></script>
+</head>
+<body>
+  <main>
+    <nav class="demo-nav" aria-label="Portfolio">
+      <a class="back" href="../../classes/computing.html#grading-calculator">CS 420 coursework</a>
+      <a class="back" href="../../index3.html#demos">All demos</a>
+    </nav>
+    <h1>Grading Calculator</h1>
+    <p class="intro">Calculate grades from sample scores or look up classes in a sample schedule.</p>
+    <p id="status" role="status">Loading the calculator…</p>
+
+    <section class="table" aria-labelledby="grades-title">
+      <h2 id="grades-title">Grades</h2>
+      <form id="grades-form">
+        <div>
+          <label for="scores">Student scores</label>
+          <p class="hint" id="scores-hint">One student per line. Enter a name, then comma-separated scores from 0 to 100.</p>
+          <textarea id="scores" rows="4" maxlength="6000" aria-describedby="scores-hint" required>Student A, 92, 84, 95
+Student B, 78, 88
+Student C, 100, 91, 89</textarea>
+        </div>
+        <div class="form-row">
+          <label for="assignment">Assignment number<input id="assignment" type="number" min="1" max="1000" value="1" required></label>
+          <label for="student">Student to look up<input id="student" maxlength="100" value="Student A" required></label>
+        </div>
+        <button class="primary" type="submit" disabled>Calculate grades</button>
+      </form>
+      <pre id="grade-result" class="console-output" aria-live="polite" tabindex="0">Grade results appear here</pre>
+    </section>
+
+    <section class="table" aria-labelledby="schedule-title">
+      <h2 id="schedule-title">Sample schedule</h2>
+      <form id="schedule-form">
+        <div class="form-row">
+          <label for="time">Start time<input id="time" type="time" value="18:00" required></label>
+          <label for="days">Class days<select id="days"><option value="MW">Monday and Wednesday</option><option value="TTH">Tuesday and Thursday</option></select></label>
+        </div>
+        <button class="primary" type="submit" disabled>Find classes</button>
+      </form>
+      <pre id="schedule-result" class="console-output" aria-live="polite" tabindex="0">Matching classes appear here</pre>
+    </section>
+    <noscript><p>Enable JavaScript to run the WebAssembly build.</p></noscript>
+  </main>
+</body>
+</html>

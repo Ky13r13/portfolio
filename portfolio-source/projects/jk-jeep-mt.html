@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d0d11">
+  <meta name="theme-color" content="#050506">
   <title>Jeep headlight mount · Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <link rel="stylesheet" href="../styles/site-theme.css">
   <script defer src="../assets/liquid/motion.js"></script>
 </head>
 <body>
@@ -25,22 +26,46 @@
     <h1>Jeep headlight mount</h1>
     <p class="case-lead">A replacement mounting ring for a 7-inch headlight on a Wrangler JK. The build progressed through multiple SolidWorks revisions, physical fit checks, and installation.</p>
     <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#fit">Packaging and fit</a><a href="#simulation">What simulation contributed</a><a href="#outcome">Prototype and installation</a></nav>
+    <nav class="case-nav" aria-label="On this page"><a href="#why">Why</a><a href="#fit">How</a><a href="#simulation">Frequency study</a><a href="#outcome">Solution</a><a href="#takeaways">Takeaways</a></nav>
     <div class="case-body">
 
-    <section id="fit"><h2>Packaging and fit</h2>
-<p>The original fixture broke. The replacement had to locate the lamp in its existing opening and connect to the Jeep’s mounting points. The ring and screw fixture were modeled separately so the lamp interface and fastening features could be iterated independently. The source folder records six numbered revisions with CAD or printable exports.</p>
+    <section id="why">
+      <h2>Why I made a new mount</h2>
+      <p>My dad purchased new headlights for his Jeep and needed new mounting fixtures to get them to seat correctly. I wanted to design and 3D print a fixture that held the 7-inch lamps in place and matched the color scheme of the Jeep.</p>
+    </section>
+    <section id="fit">
+      <h2>How I designed the mount</h2>
+      <p>I wanted to produce an assembly in SolidWorks to work on mating curved surfaces. I used distance and concentric mates to align the curved parts, and modeled the screw bracket separately so I could adjust its slotted hole and the lamp fit independently. The source folder records six numbered CAD or print revisions.</p>
+
+      <figure class="case-visual">
+        <a href="../assets/showcase/jeep-headlight-opening.webp">
+          <img src="../assets/showcase/jeep-headlight-opening.webp" width="450" alt="Empty Jeep Wrangler JK headlight opening with the wiring connector exposed" loading="lazy" decoding="async">
+        </a>
+        <figcaption>Headlight opening before the replacement mount went in.</figcaption>
+      </figure>
 
       <figure class="evidence-figure">
         <video controls playsinline preload="none" poster="../assets/visuals/headlight-ring.webp" aria-label="Turntable of the revision-six headlight mounting ring"><source src="../assets/visuals/headlight-ring.mp4" type="video/mp4"></video>
         <figcaption>Rotation of the sixth STL revision. Follow the perimeter to see where the mounting tabs meet the lamp ring.</figcaption>
       </figure>
-</section>
-    <section id="simulation"><h2>What simulation contributed</h2>
-<p>The SolidWorks project includes a frequency study and separate result captures. The frequency study shows a deformation mode under the modeled constraints. The plotted displacement is a way to inspect the mode shape. Actual in-service vibration and mount durability require measured loading, representative material properties, and a physical test.</p><div class="gallery"><figure class="case-visual"><a href="../assets/showcase/jeep-solidworks.webp"><img src="../assets/showcase/jeep-solidworks.webp" alt="SolidWorks model of replacement headlight ring" loading="lazy"></a><figcaption>CAD geometry used to check the lamp and fastening interfaces.</figcaption></figure><figure class="case-visual"><a href="../assets/showcase/jeep-cad.webp"><img src="../assets/showcase/jeep-cad.webp" alt="SolidWorks simulation result for the headlight ring" loading="lazy"></a><figcaption>Simulation visualization for the mounting ring.</figcaption></figure></div>
     </section>
-    <section id="outcome"><h2>Prototype and installation</h2>
-<p>The printed prototype held the lamp in position during installation. The initial PLA part exhibited warping, which showed that a successful fit check was only one part of the design problem. The next evaluation would compare material and print orientation under sustained heat and fastening loads.</p><div class="gallery"><figure class="case-visual"><a href="../assets/showcase/jeep-build.webp"><img src="../assets/showcase/jeep-build.webp" alt="Printed ring fitted onto the headlight" loading="lazy"></a><figcaption>Physical fit check before installation.</figcaption></figure><figure class="case-visual"><a href="../assets/showcase/jeep-installed.webp"><img src="../assets/showcase/jeep-installed.webp" alt="Wrangler headlight after installation" loading="lazy"></a><figcaption>Installed prototype.</figcaption></figure></div>
+    <section id="simulation"><h2>Frequency study</h2>
+      <p>I ran a SolidWorks frequency study to explore the mount’s vibration behavior. I constrained the ring around the area where it seats on the headlight and inspected the mode shapes near the retaining lip. Actual in-service vibration and mount durability require measured loading, representative material properties, and physical testing.</p><div class="gallery"><figure class="case-visual"><a href="../assets/showcase/jeep-solidworks.webp"><img src="../assets/showcase/jeep-solidworks.webp" alt="SolidWorks model of replacement headlight ring" loading="lazy"></a><figcaption>CAD geometry used to check the lamp and fastening interfaces.</figcaption></figure><figure class="case-visual"><a href="../assets/showcase/jeep-cad.webp"><img src="../assets/showcase/jeep-cad.webp" alt="SolidWorks simulation result for the headlight ring" loading="lazy"></a><figcaption>Simulation visualization for the mounting ring.</figcaption></figure></div>
+    </section>
+    <section id="outcome"><h2>Solution and installation</h2>
+      <p>The ring was too large to sit flat on my printer bed. I tried scaling the print to 98.63% of its original size, but the fit was too tight. The final solution was to print it diagonally with supports. It used more material and let me produce the ring in one piece at the intended size.</p>
+      <p>The finished prototype held the lamp in position during installation. The initial PLA part exhibited warping, which showed why fit and long-term durability needed separate checks.</p><div class="gallery"><figure class="case-visual"><a href="../assets/showcase/jeep-build.webp"><img src="../assets/showcase/jeep-build.webp" alt="Printed ring fitted onto the headlight" loading="lazy"></a><figcaption>Physical fit check before installation.</figcaption></figure><figure class="case-visual"><a href="../assets/showcase/jeep-installed.webp"><img src="../assets/showcase/jeep-installed.webp" alt="Wrangler headlight after installation" loading="lazy"></a><figcaption>Installed prototype.</figcaption></figure></div>
+      <figure class="case-visual">
+        <a href="../assets/showcase/jeep-front-installed.webp">
+          <img src="../assets/showcase/jeep-front-installed.webp" width="512" alt="Front of the Jeep Wrangler JK with both headlights installed" loading="lazy" decoding="async">
+        </a>
+        <figcaption>The finished Jeep with both headlights installed.</figcaption>
+      </figure>
+    </section>
+    <section id="takeaways">
+      <h2>Takeaways</h2>
+      <p>If I had to do this over again, I would like to dive deeper into the stress analysis, specifically for vibrations. I had worries that I would overconstrain the model in SolidWorks, leading to inaccurate simulations. I would compare materials and print orientations under heat and fastening loads, and use measured vibration to revisit the model’s constraints.</p>
+      <p>Overall, I added to my skills in prototyping, modeling, and designing from scratch.</p>
     </section>
     </div>
     </div>

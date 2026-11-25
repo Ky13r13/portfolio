@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Pet Simulator · Kyler Bock</title>
+  <link rel="stylesheet" href="../demo.css">
+  <script defer src="engine.js"></script>
+  <script defer src="pet-simulator.js"></script>
+</head>
+<body>
+  <main>
+    <nav class="demo-nav" aria-label="Portfolio">
+      <a class="back" href="../../classes/computing.html#pet-simulator">CS 420 coursework</a>
+      <a class="back" href="../../index3.html#demos">All demos</a>
+    </nav>
+    <h1>Pet Simulator</h1>
+    <p class="intro">Name a pet, then listen, feed it, or play fetch. Each turn changes its hunger and boredom.</p>
+    <section class="table" aria-label="Pet simulator">
+      <form id="adopt">
+        <label for="pet-name">Pet name<input id="pet-name" maxlength="40" required></label>
+        <button class="primary" type="submit" disabled>Start</button>
+      </form>
+      <div id="pet" hidden>
+        <h2 id="pet-title"></h2>
+        <dl class="pet-stats" aria-label="Current stats">
+          <div><dt>Hunger</dt><dd id="hunger"></dd></div>
+          <div><dt>Boredom</dt><dd id="boredom"></dd></div>
+        </dl>
+        <div class="controls">
+          <button type="button" data-action="pet_listen">Listen</button>
+          <button type="button" data-action="pet_feed">Feed</button>
+          <button type="button" data-action="pet_play">Play</button>
+          <button type="button" id="quit">New pet</button>
+        </div>
+        <pre id="pet-output" class="console-output" aria-live="polite" tabindex="0"></pre>
+      </div>
+      <p id="status" role="status">Loading the simulator…</p>
+    </section>
+    <noscript><p>Enable JavaScript to run the WebAssembly build.</p></noscript>
+  </main>
+</body>
+</html>

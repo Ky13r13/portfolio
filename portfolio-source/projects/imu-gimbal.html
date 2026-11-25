@@ -3,10 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d0d11">
+  <meta name="theme-color" content="#050506">
   <title>Two-axis IMU gimbal · Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <link rel="stylesheet" href="../styles/site-theme.css">
+  <link rel="stylesheet" href="../styles/project-detail.css">
   <script defer src="../assets/liquid/motion.js"></script>
 </head>
 <body>
@@ -23,31 +25,128 @@
   <main id="main" class="case-main">
     <p class="label accent">Personal build / Embedded controls</p>
     <h1>Two-axis IMU gimbal</h1>
-    <p class="case-lead">A handheld bench rig that uses orientation feedback to keep a fixture level while the base moves in pitch and roll.</p>
     <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#mechanical">Mechanical build</a><a href="#feedback">How the feedback loop works</a><a href="#debug">Telemetry and fault isolation</a><a href="#evidence">What the demo establishes</a></nav>
-    <div class="case-body">
-    <figure class="case-visual"><video controls playsinline preload="none" poster="../assets/showcase/gimbal.webp" aria-label="Two-axis stabilization bench demonstration"><source src="../assets/showcase/gimbal.mp4" type="video/mp4"></video><figcaption>Two-axis stabilization bench demonstration · <a href="../assets/showcase/gimbal.mp4">Open video</a></figcaption></figure>
-    <section id="mechanical"><h2>Mechanical build</h2>
-<p>Two small servos rotate the fixture about perpendicular axes. I printed adapters and mounts to position the servos, sensor, and electronics. The CAD folder contains OpenSCAD assembly and mount files alongside printable revisions. Separating the bracket geometry from the electronics let me change the mechanical layout while keeping the same test setup.</p>
-    </section>
-    <section id="feedback"><h2>How the feedback loop works</h2>
-<p>The ICM-20948 measures acceleration, angular rate, and magnetic field. An orientation estimate combines those measurements so the controller can act on pitch and roll angles. An earlier project description mentions Madgwick filtering. The supplied two-axis PID sketch uses Adafruit’s NXP fusion implementation, and a separate bench revision uses a different estimation path.</p>
-<p>The two-axis sketch establishes a reference orientation at startup, calculates pitch and roll errors independently, and updates the corresponding servo command. The proportional term responds to present error, the integral term accumulates persistent offset, and the derivative term responds to how quickly the error changes. Command limits keep the servo requests within the configured range.</p>
+      <nav class="case-nav" aria-label="On this page">
+        <a href="#why">Why</a>
+        <a href="#mechanical">How</a>
+        <a href="#debug">Wiring and ESP32 test</a>
+        <a href="#feedback">PID control</a>
+        <a href="#evidence">Solution</a>
+        <a href="#takeaways">Takeaways</a>
+      </nav>
+      <div class="case-body">
+        <section id="why">
+          <h2>Why I built it</h2>
+          <p>The goal of this project was to integrate a new sensor, an inertial measurement unit, with some of my previous electronics knowledge and 3d printing experience to gain a better understanding of some control systems practices.</p>
+          <h3>Overview</h3>
+          <p>Utilize an ESP32 CAM module and 20948 IMU sensor to analyze tilt and rotation data. Initialize desired orientation at boot/power reset. Stabilize the structure using two 9G servo motors. Verify position from PID code output. Produce a 3d printed fixture for the electronics.</p>
+        </section>
+        <section id="mechanical">
+          <h2>How I built it</h2>
+          <p>Initially trying to model after a camera gimbal, but realized I could get away with a fixed bracket and have the IMU suspended by two servo motors/</p>
+          <div class="build-gallery build-gallery--clips">
+            <figure class="evidence-figure">
+              <a href="../assets/imu-gimbal/build-soldering.webp"><img src="../assets/imu-gimbal/build-soldering.webp" alt="Soldering iron, solder, and wire on the gimbal workbench" loading="lazy" decoding="async" width="810" height="1440"></a>
+              <figcaption><strong>Soldering</strong>Workbench setup for preparing and soldering the wiring.</figcaption>
+            </figure>
+            <figure class="evidence-figure">
+              <video controls playsinline preload="none" poster="../assets/imu-gimbal/build-firmware-upload.webp" aria-label="Firmware upload"><source src="../assets/imu-gimbal/build-firmware-upload.mp4" type="video/mp4"></video>
+              <figcaption><strong>First successful code upload/flash</strong></figcaption>
+            </figure>
+            <figure class="evidence-figure">
+              <video controls playsinline preload="none" poster="../assets/imu-gimbal/build-first-pid.webp" aria-label="First PID test"><source src="../assets/imu-gimbal/build-first-pid.mp4" type="video/mp4"></video>
+              <figcaption><strong>First PID test</strong></figcaption>
+            </figure>
+            <figure class="evidence-figure">
+              <video controls playsinline preload="none" poster="../assets/imu-gimbal/build-almost-working.webp" aria-label="Almost working"><source src="../assets/imu-gimbal/build-almost-working.mp4" type="video/mp4"></video>
+              <figcaption><strong>Almost working</strong>The two servos respond to the IMU as I move the breadboard by hand.</figcaption>
+            </figure>
+            <figure class="evidence-figure" id="final-test">
+              <video controls playsinline preload="none" poster="../assets/imu-gimbal/build-final-working.webp" aria-label="Final working test"><source src="../assets/imu-gimbal/build-final-working.mp4" type="video/mp4"></video>
+              <figcaption><strong>Final working test</strong>The assembled handheld fixture corrects its orientation as I tilt the handle.</figcaption>
+            </figure>
+          </div>
+        </section>
 
-      <figure class="evidence-figure">
-        <a href="../assets/visuals/gimbal-wiring.webp"><img src="../assets/visuals/gimbal-wiring.webp" alt="Electrical diagram from the gimbal project" loading="lazy" decoding="async"></a>
-        <figcaption>The project wiring drawing shows the controller and servo connections. It provides the hardware context for interpreting the feedback loop.</figcaption>
-      </figure>
-</section>
-    <section id="debug"><h2>Telemetry and fault isolation</h2>
-<p>The sketch prints estimated angles, PID corrections, and servo positions. Comparing those three values with actual fixture movement helped separate sensor faults from control tuning. I identified a faulty sensor after the displayed orientation and physical motion disagreed.</p>
-    <figure class="evidence-figure"><video controls playsinline preload="none" poster="../assets/visuals/gimbal-bench.webp" aria-label="Gimbal test recorded during debugging"><source src="../assets/visuals/gimbal-bench.mp4" type="video/mp4"></video><figcaption>Bench footage from the clip labeled “unstable.” Watch the fixture while the base moves, then compare its response with the demonstration above.</figcaption></figure>
-    </section>
-    <section id="evidence"><h2>What the demo establishes</h2>
-<p>The bench video shows the rig responding to manual movement. A quantitative evaluation would require an independent angle reference and repeatable inputs to measure settling time, residual angle error, and axis coupling.</p><div class="gallery"><figure class="case-visual"><a href="../assets/showcase/gimbal.webp"><img src="../assets/showcase/gimbal.webp" alt="Gimbal electronics and servo wiring" loading="lazy"></a><figcaption>Electronics and wiring on the bench.</figcaption></figure><figure class="case-visual"><a href="../assets/showcase/gimbal-mechanics.webp"><img src="../assets/showcase/gimbal-mechanics.webp" alt="Printed gimbal components and mount parts" loading="lazy"></a><figcaption>Printed components from the prototype iterations.</figcaption></figure></div>
-    </section>
-    </div>
+        <section id="debug">
+          <h2>Wiring and ESP32 communication</h2>
+          <figure class="evidence-figure">
+            <a href="../assets/visuals/gimbal-wiring.webp"><img src="../assets/visuals/gimbal-wiring.webp" alt="Electrical diagram from the gimbal project" loading="lazy" decoding="async"></a>
+            <figcaption>This is the final wiring diagram, with separate power for the servos, pull up resistors, and capacitors to prevent voltage sag.</figcaption>
+          </figure>
+          <h3>Using the Arduino as a serial bridge</h3>
+          <p>To get custom code running on the ESP32-CAM module, I first had to address the fact that it lacks a built-in USB-to-serial interface. Rather than purchasing a separate FTDI adapter, I repurposed an Arduino Uno as a USB-to-serial converter. This involved bypassing the onboard ATmega328P by grounding the RESET pin, effectively disabling it and allowing the Uno to pass serial data directly through its USB interface. I connected the Arduino’s TX to the ESP32’s RX and vice versa, along with a shared ground. To place the ESP32-CAM into flash mode, I grounded GPIO0 and reset the board, allowing it to accept firmware uploads from the Arduino IDE.</p>
+          <p>Once the code was flashed successfully, I transitioned the ESP32-CAM into run mode by disconnecting GPIO0 from ground and performing another reset. I continued using the Arduino Uno as a serial bridge to monitor the ESP32’s output via the Serial Monitor. Using the Arduino as a passthrough was both a cost-effective and educational solution. It reinforced my understanding of embedded hardware fundamentals, including bootloader modes, UART communication, and ESP32-specific pin behavior.</p>
+          <h3>Power supply and first working build</h3>
+          <p>Two servos + the microcontroller could not be powered by an arduino uno for the initial flash of the ESP32 microcontroller, So I needed a portable 5V power source for the IMU and ESP32 controller, and a another for the servos with higher current. This worked out in my favor because I would rather power it with 5V from the wall rather than the arduino which is very sensitive to powering higher current setups.</p>
+          <p>My solution was to solder an old iphone charger that happened to be 5V @1A, and another old computer charger not seen here that was 19V @2.37A for the servos. Here is my first test with a simple LED + 470 ohm resistor to test. The LED stays on after being unplugged most likely due to some residual current from capacitance in the circuit.</p>
+          <p>Once I figured out how to upload code, I wired the IMU into the circuit with the ESP 32. This setup could now work without the arduino, and only needed a 5V connection. This is the first working build that I had of the electronics. The arduino Uno pictured is just used as a serial pass through to read the data from the sensor immediately for debugging.</p>
+          <figure class="evidence-figure">
+            <a href="../assets/showcase/gimbal.webp"><img src="../assets/showcase/gimbal.webp" alt="Gimbal electronics and servo wiring on the bench" loading="lazy" decoding="async"></a>
+            <figcaption>Electronics and wiring on the bench.</figcaption>
+          </figure>
+          <p>When working with the electronics, I had to overcome several issues, including poor connections from the out of the box components. To fix this, I soldered and desoldered some of the pin connections on top of the IMU.</p>
+          <h3 id="scan-excerpt">ESP32 I²C scanner</h3>
+          <pre class="project-code" tabindex="0" aria-labelledby="scan-excerpt"><code class="language-cpp">void setup() {
+  Serial.begin(115200);
+  Wire.begin(14, 15);
+  delay(100);
+  Serial.println("Scanning I2C...");
+
+  for (uint8_t addr = 1; addr &lt; 127; addr++) {
+    Wire.beginTransmission(addr);
+    uint8_t error = Wire.endTransmission();
+    Serial.print("0x"); Serial.print(addr, HEX);
+    Serial.print(": "); Serial.println(error == 0 ? "FOUND" : "no response");
+  }
+}
+
+void loop() {}</code></pre>
+          <p><a href="../assets/imu-gimbal/arduinotest.ino" download>Download arduinotest.ino</a></p>
+        </section>
+
+        <section id="feedback">
+          <h2>PID control</h2>
+          <p>This Arduino code implements a dual-axis stabilization system using the IMI readings and the Adafruit NXP sensor fusion filter to measure real-time pitch and roll orientation. It uses PID control to adjust two servos—one for pitch and one for roll—based on the filtered orientation data relative to the calibrated zero point at startup. The system continuously reads gyro, accelerometer, and magnetometer data, applies smoothing and PID corrections, and updates servo positions to maintain stable orientation. This setup is ideal for gimbal control and stabilization of platforms.</p>
+          <h3 id="pid-excerpt">Pitch and roll corrections</h3>
+          <pre class="project-code" tabindex="0" aria-labelledby="pid-excerpt"><code class="language-cpp">  static float filtPitch = 0, filtRoll = 0;
+  const float alpha = 0.4;
+  filtPitch = alpha * pitch + (1 - alpha) * filtPitch;
+  filtRoll = alpha * roll + (1 - alpha) * filtRoll;
+
+  float errRoll = -filtRoll;
+  float dRoll = errRoll - lastErrRoll;
+  lastErrRoll = errRoll;
+  if (fabs(errRoll) &lt; 1.0) errRoll = 0;
+  if (fabs(errRoll) &lt; 20) errSumRoll += errRoll;
+  float PID_Roll = Kp * errRoll + Kd * dRoll + Ki * errSumRoll;
+  PID_Roll = constrain(PID_Roll, -10, 10);
+
+  float errPitch = -filtPitch;
+  float dPitch = errPitch - lastErrPitch;
+  lastErrPitch = errPitch;
+  if (fabs(errPitch) &lt; 1.0) errPitch = 0;
+  if (fabs(errPitch) &lt; 20) errSumPitch += errPitch;
+  float PID_Pitch = Kp * errPitch + Kd * dPitch + Ki * errSumPitch;
+  PID_Pitch = constrain(PID_Pitch, -10, 10);</code></pre>
+          <p><a href="../assets/imu-gimbal/PID_Controller.ino" download>Download PID_Controller.ino</a></p>
+        </section>
+
+        <section id="evidence">
+          <h2>Solution and final test</h2>
+          <p>I was initially powering everything from a 5V @1A power supply, but this wasn’t enough to account for the loading under the mount. That’s when I soldered the second 19V @2.37A power supply together to supply the needed power. I also bought some more powerful capacitors to deal with voltage sag, and some buck converters to step down to 5V and power the servos on their own rail, rather than with the IMU and ESP32 module.</p>
+          <p>This is the working system. Improvements that could be made include better hardware. The servo motors used operate poorly under large current spikes, and also only have 90 degrees of motion. With a better IMU and servos, as well as soldering the wiring onto a PCB for better current flow, this would operate much smoother.</p>
+          <p><a href="#final-test">Watch the final test</a></p>
+        </section>
+        <section id="takeaways">
+          <h2>Takeaways</h2>
+          <ul>
+            <li>Increased skills in tuning PID controllers by stabilizing using IMU feedback</li>
+            <li>Integrated and interpreted fused pitch/roll data from a sensor. Learned a lot about how they work and how to correctly read data.</li>
+            <li>Applied power management, signal conditioning, and servo control best practices. Gained lots of skills in practical circuits, specifically with capacitance. Equipped with the right tools, I think I could make a very solid gimbal.</li>
+          </ul>
+        </section>
+      </div>
     </div>
   </main>
   <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>

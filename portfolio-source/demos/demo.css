@@ -1,0 +1,55 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #faf9ff;
+  background: #09090b;
+  --accent: #c9c2ff;
+  --muted: #c4c2cd;
+  --line: #35343e;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; line-height: 1.55; }
+main { width: min(100% - 2rem, 45rem); margin: auto; padding-block: clamp(2rem, 8vw, 5rem); }
+.demo-nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+.back { color: var(--muted); text-underline-offset: .22em; }
+h1 { font-size: clamp(2.8rem, 9vw, 5rem); line-height: 1; letter-spacing: -.06em; margin: .5em 0 .15em; }
+.intro { color: var(--muted); margin: 0 0 1.75rem; }
+
+.table { background: #121216; border: 1px solid var(--line); border-radius: .6rem; padding: clamp(1rem, 4vw, 1.5rem); }
+.table + .table { margin-top: 1rem; }
+h2 { font-size: 1rem; margin: 0 0 .75rem; }
+.console-output {
+  max-height: min(22rem, 46vh); overflow: auto; overflow-wrap: anywhere;
+  border: 1px solid var(--line); border-radius: .25rem;
+  background: #060607; color: #f2f1ff; margin: 0; padding: .85rem;
+  font: .9rem/1.65 ui-monospace, monospace; tab-size: 3; white-space: pre-wrap;
+}
+#transcript { min-height: 11rem; }
+#status { color: var(--muted); margin: .85rem 0; }
+.controls { display: flex; flex-wrap: wrap; gap: .6rem; }
+button {
+  min-height: 44px; min-width: 5rem; padding: .45rem .9rem; border: 1px solid var(--line);
+  border-radius: .25rem; background: #211f2a; color: inherit; font: 600 1rem/1.3 system-ui, sans-serif;
+}
+button:enabled { cursor: pointer; }
+.primary:enabled { background: var(--accent); color: #09090b; }
+button:enabled:hover { border-color: var(--accent); }
+button:disabled { color: #8e8c97; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+form { display: grid; gap: .8rem; }
+form button { justify-self: start; }
+label { display: block; font-weight: 600; }
+input, textarea, select {
+  width: 100%; min-height: 44px; padding: .55rem .65rem; margin-top: .25rem;
+  border: 1px solid var(--line); border-radius: .25rem;
+  color: inherit; background: #09090b; font: inherit;
+}
+textarea { resize: vertical; font-family: ui-monospace, monospace; }
+.form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr)); gap: .75rem; }
+.hint { margin: 0; color: var(--muted); }
+.table > .console-output, .controls + .console-output { margin-top: .85rem; }
+.pet-stats { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin: 0 0 .75rem; }
+.pet-stats div { display: flex; align-items: baseline; gap: .35rem; }
+.pet-stats dd { margin: 0; font-weight: 600; }

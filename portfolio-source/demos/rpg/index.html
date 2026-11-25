@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Survival RPG · Kyler Bock</title>
+  <link rel="stylesheet" href="../demo.css">
+  <link rel="stylesheet" href="rpg.css">
+  <script defer src="rpg.js"></script>
+</head>
+<body>
+  <main>
+    <nav class="demo-nav" aria-label="Portfolio">
+      <a class="back" href="../../classes/computing.html#cs496">CS 496 coursework</a>
+      <a class="back" href="../../index3.html#demos">All demos</a>
+      <a class="back" href="https://github.com/Ky13r13/cs496-rpg">Source on GitHub</a>
+    </nav>
+    <h1>Survival RPG</h1>
+    <p class="intro">Guide a group of old friends through a world that has fallen apart. Your decisions determine where the story ends.</p>
+
+    <section class="table" aria-labelledby="start-title" id="setup">
+      <h2 id="start-title">Generate a story</h2>
+      <p id="local-setup" class="hint">Run <code>python3 tools/rpg/serve.py</code> from the project folder, then <a href="http://127.0.0.1:4173/demos/rpg/index.html">open the local demo</a> and paste an OpenAI API key to play.</p>
+      <form id="generate" hidden>
+        <label for="api-key">OpenAI API key</label>
+        <input id="api-key" type="password" required maxlength="515" autocomplete="off" spellcheck="false" aria-describedby="key-help">
+        <p id="key-help" class="hint">Paste your OpenAI API key to generate a story. The local preview uses it for this request and discards it.</p>
+        <button class="primary" type="submit">Generate story</button>
+      </form>
+      <p id="status" role="status" hidden></p>
+    </section>
+
+    <section class="table" id="game" aria-labelledby="story-title" hidden>
+      <h2 id="story-title" tabindex="-1"></h2>
+      <p id="scene" tabindex="-1"></p>
+      <div id="choices" class="rpg-choices"></div>
+      <p id="ending" role="status" hidden>End of the story</p>
+      <div class="controls rpg-actions">
+        <button id="restart" type="button">Replay story</button>
+        <button id="new-story" type="button">New story</button>
+      </div>
+    </section>
+    <noscript><p>Enable JavaScript to play the RPG.</p></noscript>
+  </main>
+</body>
+</html>

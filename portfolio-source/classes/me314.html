@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d0d11">
+  <meta name="theme-color" content="#050506">
   <title>Mechanical component design · Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <link rel="stylesheet" href="../styles/site-theme.css">
   <script defer src="../assets/liquid/motion.js"></script>
 </head>
 <body>
@@ -23,29 +24,39 @@
   <main id="main" class="case-main">
     <p class="label accent">ME 314 / Spring 2025</p>
     <h1>Mechanical component design</h1>
-    <p class="case-lead">Two design reports that turn load and service requirements into component geometry, material selections, and documented safety factors.</p>
+    <p class="case-lead">Two Spring 2025 design studies. An individual torsion-bar suspension project tracks loads through the assembly, and a team gearbox project sizes the gear train and shafts for four aircraft accessories.</p>
     <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#suspension">Individual project · Torsion-bar suspension</a><a href="#gearbox">Team project · Accessory gearbox</a></nav>
+    <nav class="case-nav" aria-label="On this page"><a href="#suspension">Torsion-bar suspension</a><a href="#gearbox">Accessory gearbox</a></nav>
     <div class="case-body">
 
-    <section id="suspension"><h2>Individual project · Torsion-bar suspension</h2>
-<p>The conceptual design follows loads through the axle, torsion bar, spline, and bearing-support lug. The design distinguishes static checks at maximum load from fatigue checks for repeated service. MATLAB calculations support the component-by-component analysis and make it easier to revisit assumptions as the geometry changes.</p>
-<p>The axle design reports a factor of safety of 2.25. The appendices show the assumptions, loads, stress equations, and margins for the axle, shaft, spline, and support. These are calculated design results for the modeled loads.</p><p><a href="../assets/me314/ME_314_SPRING_2025_INDIVIDUAL_REPORT.pdf">Read the individual torsion-bar report (PDF)</a></p>
+    <section id="suspension">
+      <h2>Torsion-bar suspension</h2>
+      <p>For the individual project, I modeled how wheel loads travel through the axle, torsion bar, splines, bearing-support lug, and fixed coupling. The report separates static checks at peak load from fatigue checks for repeated service. The modeled axle has a reported design factor of safety of 2.25.</p>
+      <p>The MATLAB files pair a main analysis script with a material-properties class. Keep both files in the same folder to review the component calculations together.</p>
 
       <figure class="evidence-figure">
         <a href="../assets/visuals/torsion-assembly.webp"><img src="../assets/visuals/torsion-assembly.webp" alt="Dimensioned torsion bar and torsion bar assembly drawing" loading="lazy" decoding="async"></a>
         <figcaption>Individual report, Figure 9. The detailed shaft and assembly views relate the calculated component sizes to their physical interfaces.</figcaption>
       </figure>
-</section>
-    <section id="gearbox"><h2>Team project · Accessory gearbox</h2>
-<p>The team designed an accessory gearbox driven from an engine compressor shaft. The gearbox transmits power to downstream accessories while meeting packaging constraints and gear and shaft strength requirements. The final report documents load cases, gear tooth bending and contact checks, shaft fatigue, and bearing and housing integration.</p>
-<p>Contact and bending are distinct failure mechanisms. Tooth contact loads drive surface stress, while tooth-root stresses can drive fatigue cracking. The analysis uses different allowable values and safety checks for each mechanism.</p><p><a href="../assets/me314/ME 314 GEARBOX FINAL DESIGN REPORT.pdf">Read the team gearbox report (PDF)</a></p>
+      <ul class="course-files">
+        <li><strong>Individual design report</strong><span class="course-file-links"><a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Torsion%20Bar%20Individual%20Design/ME_314_SPRING_2025_INDIVIDUAL_REPORT.pdf">Read suspension report (PDF)</a></span></li>
+        <li><strong>MATLAB analysis</strong><span class="course-file-links"><a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Torsion%20Bar%20Individual%20Design/matlab%20analysis/MAIN.m" download>MAIN.m</a><a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Torsion%20Bar%20Individual%20Design/matlab%20analysis/Material.m" download>Material.m</a></span></li>
+      </ul>
+    </section>
+    <section id="gearbox">
+      <h2>Accessory gearbox</h2>
+      <p>Our team designed a gear train driven by a theoretical commercial aircraft’s engine compressor. It had to fit within a specified housing and deliver the required speed and torque to the fuel pump, oil pump, hydraulic pump, and generator.</p>
+      <p>The report covers gear ratios, tooth-root bending, tooth contact stress, and shaft sizing. The handwritten notes work through the accessory drive shaft’s combined bending and torsion fatigue checks at stress concentrations such as shoulders and retaining-ring grooves.</p>
 
       <figure class="evidence-figure">
         <a href="../assets/visuals/gearbox-layout.webp"><img src="../assets/visuals/gearbox-layout.webp" alt="Isometric accessory gearbox and gear-center layout" loading="lazy" decoding="async"></a>
-        <figcaption>Team report, Figures 7–8. The assembly view shows the power path in three dimensions, while the drawing below locates the gear centers.</figcaption>
+        <figcaption>Team report, Figures 7–8. The assembly view shows the gear train in three dimensions, and the drawing documents the housing dimensions.</figcaption>
       </figure>
-</section>
+      <ul class="course-files">
+        <li><strong>Team gearbox design report</strong><span class="course-file-links"><a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Gearbox%20Group%20Design/ME%20314%20GEARBOX%20FINAL%20DESIGN%20REPORT%20.pdf">Read gearbox report (PDF)</a></span></li>
+        <li><strong>Accessory drive shaft fatigue</strong><span class="course-file-links"><a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Gearbox%20Group%20Design/Accessory%20Shaft%20Fatigue%20Calculations%20.pdf">Read fatigue calculations (PDF)</a></span></li>
+      </ul>
+    </section>
     </div>
     </div>
   </main>

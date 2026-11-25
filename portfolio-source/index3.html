@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Kyler Bock, mechanical engineer in optics and sensors. Explore projects in mechanical design, controls, and engineering software.">
-  <meta name="theme-color" content="#0d0d11">
+  <meta name="theme-color" content="#050506">
   <title>Kyler Bock · Mechanical Engineer</title>
   <link rel="stylesheet" href="assets/portfolio.css">
   <link rel="stylesheet" href="assets/liquid/surface.css">
+  <link rel="stylesheet" href="styles/site-theme.css">
   <link rel="stylesheet" href="assets/feature.css">
   <script defer src="assets/portfolio.js"></script>
   <script defer src="assets/liquid/motion.js"></script>
@@ -23,47 +24,85 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a href="#top" class="brand" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
-      <nav aria-label="Main navigation"><a href="#personal-projects">Projects</a><a href="#work-projects">Experience</a><a href="#classes" class="nav-optional">Coursework</a><a href="#about" class="nav-optional">About</a><a href="#contact" class="nav-contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
+      <nav aria-label="Main navigation">
+        <a href="#about" class="nav-optional">About</a>
+        <a href="#personal-projects">Projects</a>
+        <a href="#work-projects">Experience</a>
+        <a href="#classes">Classes</a>
+        <a href="#demos">Demos</a>
+        <a href="#contact" class="nav-contact">Contact</a>
+        <button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button>
+      </nav>
     </div>
   </header>
   <main id="main">
-    <section class="hero wrap" id="top" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="label hero-label">MECHANICAL ENGINEER <span></span> OPTICS &amp; SENSORS</p>
-        <h1 id="hero-title">Kyler<br><em>Bock.</em></h1>
-        <p class="hero-lead">I design optomechanical hardware, build sensor test systems, and write software that connects the two.</p>
-        <div class="actions"><a class="button primary" href="#personal-projects">See the builds <span class="arrow" aria-hidden="true">↓</span></a><a class="button secondary" href="#contact">Get in touch</a></div>
-        <dl class="hero-stats">
-          <div><dt>Builds featured</dt><dd>04</dd></div>
-          <div><dt>Engineering roles</dt><dd>03</dd></div>
-          <div><dt>Degrees</dt><dd>ME + Physics</dd></div>
-        </dl>
-      </div>
-      <div class="liquid-sculpture" aria-hidden="true">
-        <video class="alloy-film" muted loop playsinline preload="none" poster="assets/liquid/alloy-loop.webp" tabindex="-1">
-          <source src="assets/liquid/alloy-loop.webm" type="video/webm">
-        </video>
-      </div>
-    </section>
+    <div class="wrap landing" id="top">
+      <header class="landing-banner">
+        <div class="liquid-sculpture" aria-hidden="true">
+          <video class="alloy-film" muted loop playsinline preload="none" poster="assets/liquid/alloy-loop.webp" tabindex="-1">
+            <source src="assets/liquid/alloy-loop.webm" type="video/webm">
+          </video>
+        </div>
+        <h1>Kyler Bock Engineering Portfolio</h1>
+      </header>
 
-    <div class="work-strip"><div class="wrap"><span>Currently at <strong>Terran Orbital</strong></span><span>Previously at <strong>Tesla</strong> and <strong>Parker Aerospace</strong></span><span><strong>Mechanical Engineering &amp; Physics</strong> · SDSU</span></div></div>
+      <div class="landing-overview">
+        <section class="landing-about" id="about" aria-labelledby="about-title">
+          <h2 id="about-title">About me</h2>
+          <div class="landing-profile">
+            <picture class="landing-portrait">
+              <source type="image/webp" srcset="assets/showcase/portrait.webp">
+              <img src="images/IMG_6881.jpg" width="6264" height="4180" alt="Portrait of Kyler Bock">
+            </picture>
+            <div class="landing-bio">
+              <p>I’m a mechanical engineer working on optics and sensors at Terran Orbital. My background is in mechanical engineering and physics at San Diego State University, with a mathematics minor and additional computer science coursework.</p>
+              <p>I design optomechanical hardware, build sensor test systems, and write software that connects the two. I like getting a physical system to the point where its behavior can be measured and explained. A mount has to fit, a sensor has to report what actually happened, and a test has to give the next person a result they can repeat.</p>
+              <p>Away from the bench, I run, lift, and play guitar. The distortion pedal started as a way to bring that last interest back to the electronics bench.</p>
+              <details class="about-life"><summary>Outside engineering</summary><figure><img src="assets/showcase/running.webp" alt="Kyler running" loading="lazy"><figcaption>Running outside work.</figcaption></figure></details>
+            </div>
+          </div>
+        </section>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>SolidWorks</span><span>PID feedback</span><span>CATIA V5</span><span>Sensor fusion</span><span>ANSYS</span><span>Python</span><span>FDM + SLA</span><span>Depth-first search</span><span>Optomechanics</span><span>Arduino · ESP32</span>
-        <span>SolidWorks</span><span>PID feedback</span><span>CATIA V5</span><span>Sensor fusion</span><span>ANSYS</span><span>Python</span><span>FDM + SLA</span><span>Depth-first search</span><span>Optomechanics</span><span>Arduino · ESP32</span>
+        <nav class="landing-links" aria-label="Current work">
+          <a class="side-card" href="#terran-orbital">
+            <span class="label">Current job</span>
+            <strong>Associate Mechanical Engineer at Terran Orbital <span aria-hidden="true">→</span></strong>
+            <span class="card-summary">I work on optics and sensors, designing mechanical hardware and building Python tools for sensor testing.</span>
+          </a>
+          <a class="side-card" href="projects/desk-robot.html">
+            <span class="label">Current project</span>
+            <strong>Local LLM desk robot <span aria-hidden="true">→</span></strong>
+            <span class="card-summary">I’m building a small desk assistant with OLED displays and a language model that runs locally on my GTX 1080 Ti.</span>
+          </a>
+        </nav>
       </div>
     </div>
 
-    <!-- ===== Featured builds: the résumé projects lead the page ===== -->
     <section class="wrap section featured" id="personal-projects" aria-labelledby="featured-title">
       <span id="experience"></span>
       <div class="section-heading reveal">
-        <div><p class="label accent"><span class="index">01</span> FEATURED BUILDS</p><h2 id="featured-title">Things I’ve <em>built.</em></h2></div>
-        <p>Hardware I designed, wired, printed, and debugged. Each one links to the design decisions, test evidence, and lessons behind it.</p>
+        <h2 id="featured-title">Projects</h2>
       </div>
 
       <div class="bento">
+        <article class="tile tile-biomim reveal">
+          <a class="tile-link" href="projects/bio-mim.html" aria-label="Biomimetic test chamber: view project"></a>
+          <div class="tile-copy">
+            <span class="tile-feature-label">Featured</span>
+            <div class="card-meta"><span class="label">Mechanical / Senior design</span><span class="card-date"><time datetime="2026-02">Feb</time>–<time datetime="2026-12">Dec 2026</time></span></div>
+            <h3>Biomimetic test chamber</h3>
+            <p>A benchtop fixture for evaluating silicone aneurysm models under simulated conditions.</p>
+            <ul class="card-skills" role="list" aria-label="Skills"><li>SolidWorks</li><li>Fixture design</li><li>Hydrogel selection</li><li>Experimental design</li></ul>
+            <img class="tile-vessel" src="assets/showcase/biomim.webp" width="1000" height="259" alt="CAD profile of the idealized aneurysm vessel" loading="lazy">
+            <span class="tile-cta">View project</span>
+          </div>
+          <div class="tile-media chamber-stage">
+            <div class="chamber-drawing">
+              <img src="assets/visuals/chamber-sheet.webp" width="1600" height="1036" alt="Exploded assembly drawing of the acrylic test chamber" loading="lazy">
+            </div>
+          </div>
+        </article>
+
         <!-- Gimbal -->
         <article class="tile tile-gimbal reveal">
           <a class="tile-link" href="projects/imu-gimbal.html" aria-label="Two-axis IMU gimbal: view project"></a>
@@ -71,29 +110,11 @@
             <video class="autoplay" muted loop playsinline preload="none" poster="assets/showcase/gimbal.webp" aria-label="Gimbal stabilizing on the bench"><source src="assets/showcase/gimbal.mp4" type="video/mp4"></video>
           </div>
           <div class="tile-copy">
-            <p class="tile-num">01</p>
-            <p class="label">Controls / Electronics</p>
+            <div class="card-meta"><span class="label">Controls &amp; embedded systems</span><span class="card-date"><time datetime="2025-05">May</time>–<time datetime="2025-07">Jul 2025</time></span></div>
             <h3>Two-axis IMU gimbal</h3>
             <p>A bench-built stabilization system with servo actuation, sensor fusion, and PID feedback.</p>
-            <ul class="chips"><li>ICM-20948</li><li>PID</li><li>Servo control</li><li>OpenSCAD</li></ul>
-            <span class="tile-cta">View project <span aria-hidden="true">→</span></span>
-          </div>
-        </article>
-
-        <!-- Biomimetic -->
-        <article class="tile tile-biomim reveal">
-          <a class="tile-link" href="projects/bio-mim.html" aria-label="Biomimetic test chamber: view project"></a>
-          <div class="tile-media tile-paper">
-            <img src="assets/visuals/chamber-sheet.webp" alt="Exploded assembly drawing of the acrylic test chamber" loading="lazy">
-            <img class="tile-inset" src="assets/showcase/biomim.webp" alt="CAD profile of the idealized aneurysm vessel" loading="lazy">
-          </div>
-          <div class="tile-copy">
-            <p class="tile-num">02</p>
-            <p class="label">Mechanical / Senior design</p>
-            <h3>Biomimetic test chamber</h3>
-            <p>A benchtop fixture for evaluating silicone aneurysm models under simulated conditions.</p>
-            <ul class="chips"><li>SolidWorks</li><li>Acrylic fixture</li><li>Hydrogel</li></ul>
-            <span class="tile-cta">View project <span aria-hidden="true">→</span></span>
+            <ul class="card-skills" role="list" aria-label="Skills"><li>Arduino</li><li>9-DoF IMU</li><li>PID tuning</li><li>Servo control</li><li>3D printing</li></ul>
+            <span class="tile-cta">View project</span>
           </div>
         </article>
 
@@ -117,12 +138,11 @@
             <img class="maze-photo" src="assets/showcase/maze.webp" alt="Overhead view of the maze and small rover" loading="lazy">
           </div>
           <div class="tile-copy">
-            <p class="tile-num">03</p>
-            <p class="label">Controls / Robotics</p>
+            <div class="card-meta"><span class="label">Controls / Robotics</span><span class="card-date"><time datetime="2025-04">Apr 2025</time></span></div>
             <h3>Maze-solving robot</h3>
             <p>An ultrasonic sweep and depth-first search guide a small robot through a physical maze.</p>
-            <ul class="chips"><li>Arduino</li><li>pySerial</li><li>Ultrasonic</li><li>DFS</li></ul>
-            <span class="tile-cta">View project <span aria-hidden="true">→</span></span>
+            <ul class="card-skills" role="list" aria-label="Skills"><li>Arduino</li><li>Python</li><li>Serial I/O</li><li>Ultrasonic sensing</li><li>Depth-first search</li></ul>
+            <span class="tile-cta">View project</span>
           </div>
         </article>
 
@@ -130,8 +150,7 @@
         <article class="tile tile-cad reveal" id="cad">
           <div class="cad-viewer">
             <div class="cad-head">
-              <p class="tile-num">04</p>
-              <div><p class="label">CAD / Simulation / Fabrication</p><h3>The CAD bench</h3></div>
+              <h3>CAD &amp; fabrication</h3>
             </div>
             <div class="model-stage">
               <figure class="hero-figure hero-film" id="model-ring">
@@ -151,22 +170,34 @@
             <li>
               <a href="projects/jk-jeep-mt.html">
                 <img src="assets/showcase/jeep-cad.webp" alt="FEA stress plot of the headlight ring" loading="lazy">
-                <span><span class="label">Mechanical / Fabrication</span><strong>Jeep headlight mount</strong><span>A custom mounting ring from SolidWorks to a fitted headlight on a Wrangler JK.</span></span>
-                <span class="row-arrow" aria-hidden="true">→</span>
+                <div class="cad-copy">
+                  <div class="card-meta"><span class="label">Mechanical / Fabrication</span><span class="card-date"><time datetime="2025-06">Jun 2025</time></span></div>
+                  <strong>Jeep headlight mount</strong>
+                  <span class="card-summary">A custom mounting ring from SolidWorks to a fitted headlight on a Wrangler JK.</span>
+                  <ul class="card-skills" role="list" aria-label="Skills"><li>SolidWorks</li><li>Modal analysis</li><li>3D printing</li><li>Fit checks</li></ul>
+                </div>
               </a>
             </li>
             <li>
               <a href="projects/fin-spar.html">
                 <img src="assets/showcase/fin-spar.webp" alt="Finite element results for the fin spar" loading="lazy">
-                <span><span class="label">Mechanical / Simulation</span><strong>Fin spar</strong><span>A structural design study supported by CAD and finite element analysis.</span></span>
-                <span class="row-arrow" aria-hidden="true">→</span>
+                <div class="cad-copy">
+                  <div class="card-meta"><span class="label">Mechanical / Simulation</span><span class="card-date"><time datetime="2024-03">Mar 2024</time></span></div>
+                  <strong>Fin spar</strong>
+                  <span class="card-summary">A structural design study supported by CAD and finite element analysis.</span>
+                  <ul class="card-skills" role="list" aria-label="Skills"><li>SolidWorks</li><li>Linear buckling</li><li>FEA</li><li>Mesh sensitivity</li></ul>
+                </div>
               </a>
             </li>
             <li id="fabrication">
               <a href="assets/showcase/washer-hose-fitting.stl" download>
                 <img src="assets/visuals/washer-fitting.webp" alt="Render of the washer hose fitting" loading="lazy">
-                <span><span class="label">Small fabrication</span><strong>Washer hose fitting</strong><span>I also modeled a small replacement fitting for my brother’s windshield washer hose. For a part this small, the main design questions are how it seats in the existing hose, whether the internal opening stays clear after printing, and whether the fit holds without leaking.</span></span>
-                <span class="row-arrow" aria-hidden="true">STL ↓</span>
+                <div class="cad-copy">
+                  <div class="card-meta"><span class="label">Download STL</span><span class="card-date">Documented <time datetime="2026-11">Nov 2026</time></span></div>
+                  <strong>Washer hose fitting</strong>
+                  <span class="card-summary">I also modeled a small replacement fitting for my brother’s windshield washer hose. For a part this small, the main design questions are how it seats in the existing hose, whether the internal opening stays clear after printing, and whether the fit holds without leaking.</span>
+                  <ul class="card-skills" role="list" aria-label="Skills"><li>CAD modeling</li><li>Fit and clearance</li><li>Design for 3D printing</li></ul>
+                </div>
               </a>
             </li>
           </ol>
@@ -175,25 +206,54 @@
 
       <!-- Secondary personal builds -->
       <div class="side-builds">
-        <p class="label accent reveal">ALSO ON THE BENCH</p>
+        <h3 class="reveal">More projects</h3>
         <div class="side-grid">
-          <a class="side-card reveal" href="projects/capacitor-discharge.html"><img src="assets/showcase/capacitor-discharge.webp" alt="Measured voltage curves from two capacitor discharge runs" loading="lazy"><span class="label">Instrumentation / Data acquisition</span><strong>Capacitor discharge analyzer</strong><span>Serial data acquisition and an RC baseline for interpreting measured voltage decay.</span></a>
-          <a class="side-card reveal" href="projects/pedal.html"><img src="assets/visuals/pedal-clipping.webp" alt="Clipping waveform illustration" loading="lazy"><span class="label">Electronics / Analog audio</span><strong>Gain &amp; distortion pedal</strong><span>An LM324 guitar effect with adjustable gain, diode clipping, and bench debugging.</span></a>
-          <a class="side-card reveal" href="projects/desk-robot.html"><img src="assets/visuals/desk-concept.webp" alt="Desk assistant architecture concept" loading="lazy"><span class="label">Robotics / In progress</span><strong>Local LLM desk robot</strong><span>An OLED desk-assistant concept using an existing GTX 1080 Ti for local inference.</span></a>
+          <a class="side-card reveal" href="projects/pedal.html">
+            <img src="assets/visuals/pedal-clipping.webp" alt="Clipping waveform illustration" loading="lazy">
+            <div class="card-meta"><span class="label">Electronics / Analog audio</span><span class="card-date"><time datetime="2026-09">Sep 2026</time></span></div>
+            <strong>Gain &amp; distortion pedal</strong>
+            <span class="card-summary">An LM324 guitar effect with adjustable gain, diode clipping, and bench debugging.</span>
+            <ul class="card-skills" role="list" aria-label="Skills"><li>Analog circuits</li><li>Op-amp gain</li><li>Diode clipping</li><li>Bench debugging</li></ul>
+          </a>
+          <a class="side-card reveal" href="projects/desk-robot.html">
+            <img src="assets/visuals/desk-concept.webp" alt="Desk assistant architecture concept" loading="lazy">
+            <div class="card-meta"><span class="label">Robotics / In progress</span><span class="card-date">Documented <time datetime="2026-11">Nov 2026</time></span></div>
+            <strong>Local LLM desk robot</strong>
+            <span class="card-summary">An OLED desk-assistant concept using an existing GTX 1080 Ti for local inference.</span>
+            <ul class="card-skills" role="list" aria-label="Skills"><li>System design</li><li>OLED interfaces</li><li>Local model inference</li></ul>
+          </a>
         </div>
       </div>
     </section>
 
     <section id="work-projects" class="section career">
       <div class="wrap">
-        <div class="section-heading reveal"><div><p class="label accent"><span class="index">02</span> CAREER</p><h2>Engineering <em>experience.</em></h2></div><p>Optomechanical design, satellite sensor qualification, manufacturing equipment, and engineering data analysis.</p></div>
+        <div class="section-heading reveal"><h2>Experience</h2><p>Optomechanical design, satellite sensor qualification, manufacturing equipment, and engineering data analysis.</p></div>
         <div class="career-projects">
-          <a class="reveal" href="projects/rate-table-controller.html"><img class="career-thumbnail" src="assets/visuals/rate-table.webp" alt="" loading="lazy"><span class="label">TERRAN ORBITAL</span><strong>Python rate table controller</strong><span>Automated hardware control from test scripts.</span></a>
-          <a class="reveal" href="projects/pallet.html"><img class="career-thumbnail" src="assets/visuals/pallet-concept.webp" alt="" loading="lazy"><span class="label">TESLA</span><strong>Modular material pallet</strong><span>Adjustable tooling for manufacturing material flow.</span></a>
-          <a class="reveal" href="projects/actuator-analysis.html"><img class="career-thumbnail" src="assets/visuals/actuator-workflow.webp" alt="" loading="lazy"><span class="label">PARKER AEROSPACE</span><strong>Actuator failure analysis</strong><span>Automated the review of service-return records across hundreds of workbook sheets.</span></a>
+          <a class="reveal" href="projects/rate-table-controller.html">
+            <img class="career-thumbnail" src="assets/visuals/rate-table.webp" alt="" loading="lazy">
+            <div class="card-meta"><span class="label">Terran Orbital</span><span class="card-date"><time datetime="2026-06">Jun</time>–<time datetime="2026-08">Aug 2026</time></span></div>
+            <strong>Python rate table controller</strong>
+            <span class="card-summary">Automated hardware control from test scripts.</span>
+            <ul class="card-skills" role="list" aria-label="Skills"><li>Python</li><li>Network protocols</li><li>Hardware control</li><li>Test automation</li></ul>
+          </a>
+          <a class="reveal" href="projects/pallet.html">
+            <img class="career-thumbnail" src="assets/visuals/pallet-concept.webp" alt="" loading="lazy">
+            <div class="card-meta"><span class="label">Tesla</span><span class="card-date"><time datetime="2025-08">Aug 2025</time>–<time datetime="2026-01">Jan 2026</time></span></div>
+            <strong>Modular material pallet</strong>
+            <span class="card-summary">Adjustable tooling for manufacturing material flow.</span>
+            <ul class="card-skills" role="list" aria-label="Skills"><li>SolidWorks</li><li>ANSYS FEA</li><li>Fixture design</li><li>PLC sensing</li></ul>
+          </a>
+          <a class="reveal" href="projects/actuator-analysis.html">
+            <img class="career-thumbnail" src="assets/visuals/actuator-workflow.webp" alt="" loading="lazy">
+            <div class="card-meta"><span class="label">Parker Aerospace</span><span class="card-date"><time datetime="2024-05">May</time>–<time datetime="2024-08">Aug 2024</time></span></div>
+            <strong>Actuator failure analysis</strong>
+            <span class="card-summary">Automated the review of service-return records across hundreds of workbook sheets.</span>
+            <ul class="card-skills" role="list" aria-label="Skills"><li>Python</li><li>Excel processing</li><li>Data consolidation</li><li>Failure-trend analysis</li></ul>
+          </a>
         </div>
         <div class="roles reveal">
-          <details class="role" open><summary><span><strong>Terran Orbital</strong><span>Associate Mechanical Engineer · Optics and Sensors</span></span><span class="role-date">August 2026–Present · Irvine, CA</span></summary>
+          <details class="role" id="terran-orbital" open><summary><span><strong>Terran Orbital</strong><span>Associate Mechanical Engineer · Optics and Sensors</span></span><span class="role-date">August 2026–Present · Irvine, CA</span></summary>
             <dl class="role-details">
               <div><dt>Star tracker qualification</dt><dd>Own and improve a star field simulator used for star tracker qualification. Investigated differences between optical setups, replaced collimation lenses, and checked collimation with a shear plate interferometer. Redesigned hardware around the display and PCB into a more self-contained assembly and improved how it was secured for travel.</dd></div>
               <div><dt>Sensor test automation</dt><dd>Brought an automated gyroscope rotation test into production. Parsed telemetry and evaluated noisy sensor data in Python. Removing manual handling from the rotation sequence reduced test time by 75%, according to my project notes.</dd></div>
@@ -233,50 +293,128 @@
     </section>
 
     <section id="classes" class="wrap section coursework">
-      <div class="section-heading reveal"><div><p class="label accent"><span class="index">03</span> SAN DIEGO STATE UNIVERSITY</p><h2>From the <em>classroom.</em></h2></div><p>Design reports, class projects, and technical work from my engineering, physics, and mathematics studies.</p></div>
+      <div class="section-heading reveal"><h2>Coursework</h2></div>
       <div class="education-overview reveal"><h3>San Diego State University</h3><p>Mechanical Engineering (B.S.) and Physics (B.A.) · Mathematics minor · Additional computer science coursework</p><p>2022–2026 · GPA 3.6</p></div>
-      <div class="class-projects">
-        <a class="side-card reveal" href="projects/launch-analysis.html"><img src="assets/showcase/launch-analysis.webp" alt="Scatterplot from the launch landing analysis" loading="lazy"><span class="label">Software / Data science</span><strong>Launch landing analysis</strong><span>Exploratory analysis and classification of SpaceX first-stage landing outcomes.</span></a>
-        <a class="side-card reveal" href="projects/software-studies.html"><img src="assets/visuals/bank-output.webp" alt="Historical market-cap chart from the data pipeline" loading="lazy"><span class="label">Software / Python and JavaScript</span><strong>Data pipelines and web interfaces</strong><span>A market-cap ETL project and a travel recommendation interface backed by JSON.</span></a>
-      </div>
       <div class="course-links course-library">
-        <a class="reveal" href="classes/me314.html"><img class="course-thumbnail" src="assets/visuals/gearbox-layout.webp" loading="lazy" alt=""><span class="label">ME 314</span><strong>Mechanical component design</strong><span>Torsion-bar suspension and accessory gearbox design reports.</span></a>
-        <a class="reveal" href="classes/me304.html"><img class="course-thumbnail" src="assets/visuals/rib-simulation.webp" loading="lazy" alt=""><span class="label">ME 304</span><strong>Mechanics of materials</strong><span>Internal loads, stress, and a rib-loading simulation case study.</span></a>
-        <a class="reveal" href="classes/ae341.html"><img class="course-thumbnail" src="assets/visuals/jet-bench.webp" loading="lazy" alt=""><span class="label">AE 341</span><strong>Experimental fluid mechanics</strong><span>Jet momentum, discharge, friction, and pressure loss with lab reports.</span></a>
-        <a class="reveal" href="classes/mechatronics.html"><img class="course-thumbnail" src="assets/showcase/mosfet-lab.webp" loading="lazy" alt=""><span class="label">ME 230 / 330</span><strong>Mechatronics and instrumentation</strong><span>Frequency response, diode circuits, transistor switching, and embedded exercises.</span></a>
-        <a class="reveal" href="classes/math543.html"><img class="course-thumbnail" src="assets/showcase/math-conditioning.webp" loading="lazy" alt=""><span class="label">MATH 543</span><strong>Numerical matrix analysis</strong><span>Conditioning, Gram–Schmidt, shifted QR, and eigenvalue recovery.</span></a>
-        <a class="reveal" href="classes/phys103.html"><img class="course-thumbnail" src="assets/visuals/sphere-modes.webp" loading="lazy" alt=""><span class="label">PHYS 103</span><strong>Spherical harmonics</strong><span>A team paper on standing waves and multipole expansions.</span></a>
-        <a class="reveal" href="classes/physics.html"><img class="course-thumbnail" src="assets/showcase/photoelectric.webp" loading="lazy" alt=""><span class="label">PHYS 350 / 354</span><strong>Classical and modern physics</strong><span>Mathematical modeling and the photoelectric effect.</span></a>
-        <a class="reveal" href="classes/computing.html"><img class="course-thumbnail" src="assets/visuals/tree-insert.webp" loading="lazy" alt=""><span class="label">CSIS 251 / 296 · CS 420 / 496</span><strong>Programming and data structures</strong><span>Python, C++, object-oriented design, embedded control, and quantum circuit work.</span></a>
-        <a class="reveal" href="classes/engineering-foundations.html"><img class="course-thumbnail" src="assets/visuals/control-volume.webp" loading="lazy" alt=""><span class="label">ME 350 / 360 · BIOL 336</span><strong>Additional coursework</strong><span>Thermal and fluid systems, plus technical literature review.</span></a>
+        <a class="reveal" href="classes/me314.html">
+          <img class="course-thumbnail" src="assets/visuals/gearbox-layout.webp" alt="" loading="lazy">
+          <div class="card-meta"><span class="label">ME 314</span><span class="card-date"><time datetime="2025">Spring 2025</time></span></div>
+          <strong>Mechanical component design</strong>
+          <span class="card-summary">Suspension and gearbox design reports, MATLAB analysis, and shaft fatigue calculations.</span>
+          <ul class="card-skills" role="list" aria-label="Skills"><li>Machine design</li><li>MATLAB</li><li>Gear stress</li><li>Shaft fatigue</li></ul>
+        </a>
+        <a class="reveal" href="classes/me304.html">
+          <img class="course-thumbnail" src="assets/visuals/rib-simulation.webp" alt="" loading="lazy">
+          <div class="card-meta"><span class="label">ME 304</span><span class="card-date">Documented <time datetime="2026-11">Nov 2026</time></span></div>
+          <strong>Mechanics of materials</strong>
+          <span class="card-summary">Internal loads, stress, and a rib-loading simulation case study.</span>
+          <ul class="card-skills" role="list" aria-label="Skills"><li>Free-body diagrams</li><li>Stress analysis</li><li>Beam bending</li><li>Structural simulation</li></ul>
+        </a>
+        <a class="reveal" href="classes/math543.html">
+          <img class="course-thumbnail" src="assets/showcase/math-conditioning.webp" alt="" loading="lazy">
+          <div class="card-meta"><span class="label">MATH 543</span><span class="card-date"><time datetime="2025">Spring 2025</time></span></div>
+          <strong>Numerical matrix analysis</strong>
+          <span class="card-summary">Python and MATLAB experiments, homework reports, and a final study of shifted QR.</span>
+          <ul class="card-skills" role="list" aria-label="Skills"><li>MATLAB</li><li>Python</li><li>Matrix factorizations</li><li>Numerical stability</li></ul>
+        </a>
+        <a class="reveal" href="classes/computing.html#cs420">
+          <img class="course-thumbnail" src="assets/showcase/quantum-circuit.webp" alt="" loading="lazy">
+          <div class="card-meta"><span class="label">CS 420 / 496</span><span class="card-date"><time datetime="2025">2025</time>–<time datetime="2026">2026</time></span></div>
+          <strong>Computer science projects</strong>
+          <span class="card-summary">Playable C++ demos, a quantum circuit exercise, and the branching Survival RPG.</span>
+          <ul class="card-skills" role="list" aria-label="Skills"><li>C++</li><li>Python</li><li>Object-oriented design</li><li>Decision trees</li><li>Quantum circuits</li></ul>
+        </a>
       </div>
     </section>
 
-    <section id="about" class="wrap section about">
-      <img class="reveal" src="assets/showcase/portrait.webp" alt="Portrait of Kyler Bock" loading="lazy" width="1100" height="733">
-      <div class="reveal"><p class="label accent"><span class="index">04</span> ABOUT</p><h2>Hey, I’m <em>Kyler.</em></h2>
-        <p>I’m a mechanical engineer working on optics and sensors at Terran Orbital. My background is in mechanical engineering and physics at San Diego State University, with a mathematics minor and additional computer science coursework.</p>
-        <p>I like getting a physical system to the point where its behavior can be measured and explained. A mount has to fit, a sensor has to report what actually happened, and a test has to give the next person a result they can repeat.</p>
-        <p>Away from the bench, I run, lift, and play guitar. The distortion pedal started as a way to bring that last interest back to the electronics bench.</p>
-        <details class="about-life"><summary>Outside engineering</summary><figure><img src="assets/showcase/running.webp" alt="Kyler running" loading="lazy"><figcaption>Running outside work.</figcaption></figure></details>
-      </div>
+    <section id="demos" class="wrap section demos" aria-labelledby="demos-title">
+      <div class="section-heading reveal"><h2 id="demos-title">Demos</h2></div>
+      <article class="demo-card reveal">
+        <div class="demo-copy">
+          <div class="card-meta"><span class="label">CS 420</span><span class="card-date"><time datetime="2026-03">Mar 2026</time></span></div>
+          <h3>Blackjack</h3>
+          <p>Play the C++ console game in your browser.</p>
+          <ul class="card-skills" role="list" aria-label="Skills"><li>C++</li><li>Class design</li><li>Game logic</li><li>WebAssembly</li></ul>
+        </div>
+        <div class="demo-links">
+          <a class="button primary" href="demos/blackjack/index.html">Play blackjack</a>
+          <a class="text-link" href="classes/computing.html#cs420">CS 420 coursework</a>
+        </div>
+      </article>
+      <article class="demo-card reveal">
+        <div class="demo-copy">
+          <div class="card-meta"><span class="label">CS 420</span><span class="card-date"><time datetime="2026-02">Feb 2026</time></span></div>
+          <h3>Pet Simulator</h3>
+          <p>Name a pet and manage its hunger and boredom.</p>
+          <ul class="card-skills" role="list" aria-label="Skills"><li>C++</li><li>State modeling</li><li>Input handling</li><li>WebAssembly</li></ul>
+        </div>
+        <div class="demo-links">
+          <a class="button primary" href="demos/pet-simulator/index.html">Play Pet Simulator</a>
+          <a class="text-link" href="classes/computing.html#pet-simulator">CS 420 coursework</a>
+        </div>
+      </article>
+      <article class="demo-card reveal">
+        <div class="demo-copy">
+          <div class="card-meta"><span class="label">CS 420</span><span class="card-date"><time datetime="2026-02">Feb 2026</time></span></div>
+          <h3>Grading Calculator</h3>
+          <p>Calculate grades and look up classes in a sample schedule.</p>
+          <ul class="card-skills" role="list" aria-label="Skills"><li>C++</li><li>CSV parsing</li><li>Data aggregation</li><li>WebAssembly</li></ul>
+        </div>
+        <div class="demo-links">
+          <a class="button primary" href="demos/grading-calculator/index.html">Open Grading Calculator</a>
+          <a class="text-link" href="classes/computing.html#grading-calculator">CS 420 coursework</a>
+        </div>
+      </article>
+      <article class="demo-card reveal">
+        <div class="demo-copy">
+          <div class="card-meta"><span class="label">CS 496</span><span class="card-date"><time datetime="2025-03">Mar 2025</time></span></div>
+          <h3>Survival RPG</h3>
+          <p>Play a branching story generated with your OpenAI API key.</p>
+          <ul class="card-skills" role="list" aria-label="Skills"><li>Python</li><li>Decision trees</li><li>OpenAI API</li></ul>
+        </div>
+        <div class="demo-links">
+          <a class="button primary" href="demos/rpg/index.html">Open Survival RPG</a>
+          <a class="text-link" href="classes/computing.html#cs496">CS 496 coursework</a>
+          <a class="text-link" href="https://github.com/Ky13r13/cs496-rpg">Source on GitHub</a>
+        </div>
+      </article>
     </section>
 
     <section id="skills" class="wrap section skills">
-      <div class="section-heading reveal"><div><p class="label accent">TOOLKIT</p><h2>Skills &amp; tools</h2></div></div>
+      <div class="section-heading reveal"><h2>Skills &amp; tools</h2></div>
       <div class="skill-grid skill-evidence">
-        <article class="skill-card reveal"><h3>Mechanical design and manufacturing</h3><p>Translate interfaces and loads into parts that can be built, assembled, and tested. Examples include the adjustable pallet, the Jeep ring, and the gimbal mounts.</p><div class="tags"><span>SolidWorks</span><span>CATIA V5</span><span>Onshape</span><span>ANSYS</span><span>FDM and SLA printing</span><span>Welding</span><span>3D scanning</span><span>Carbon fiber</span></div></article>
-        <article class="skill-card reveal"><h3>Optics and sensor test</h3><p>Build fixtures and instrumented workflows for checking whether a sensor behaves as expected. Experience includes star field simulation, collimation, thermal-vacuum tests, and vibration data.</p><div class="tags"><span>Optomechanical fixtures</span><span>Shear plate interferometry</span><span>IMUs and gyroscopes</span><span>Rate tables</span><span>Thermal-vacuum testing</span><span>FFT analysis</span></div></article>
-        <article class="skill-card reveal"><h3>Controls and instrumentation</h3><p>Connect physical measurements to software and actuation. Work ranges from a two-axis PID prototype to PLC interference checks and laser measurement.</p><div class="tags"><span>Arduino</span><span>ESP32</span><span>PID feedback</span><span>Servo control</span><span>PLC integration</span><span>Laser sensors</span><span>DAQ</span><span>Oscilloscopes</span><span>Multimeters</span></div></article>
-        <article class="skill-card reveal"><h3>Engineering software and data</h3><p>Turn raw measurements or workbooks into repeatable analysis. The work includes serial data capture, numerical modeling, SQL pipelines, and test interfaces.</p><div class="tags"><span>Python</span><span>pandas and NumPy</span><span>MATLAB</span><span>C and C++</span><span>SQL</span><span>JavaScript</span><span>Ignition SCADA</span></div></article>
-        <article class="skill-card reveal"><h3>Verification and release</h3><p>Document how hardware was checked and how another person can repeat the work. Experience includes continuity testing, drawings, bills of materials, and qualification planning.</p><div class="tags"><span>Test automation</span><span>Continuity testing</span><span>Engineering drawings</span><span>Windchill</span><span>Bills of materials</span><span>Qualification planning</span></div></article>
+        <article class="skill-card reveal">
+          <h3>Mechanical design and manufacturing</h3>
+          <p>Translate interfaces and loads into parts that can be built, assembled, and tested. Examples include the adjustable pallet, the Jeep ring, and the gimbal mounts.</p>
+          <p class="tool-list">SolidWorks, CATIA V5, Onshape, ANSYS, FDM and SLA printing, welding, 3D scanning, carbon fiber</p>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Optics and sensor test</h3>
+          <p>Build fixtures and instrumented workflows for checking whether a sensor behaves as expected. Experience includes star field simulation, collimation, thermal-vacuum tests, and vibration data.</p>
+          <p class="tool-list">Optomechanical fixtures, shear plate interferometry, IMUs and gyroscopes, rate tables, thermal-vacuum testing, FFT analysis</p>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Controls and instrumentation</h3>
+          <p>Connect physical measurements to software and actuation. Work ranges from a two-axis PID prototype to PLC interference checks and laser measurement.</p>
+          <p class="tool-list">Arduino, ESP32, PID feedback, servo control, PLC integration, laser sensors, DAQ, oscilloscopes, multimeters</p>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Engineering software and data</h3>
+          <p>Turn raw measurements or workbooks into repeatable analysis. The work includes serial data capture, numerical modeling, SQL pipelines, and test interfaces.</p>
+          <p class="tool-list">Python, pandas and NumPy, MATLAB, C and C++, SQL, JavaScript, Ignition SCADA</p>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Verification and release</h3>
+          <p>Document how hardware was checked and how another person can repeat the work. Experience includes continuity testing, drawings, bills of materials, and qualification planning.</p>
+          <p class="tool-list">Test automation, continuity testing, engineering drawings, Windchill, bills of materials, qualification planning</p>
+        </article>
       </div>
     </section>
 
     <section id="contact" class="contact">
-      <div class="wrap contact-inner"><div><p class="label">CONTACT</p><h2>Let’s <em>talk.</em></h2></div><div><p>For engineering roles, project collaborations, or questions about a build, email me or connect on LinkedIn.</p><div class="actions"><a class="button primary" href="mailto:kyler.bock26@gmail.com">Email Kyler</a><a class="button" href="https://www.linkedin.com/in/kyler-b-2bb276214/">LinkedIn</a></div></div></div>
+      <div class="wrap contact-inner"><h2>Contact</h2><div><p>For engineering roles, project collaborations, or questions about a build, email me or connect on LinkedIn.</p><div class="actions"><a class="button primary" href="mailto:kyler.bock26@gmail.com">Email Kyler</a><a class="button secondary" href="https://www.linkedin.com/in/kyler-b-2bb276214/">LinkedIn</a></div></div></div>
     </section>
   </main>
-  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="#top">Back to top ↑</a></div></footer>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="#top">Back to top</a></div></footer>
 </body>
 </html>
