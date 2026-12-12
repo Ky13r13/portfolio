@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10141b"><title>Glass demo · Kyler Bock</title><link rel="stylesheet" href="glass.css"><script defer src="portraits.js"></script><script defer src="demo.js"></script></head>
+<body>
+<header><a href="../../index3.html#ai">Kyler Bock / AI</a><span>Interactive portfolio demo</span></header>
+<main>
+<div class="intro"><div><p class="eyebrow">Local agent workspace</p><h1>Glass agents</h1><p>One task. A team you can follow.</p></div><p class="disclosure">Scripted demonstration. All activity and check results are illustrative. No models, accounts, or local files are connected.</p></div>
+<section class="workspace" aria-label="Glass workflow demo">
+<div class="toolbar"><strong>Glass <span>/ portfolio workspace</span></strong><span id="run-state" role="status">Ready to explore</span></div>
+<div class="brief"><label for="scenario">Example task</label><select id="scenario"><option value="csv">Add CSV export to a sensor test tool</option><option value="bug">Fix missing readings in a sensor log</option></select><div class="controls"><button id="play" class="primary">Play walkthrough</button><button id="next">Next step</button><button id="reset">Reset</button></div></div>
+<div class="studio"><aside><h2>Team</h2><div id="agents"></div><p class="hint">Select an agent to inspect its role and messages.</p></aside><div class="stage"><div class="panel-heading"><h2>Communication map</h2><span id="progress">Step 0 of 5</span></div><div class="map" id="map"></div><p id="exchange" class="exchange" aria-live="polite">Choose Play walkthrough or advance one step at a time.</p><div class="inspector"><p class="eyebrow" id="provider"></p><h2 id="agent-name"></h2><p id="role"></p><p id="agent-state"></p></div></div><aside class="activity"><h2>Activity</h2><ol id="events" aria-live="polite"></ol></aside></div>
+<div class="result"><h2>Result &amp; evidence</h2><p id="result" aria-live="polite">The walkthrough will show a handoff, a check failure, a revision, and review.</p></div>
+</section>
+<section class="notes"><div><h2>Built for local projects</h2><p>The full Python dashboard starts CLI processes, prepares project context, and records messages and command evidence.</p></div><div><h2>Review with evidence</h2><p>A provider finishing a task does not prove correctness. Glass keeps command checks distinct from reviewer acceptance.</p></div><div><h2>Multiple runtimes</h2><p>The project supports Claude Agent SDK, Codex, OpenCode, and Ollama. This walkthrough uses a sample three-role team.</p></div></section>
+<nav class="controls" aria-label="Project links"><a class="back" href="../../index3.html#ai">Back to portfolio</a><a class="back" href="https://github.com/Ky13r13/glass-agents">View source on GitHub</a></nav>
+<noscript><p>Enable JavaScript to try the workflow demonstration.</p></noscript>
+</main></body></html>

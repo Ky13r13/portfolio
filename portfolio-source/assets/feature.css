@@ -164,7 +164,7 @@
   content: ""; width: 20px; height: 1px;
   background: linear-gradient(90deg, var(--violet), var(--cyan));
 }
-.tile-vessel { width: min(100%, 300px); height: auto; margin-top: 6px; border-radius: 4px; }
+.tile-chamber-photo { width: min(100%, 300px); height: auto; margin-top: 6px; border-radius: 4px; }
 .chamber-stage {
   display: grid; align-items: center;
   padding: clamp(22px, 4vw, 54px) clamp(34px, 8vw, 110px) clamp(25px, 5vw, 68px) clamp(16px, 3vw, 42px);
@@ -362,3 +362,10 @@
   html:not([data-motion="running"]) .maze-trail { animation: none; stroke-dashoffset: 0; }
   html:not([data-motion="running"]) .maze-bot, html:not([data-motion="running"]) .maze-ping { animation: none; offset-distance: 100%; }
 }
+
+/* AI project feature */
+.ai-feature { display:grid; grid-template-columns: 1.5fr 1fr; gap:2rem; align-items:center; }
+.ai-feature h3 { font-size:clamp(2rem,4vw,3.5rem); margin:.4rem 0; }
+.ai-feature p { max-width:62ch; }
+.ai-droplets { min-height:180px; background:url('../demos/glass/droplets.webp') center / contain no-repeat; }
+@media(max-width:760px) { .ai-feature { grid-template-columns:1fr; } .ai-droplets { min-height:100px; grid-row:1; } }

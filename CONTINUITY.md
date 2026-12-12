@@ -4,14 +4,16 @@ The buildless portfolio opens at `portfolio-source/index3.html`. The landing pag
 
 ## Done (recent)
 
+- 2026-11-29 — Added the 2015 homemade metal foundry under More projects, with three captioned photos of the build and cast ingots in `portfolio-source/projects/old-metal-foundry.html`.
+
+- 2026-11-28 — Changed the Glass portfolio demo accent from lime to blue, including primary button text and selected-agent borders. Browser verification remains pending under the previously documented preview restriction.
+
+- 2026-11-27 — Added AI navigation and Glass agents feature to index3.html, with a standalone browser-only demo at demos/glass/index.html. Reuses the supplied Glass droplet atlas and portrait renderer; includes two scripted scenarios, agent inspection, play/pause, stepping, reset, and clearly labeled synthetic checks. Local asset references passed. Browser verification remains pending because the sandbox refused the preview server socket; system Node is unavailable. Original Glass application sources unchanged.
+
 - 2026-11-24 — Added dates and skills to the cards, expanded Maze Car and IMU gimbal with build media and original code excerpts, and integrated the old PDF write-ups on five project pages. The gimbal uses verbatim build passages from pages 16–24.
 - 2026-11-24 — Added a MATH 543 course overview and seven homework write-ups with original plots, reports, and code. Updated ME 314 resources, shared the homepage theme with coursework, and trimmed the grid to four cards.
 - 2026-11-24 — Added the CS 496 Survival RPG to Classes and Demos. The local runner accepts a key for one story request and blocks access to the original course directory.
-- 2026-11-24 — Added Blackjack, Pet Simulator, and Grading Calculator under CS 420 and Demos. All three embed WebAssembly from the original C++ sources and link directly to the HTML entry files.
-- 2026-11-24 — Simplified homepage headings, flattened buttons and tool lists, removed ornamental badges and the keyword marquee, and added black background accents in `assets/feature.css`.
-- 2026-11-21 — Homepage restructured so résumé builds lead: bento of IMU gimbal (autoplay loop), biomimetic chamber, maze robot (animated DFS SVG), and a "CAD bench" (STL turntables + Jeep mount, fin spar, hose fitting). Side builds follow. Order is Projects → Experience → Coursework (class projects + course library) → About → Skills → Contact. New `assets/feature.css`; `portfolio.js` rewritten (no carousel or filters; adds reveals, in-view video, spotlight, active nav). Fonts load from Google Fonts: Inter Tight, Instrument Serif, and JetBrains Mono. Not yet browser-verified.
-
-- Added the looping liquid sculpture and motion controls while preserving portfolio text, media, and navigation across 23 pages.
+- 2026-11-21 through 2026-11-24 — Restructured the homepage around featured builds, added the CAD bench and liquid motion controls, simplified the styling, and shipped three original C++ demos as WebAssembly. See `portfolio-source/index3.html`, `portfolio-source/demos/`, and the verification receipts below.
 
 ## Working set
 
@@ -30,6 +32,7 @@ The buildless portfolio opens at `portfolio-source/index3.html`. The landing pag
 
 ## Receipts
 
+- 2026-11-29 — Opened the foundry card, verified the three photos at phone and desktop widths, opened the enlarged ingot photo, checked the return link, and confirmed the WebP copies carry no EXIF, XMP, or IPTC metadata.
 - 2026-11-24 — Checked the landing banner, glass portrait frame, and current-work cards at desktop, tablet, and phone widths. Verified both quick links and the project return link.
 - 2026-11-24 — Verified the biomimetic chamber leads Projects at phone, tablet, and desktop widths, including the case study link and return link. Checked its Featured label and glass artwork on phone and desktop.
 - 2026-11-24 — Added the empty headlight opening and finished Jeep photos as metadata-free web copies and checked both links at phone width.

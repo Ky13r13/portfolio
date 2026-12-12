@@ -96,5 +96,5 @@ void sendDistance() {
   long duration = pulseIn(echoPin, HIGH);
   float distance = duration * 0.034 / 2;
 
-  Serial.println(distance);  // ✅ JUST the number (e.g. 13.7)
+  Serial.println(distance);  // JUST the number (e.g. 13.7)
 }

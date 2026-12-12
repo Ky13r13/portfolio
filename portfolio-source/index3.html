@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="assets/liquid/surface.css">
   <link rel="stylesheet" href="styles/site-theme.css">
   <link rel="stylesheet" href="assets/feature.css">
+  <link rel="stylesheet" href="assets/skills.css">
+  <script defer src="assets/skills.js"></script>
   <script defer src="assets/portfolio.js"></script>
   <script defer src="assets/liquid/motion.js"></script>
 </head>
@@ -29,7 +31,9 @@
         <a href="#personal-projects">Projects</a>
         <a href="#work-projects">Experience</a>
         <a href="#classes">Classes</a>
+        <a href="#ai">AI</a>
         <a href="#demos">Demos</a>
+        <a href="#skills">Skills</a>
         <a href="#contact" class="nav-contact">Contact</a>
         <button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button>
       </nav>
@@ -93,12 +97,12 @@
             <h3>Biomimetic test chamber</h3>
             <p>A benchtop fixture for evaluating silicone aneurysm models under simulated conditions.</p>
             <ul class="card-skills" role="list" aria-label="Skills"><li>SolidWorks</li><li>Fixture design</li><li>Hydrogel selection</li><li>Experimental design</li></ul>
-            <img class="tile-vessel" src="assets/showcase/biomim.webp" width="1000" height="259" alt="CAD profile of the idealized aneurysm vessel" loading="lazy">
+            <img class="tile-chamber-photo" src="assets/bio-mim/finished-chamber.webp" width="1086" height="640" alt="Finished acrylic test chamber connected to a peristaltic pump" loading="lazy">
             <span class="tile-cta">View project</span>
           </div>
           <div class="tile-media chamber-stage">
             <div class="chamber-drawing">
-              <img src="assets/visuals/chamber-sheet.webp" width="1600" height="1036" alt="Exploded assembly drawing of the acrylic test chamber" loading="lazy">
+              <img src="assets/bio-mim/design-day-poster.webp" width="1440" height="1098" alt="Design Day poster for the Biomimetic Cerebral Aneurysm Flow System" loading="lazy">
             </div>
           </div>
         </article>
@@ -222,6 +226,18 @@
             <span class="card-summary">An OLED desk-assistant concept using an existing GTX 1080 Ti for local inference.</span>
             <ul class="card-skills" role="list" aria-label="Skills"><li>System design</li><li>OLED interfaces</li><li>Local model inference</li></ul>
           </a>
+          <a class="side-card reveal" href="projects/lint.html">
+            <div class="card-meta"><span class="label">C / Programming language · In development</span><span class="card-date">Started <time datetime="2026-11">Nov 2026</time></span></div>
+            <strong>Lint: dimension-aware language</strong>
+            <span class="card-summary">A C-based language experiment exploring quantities with dimensions built into their types, alongside numerical accuracy.</span>
+            <ul class="card-skills" role="list" aria-label="Skills"><li>C17</li><li>Type systems</li><li>Dimensional analysis</li><li>Floating-point arithmetic</li></ul>
+          </a>
+          <a class="side-card reveal" href="projects/old-metal-foundry.html">
+            <img src="assets/old-metal-foundry/foundry-cover.webp" width="760" height="400" alt="" loading="lazy" decoding="async">
+            <div class="card-meta"><span class="label">Fabrication / Metal casting</span><span class="card-date"><time datetime="2015">2015</time></span></div>
+            <strong>Homemade metal foundry</strong>
+            <span class="card-summary">An early personal build that I used to melt metal and cast small ingots.</span>
+          </a>
         </div>
       </div>
     </section>
@@ -327,6 +343,20 @@
       </div>
     </section>
 
+    <section id="ai" class="wrap section" aria-labelledby="ai-title">
+      <div class="section-heading reveal"><h2 id="ai-title">AI</h2></div>
+      <article class="side-card ai-feature reveal">
+        <div><span class="label">Python / Agent orchestration</span>
+          <h3>Glass agents</h3>
+          <p>A local workspace for Claude Agent SDK, Codex, OpenCode, and Ollama. Follow tasks, peer messages, and review evidence on a communication map.</p>
+          <p>Try a scripted walkthrough of the worker, checks, and reviewer workflow.</p>
+          <a class="button primary" href="demos/glass/index.html">Explore Glass demo</a>
+          <a class="button" href="https://github.com/Ky13r13/glass-agents">View on GitHub</a>
+        </div>
+        <div class="ai-droplets" aria-hidden="true"></div>
+      </article>
+    </section>
+
     <section id="demos" class="wrap section demos" aria-labelledby="demos-title">
       <div class="section-heading reveal"><h2 id="demos-title">Demos</h2></div>
       <article class="demo-card reveal">
@@ -381,33 +411,62 @@
     </section>
 
     <section id="skills" class="wrap section skills">
-      <div class="section-heading reveal"><h2>Skills &amp; tools</h2></div>
-      <div class="skill-grid skill-evidence">
-        <article class="skill-card reveal">
-          <h3>Mechanical design and manufacturing</h3>
-          <p>Translate interfaces and loads into parts that can be built, assembled, and tested. Examples include the adjustable pallet, the Jeep ring, and the gimbal mounts.</p>
-          <p class="tool-list">SolidWorks, CATIA V5, Onshape, ANSYS, FDM and SLA printing, welding, 3D scanning, carbon fiber</p>
-        </article>
-        <article class="skill-card reveal">
-          <h3>Optics and sensor test</h3>
-          <p>Build fixtures and instrumented workflows for checking whether a sensor behaves as expected. Experience includes star field simulation, collimation, thermal-vacuum tests, and vibration data.</p>
-          <p class="tool-list">Optomechanical fixtures, shear plate interferometry, IMUs and gyroscopes, rate tables, thermal-vacuum testing, FFT analysis</p>
-        </article>
-        <article class="skill-card reveal">
-          <h3>Controls and instrumentation</h3>
-          <p>Connect physical measurements to software and actuation. Work ranges from a two-axis PID prototype to PLC interference checks and laser measurement.</p>
-          <p class="tool-list">Arduino, ESP32, PID feedback, servo control, PLC integration, laser sensors, DAQ, oscilloscopes, multimeters</p>
-        </article>
-        <article class="skill-card reveal">
-          <h3>Engineering software and data</h3>
-          <p>Turn raw measurements or workbooks into repeatable analysis. The work includes serial data capture, numerical modeling, SQL pipelines, and test interfaces.</p>
-          <p class="tool-list">Python, pandas and NumPy, MATLAB, C and C++, SQL, JavaScript, Ignition SCADA</p>
-        </article>
-        <article class="skill-card reveal">
-          <h3>Verification and release</h3>
-          <p>Document how hardware was checked and how another person can repeat the work. Experience includes continuity testing, drawings, bills of materials, and qualification planning.</p>
-          <p class="tool-list">Test automation, continuity testing, engineering drawings, Windchill, bills of materials, qualification planning</p>
-        </article>
+      <div class="section-heading reveal"><h2>Skills &amp; tools</h2><a class="text-link" href="classes/curriculum-skills.html">Explore skills by SDSU degree and minor</a></div>
+      <div class="skills-explorer">
+        <div class="skill-map" hidden>
+          <div class="map-toolbar">
+            <p>Select a discipline to focus the map, or a skill to see the work.</p>
+            <div role="group" aria-label="Map zoom">
+              <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+              <output aria-label="Zoom level">100%</output>
+              <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+              <button type="button" data-zoom="fit">Fit all</button>
+            </div>
+          </div>
+          <div class="map-window" tabindex="0" role="region" aria-label="Engineering skills map">
+            <div class="map-sheet"><div class="map-world">
+              <svg class="map-paths" aria-hidden="true"></svg>
+              <button type="button" class="map-core" aria-label="Show all engineering skills">Engineering</button>
+            </div></div>
+          </div>
+          <dialog class="map-evidence" id="skill-evidence" aria-labelledby="skill-evidence-title">
+            <form method="dialog"><button aria-label="Close skill details">×</button></form>
+            <div class="map-evidence-body"></div>
+          </dialog>
+        </div>
+        <div class="skill-panels">
+          <div id="skills-mechanical" class="skill-panel"><h3>Mechanical</h3><details><summary>SolidWorks &amp; fixture design <span class="skill-rating" title="Self-assessed SolidWorks proficiency">5/5</span></summary>
+              <p>I have well over 400 hours of experience in SolidWorks. At Terran Orbital, I designed test fixtures and revised an existing reaction wheel’s CAD model to increase its momentum storage. At Tesla, I learned Autodesk Inventor to bring part of the material pallet design into SolidWorks.</p>
+              <ul><li><a href="#terran-orbital">Terran Orbital · Optics and Sensors</a></li><li><a href="projects/jk-jeep-mt.html" data-image="assets/showcase/jeep-headlight-opening.webp">Jeep headlight mount</a></li><li><a href="projects/pallet.html" data-image="assets/visuals/pallet-concept.webp">Modular material pallet</a></li><li><a href="projects/bio-mim.html" data-image="assets/visuals/chamber-sheet.webp">Biomimetic test chamber</a></li></ul></details>
+            <details><summary>Prototyping &amp; fit checks <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/jk-jeep-mt.html" data-image="assets/showcase/jeep-headlight-opening.webp">Jeep headlight mount</a></li><li><a href="projects/bio-mim.html" data-image="assets/visuals/chamber-sheet.webp">Biomimetic test chamber</a></li></ul></details>
+            <details><summary>Structural analysis &amp; FEA <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="projects/pallet.html" data-image="assets/visuals/pallet-concept.webp">Modular material pallet</a></li><li><a href="classes/me304.html" data-image="assets/visuals/rib-simulation.webp">Mechanics of materials</a></li><li><a href="classes/me314.html" data-image="assets/visuals/torsion-assembly.webp">Mechanical component design</a></li></ul></details>
+            <details><summary>Autodesk Inventor</summary><p>I used Inventor when moving part of the Tesla material pallet design into SolidWorks.</p><ul><li><a href="projects/pallet.html" data-image="assets/visuals/pallet-concept.webp">Modular material pallet</a></li></ul></details>
+            <details><summary>ANSYS structural simulation</summary><p>I used ANSYS to inspect the material pallet under load.</p><ul><li><a href="projects/pallet.html" data-image="assets/visuals/pallet-concept.webp">Modular material pallet</a></li></ul></details>
+            <details><summary>3D printing</summary><p>I printed and fit-checked successive designs for the Jeep headlight mount.</p><ul><li><a href="projects/jk-jeep-mt.html" data-image="assets/showcase/jeep-headlight-opening.webp">Jeep headlight mount</a></li></ul></details>
+            <details><summary>Load paths &amp; fatigue analysis</summary><ul><li><a href="classes/me314.html">Torsion-bar and gearbox design</a></li></ul></details>
+            <details><summary>Fluid mechanics experiments</summary><ul><li><a href="classes/ae341.html">Jet force, pressure loss and discharge</a></li></ul></details></div>
+          <div id="skills-electrical" class="skill-panel"><h3>Electrical</h3><details><summary>Analog circuits &amp; measurement <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/pedal.html" data-image="assets/visuals/pedal-clipping.webp">Gain &amp; distortion pedal</a></li><li><a href="classes/mechatronics.html" data-image="assets/showcase/mechatronics-bode.webp">Mechatronics and instrumentation</a></li></ul></details>
+            <details><summary>Embedded sensors &amp; motor control <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/maze-car.html" data-image="assets/maze-car/build-ultrasonic.webp">Maze-solving robot</a></li><li><a href="projects/imu-gimbal.html" data-image="assets/imu-gimbal/build-soldering.webp">Two-axis IMU gimbal</a></li></ul></details>
+            <details><summary>Feedback control &amp; PID tuning <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="projects/imu-gimbal.html" data-image="assets/imu-gimbal/build-soldering.webp">Two-axis IMU gimbal</a></li></ul></details>
+            <details><summary>ESP32-CAM</summary><p>I used an Arduino Uno as a USB-to-serial bridge to program the ESP32-CAM for the gimbal.</p><ul><li><a href="projects/imu-gimbal.html#debug" data-image="assets/imu-gimbal/build-soldering.webp">ESP32 communication</a></li></ul></details>
+            <details><summary>Arduino firmware</summary><p>The maze rover’s Arduino sketch turned serial commands into motor actions and ultrasonic readings.</p><ul><li><a href="projects/maze-car.html#architecture" data-image="assets/maze-car/build-ultrasonic.webp">Maze rover firmware</a></li></ul></details>
+            <details><summary>I²C sensor debugging</summary><p>I used a bus scanner while bringing up the gimbal’s IMU.</p><ul><li><a href="projects/imu-gimbal.html#scan-excerpt" data-image="assets/imu-gimbal/build-soldering.webp">ESP32 I²C scanner</a></li></ul></details></div>
+          <div id="skills-software" class="skill-panel"><h3>Software</h3><details><summary>Python &amp; test automation <span class="skill-rating" title="Self-assessed proficiency">5/5</span></summary><ul><li><a href="projects/rate-table-controller.html" data-image="assets/visuals/rate-table.webp">Python rate table controller</a></li><li><a href="projects/actuator-analysis.html" data-image="assets/visuals/actuator-workflow.webp">Actuator failure-trend analysis</a></li></ul></details>
+            <details><summary>C++ &amp; object-oriented design <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="classes/computing.html" data-image="assets/showcase/quantum-circuit.webp">Computer science projects</a></li></ul></details>
+            <details><summary>Data analysis &amp; SQL <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="projects/launch-analysis.html" data-image="assets/showcase/launch-analysis.webp">Launch landing analysis</a></li><li><a href="projects/software-studies.html" data-image="assets/visuals/bank-output.webp">Data pipelines and web interfaces</a></li></ul></details>
+            <details><summary>Numerical modeling <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="classes/math543.html">Numerical matrix analysis</a></li><li><a href="classes/ae341.html" data-image="assets/visuals/jet-bench.webp">Experimental fluid mechanics</a></li></ul></details>
+            <details><summary>MATLAB</summary><p>I used MATLAB to compare numerical methods and measure how sensitive their results were to rounding.</p><ul><li><a href="classes/math543.html">Numerical matrix analysis</a></li></ul></details>
+            <details><summary>SQLite</summary><p>My data pipeline loaded transformed records into SQLite so I could query the results.</p><ul><li><a href="projects/software-studies.html" data-image="assets/visuals/bank-output.webp">Data pipelines and web interfaces</a></li></ul></details>
+            <details><summary>Numerical linear algebra</summary><ul><li><a href="classes/math543.html">MATH 543 · Conditioning, factorization and eigenvalues</a></li></ul></details>
+            <details><summary>Graph traversal</summary><ul><li><a href="projects/maze-car.html#search">Maze rover · Depth-first search</a></li></ul></details></div>
+          <div id="skills-optics" class="skill-panel"><h3>Optics &amp; test</h3><details><summary>Optical alignment <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="#terran-orbital">Terran Orbital · Optics and Sensors</a></li></ul></details>
+            <details><summary>Environmental qualification <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="#terran-orbital">Terran Orbital · Optics and Sensors</a></li></ul></details>
+            <details><summary>Instrumentation &amp; data acquisition <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/capacitor-discharge.html" data-image="assets/showcase/capacitor-discharge.webp">Capacitor discharge analyzer</a></li><li><a href="projects/rate-table-controller.html" data-image="assets/visuals/rate-table.webp">Python rate table controller</a></li><li><a href="classes/ae341.html" data-image="assets/visuals/jet-bench.webp">Experimental fluid mechanics</a></li></ul></details>
+            <details><summary>FFT vibration analysis</summary><p>I used FFT analysis to investigate vibration in IMU test data.</p><ul><li><a href="#terran-orbital">Terran Orbital · IMU qualification</a></li></ul></details>
+            <details><summary>Shear plate interferometry</summary><p>I checked collimation with a shear plate interferometer while working on a star-field simulator.</p><ul><li><a href="#terran-orbital">Terran Orbital · Star tracker qualification</a></li></ul></details>
+            <details><summary>Classical mechanics modeling</summary><ul><li><a href="classes/physics.html#classical">PHYS 350 · Forces and conservation</a></li></ul></details>
+            <details><summary>Photoelectric modeling</summary><ul><li><a href="classes/physics.html#modern">PHYS 354 · Threshold frequency</a></li></ul></details></div>
+        </div>
       </div>
     </section>
 

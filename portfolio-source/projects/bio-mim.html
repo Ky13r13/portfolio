@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d0d11">
+  <meta name="theme-color" content="#050506">
   <title>Biomimetic test chamber · Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <link rel="stylesheet" href="../styles/site-theme.css">
   <script defer src="../assets/liquid/motion.js"></script>
 </head>
 <body>
@@ -25,16 +26,20 @@
     <h1>Biomimetic test chamber</h1>
     <p class="case-lead">A team-designed benchtop platform for studying an idealized silicone aneurysm model inside a controlled, optically accessible fixture.</p>
     <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#need">Why a physical test chamber?</a><a href="#subsystems">Three subsystems</a><a href="#verification">Design targets and verification</a></nav>
+    <nav class="case-nav" aria-label="On this page"><a href="#contribution">My contribution</a><a href="#need">Why a physical test chamber?</a><a href="#subsystems">Three subsystems</a><a href="#verification">Material selection and flow estimates</a><a href="#running">Chamber in operation</a><a href="#poster">Design Day</a></nav>
     <div class="case-body">
 
+    <section id="contribution"><h2>My contribution</h2>
+<p>I led the senior design team. I modeled the aneurysm geometries in SolidWorks and proposed using a 3D-printed, water-soluble PVA core to form the hollow silicone vessel. I helped my teammates coat the core with silicone. Once the silicone cured, the core could be dissolved to leave the flow passage.</p>
+<p>I cut and machined the acrylic panels using a waterjet and a mill, then assembled the test chamber. I also helped my teammates conduct material tests for the project.</p>
+    </section>
     <section id="need"><h2>Why a physical test chamber?</h2>
 <p>A benchtop model lets a researcher observe the vessel surrogate, change one test condition at a time, and repeat a setup across specimens. The fixture design separates the specimen geometry, the surrounding tissue surrogate, and the containment chamber so those components can be studied independently.</p>
     </section>
     <section id="subsystems"><h2>Three subsystems</h2>
 <p><strong>Vessel phantom.</strong> A revolved spline in SolidWorks represents a fusiform shape, with a gradual transition from the parent vessel into the enlargement. The geometry is an idealization for a controlled experiment.</p>
 <p><strong>Tissue surrogate.</strong> The design explored transparent hydrogel materials as mechanical support for the phantom. Stiffness and optical visibility affect different parts of the experiment and need to be evaluated separately.</p>
-<p><strong>Containment.</strong> The acrylic assembly provides visibility and mechanical support. The drawing package defines panels and interfaces. The design brief also considers future connections for fluid circulation and instrumentation.</p>
+<p><strong>Containment.</strong> The acrylic assembly provides visibility and mechanical support. The drawing package defines panels and interfaces. A peristaltic pump circulates fluid through the vessel model.</p>
 <p><a href="../assets/showcase/chamber-assembly.pdf">View the chamber assembly drawing (PDF)</a></p>
 
       <figure class="evidence-figure">
@@ -42,8 +47,52 @@
         <figcaption>The team drawing shows how the chamber panels locate around the specimen. The adjacent parts list ties each callout to a component.</figcaption>
       </figure>
 </section>
-    <section id="verification"><h2>Design targets and verification</h2>
-<p>The supplied materials include a design brief, CAD screenshots, and a chamber assembly drawing. They document the proposed system and its interfaces. Verification would involve checking fixture sealing, specimen repeatability, optical visibility, and whether measured material properties match the intended range. The available references establish the design stage and its priorities.</p><div class="gallery"><figure class="case-visual"><a href="../assets/showcase/biomim.webp"><img src="../assets/showcase/biomim.webp" alt="CAD profile of the idealized vessel" loading="lazy"></a><figcaption>Idealized vessel geometry.</figcaption></figure><figure class="case-visual"><img src="../assets/bio-mim/drawingidea.png" alt="Reference drawing used to define the vessel geometry" loading="lazy"><figcaption>Geometry reference used during design.</figcaption></figure></div>
+    <section id="verification"><h2>Material selection and flow estimates</h2>
+<p>Our team selected SortaClear 40A silicone after comparing candidate materials with published cerebral artery properties. For the surrounding tissue, we compared the elastic modulus of a gelatin–agarose hydrogel with mouse brain reference data at 10% strain and 0.05 Hz.</p>
+<p>For water at 37 °C and an assumed 3/8-inch inlet diameter, our calculated mean inlet velocity ranged from 0.117 m/s at 500 mL/min to 0.351 m/s at 1,500 mL/min. The corresponding inlet Reynolds numbers were approximately 1,600 and 4,800.</p>
+<div class="gallery"><figure class="case-visual"><a href="../assets/bio-mim/finished-chamber.webp"><img src="../assets/bio-mim/finished-chamber.webp" alt="Finished acrylic test chamber connected to a peristaltic pump" loading="lazy"></a><figcaption>The assembled chamber and pump on the test bench.</figcaption></figure><figure class="case-visual"><img src="../assets/bio-mim/drawingidea.png" alt="Reference drawing used to define the vessel geometry" loading="lazy"><figcaption>Geometry reference used during design.</figcaption></figure></div>
+    </section>
+    <section id="running">
+      <h2>Chamber in operation</h2>
+      <div class="gallery">
+        <figure class="evidence-figure">
+          <video controls playsinline preload="none" poster="../assets/bio-mim/chamber-2130.webp" aria-label="Close-up of the clear vessel at its widest point."><source src="../assets/bio-mim/chamber-2130.mp4" type="video/mp4"></video>
+          <figcaption>Close-up of the clear vessel at its widest point.</figcaption>
+        </figure>
+        <figure class="evidence-figure">
+          <video controls playsinline preload="none" poster="../assets/bio-mim/chamber-2133.webp" aria-label="Side view along the vessel inside the chamber."><source src="../assets/bio-mim/chamber-2133.mp4" type="video/mp4"></video>
+          <figcaption>Side view along the vessel inside the chamber.</figcaption>
+        </figure>
+        <figure class="evidence-figure">
+          <video controls playsinline preload="none" poster="../assets/bio-mim/chamber-2142.webp" aria-label="The red vessel model during the demonstration."><source src="../assets/bio-mim/chamber-2142.mp4" type="video/mp4"></video>
+          <figcaption>The red vessel model during the demonstration.</figcaption>
+        </figure>
+        <figure class="evidence-figure">
+          <a href="../assets/bio-mim/vessel-detail.webp"><img src="../assets/bio-mim/vessel-detail.webp" alt="Red vessel model seen through the clear chamber wall" loading="lazy" decoding="async"></a>
+          <figcaption>Detail of the model at the presentation table.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="poster">
+      <h2>Design Day</h2>
+      <div class="gallery">
+        <figure class="evidence-figure">
+          <a href="../assets/bio-mim/design-day-setup.webp"><img src="../assets/bio-mim/design-day-setup.webp" alt="Test chamber, pump, tubing and poster on the outdoor display table" loading="lazy" decoding="async"></a>
+          <figcaption>Our finished setup at SDSU Design Day.</figcaption>
+        </figure>
+        <figure class="evidence-figure">
+          <a href="../assets/bio-mim/design-day-team.webp"><img src="../assets/bio-mim/design-day-team.webp" alt="Project team standing behind the chamber and poster" loading="lazy" decoding="async"></a>
+          <figcaption>The senior design team at our display.</figcaption>
+        </figure>
+        <figure class="evidence-figure">
+          <a href="../assets/bio-mim/design-day-kyler.webp"><img src="../assets/bio-mim/design-day-kyler.webp" alt="Kyler Bock beside the project poster" loading="lazy" decoding="async"></a>
+          <figcaption>Kyler Bock at Design Day.</figcaption>
+        </figure>
+      </div>
+      <figure class="evidence-figure">
+        <a href="../assets/bio-mim/Design%20Day%20Poster.pdf"><img src="../assets/bio-mim/design-day-poster.webp" alt="Open the Biomimetic Cerebral Aneurysm Flow System poster as a PDF" loading="lazy" decoding="async"></a>
+        <figcaption><a href="../assets/bio-mim/Design%20Day%20Poster.pdf">View the full-resolution poster (PDF)</a></figcaption>
+      </figure>
     </section>
     </div>
     </div>
