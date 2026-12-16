@@ -369,3 +369,18 @@
 .ai-feature p { max-width:62ch; }
 .ai-droplets { min-height:180px; background:url('../demos/glass/droplets.webp') center / contain no-repeat; }
 @media(max-width:760px) { .ai-feature { grid-template-columns:1fr; } .ai-droplets { min-height:100px; grid-row:1; } }
+
+.tile-oxy {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  align-items: center;
+  background: radial-gradient(ellipse at top left, #38cfd51a, transparent 60%), var(--glass);
+}
+.tile-oxy .tile-feature-label::before { background: linear-gradient(90deg, #60e7ff, #ffd174); }
+.tile-oxy h3 { font-size: clamp(2rem, 4vw, 3.7rem); }
+.tile-oxy > img { width: 100%; height: auto; padding: clamp(10px, 2vw, 28px); }
+@media (max-width: 820px) {
+  .tile-oxy { grid-template-columns: minmax(0, 1fr); }
+  .tile-oxy > img { padding-top: 0; }
+}

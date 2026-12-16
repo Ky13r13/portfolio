@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050506">
+  <title>Oxiranyl — 3D Molecular Docking &amp; Thermal Density Visualization · Kyler Bock</title>
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <link rel="stylesheet" href="../styles/site-theme.css">
+  <link rel="stylesheet" href="../styles/project-detail.css">
+  <link rel="stylesheet" href="../styles/oxiranyl.css">
+  <script defer src="../assets/liquid/motion.js"></script>
+</head>
+<body>
+  <div class="liquid-field" aria-hidden="true">
+    <div class="flow-light"></div>
+    <div class="field-drop field-drop-near"></div>
+    <div class="field-drop field-drop-far"></div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
+      <nav aria-label="Main navigation">
+        <a href="../index3.html#personal-projects">Back to projects</a>
+        <a class="nav-contact" href="../index3.html#contact">Contact</a>
+        <button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="case-main oxy">
+    <div class="overview">
+      <div>
+        <span class="merge-badge">Merged Open-Source Contribution</span>
+        <h1>Oxiranyl <span>— 3D Molecular Docking &amp; Thermal Density Visualization</span></h1>
+        <p class="case-lead">Where do six docking runs agree? I built a 3D view that lets you compare a single molecule’s orientation against the best-scoring pose from each run.</p>
+        <p class="stack">Rust · wgpu · WGSL · JavaScript · Metal</p>
+        <a class="button primary" href="https://github.com/Snifim/oxiranyl/pull/2">View Merged Pull Request ↗</a>
+      </div>
+      <div class="captures" role="group" aria-label="Compare Oxiranyl screenshots">
+        <input type="radio" name="view" id="leaders" checked><label for="leaders">Six leaders</label>
+        <input type="radio" name="view" id="sticks"><label for="sticks">Pose sticks</label>
+        <input type="radio" name="view" id="all"><label for="all">All 26 poses</label>
+        <div class="frames" aria-live="polite">
+          <figure class="leaders">
+            <a href="../assets/oxiranyl/thermal-leaders.webp"><img src="../assets/oxiranyl/thermal-leaders.webp" width="1024" height="642" alt="A pink ligand extends beyond a cyan cloud in a gray protein cutaway. The grid highlights run 1, rank 2."></a>
+            <figcaption>The pink sticks show run 1’s second-ranked pose. The cyan cloud still contains only the six run leaders.</figcaption>
+          </figure>
+          <figure class="sticks">
+            <a href="../assets/oxiranyl/thermal-sticks.webp"><img src="../assets/oxiranyl/thermal-sticks.webp" width="1024" height="642" alt="Colored stick models cross one another in the ABL kinase pocket."></a>
+            <figcaption>All 26 orientations share one coordinate frame. The individual bonds are easy to trace at the edges and hard to separate in the center.</figcaption>
+          </figure>
+          <figure class="all">
+            <a href="../assets/oxiranyl/thermal-all.webp"><img src="../assets/oxiranyl/thermal-all.webp" width="1024" height="642" alt="A cyan rank-one ligand sits inside the multicolored density cloud for all six runs."></a>
+            <figcaption>All 26 poses contribute to the cloud. Color shows the local mean docking score, with the selected rank-one pose drawn in cyan.</figcaption>
+          </figure>
+        </div>
+        <p class="hint">Select an image to open it at full resolution.</p>
+      </div>
+    </div>
+    <section>
+      <h2>From a score to a shape</h2>
+      <p><a href="https://github.com/Snifim/oxiranyl">Snifim’s Oxiranyl</a> lets you inspect molecular structures and docking results in 3D. Its imatinib example has 26 saved orientations, or poses, in the binding pocket of ABL kinase. A table can tell you that the first two poses in run 1 scored −13.297 and −11.329 kcal/mol. Where does the molecule actually move?</p>
+      <p>I made the color-coded score heatmap a control for the 3D viewer. Select a cell to overlay that pose, hide the sticks to isolate the cloud, or adjust transparency to see through it. Switching to the six leaders keeps the camera and score range fixed. Picking a lower rank changes the overlay without changing the reference cloud.</p>
+    </section>
+    <section>
+      <h2>Reading the cloud</h2>
+      <div class="key">
+        <div><h3>Color · local score</h3><div class="scale"><span>Lower</span><span>Higher</span></div>
+          <p>Cyan marks a lower weighted mean AutoDock Vina score. Gold marks a higher one. Each region takes its color from the poses that pass through it.</p></div>
+        <div><h3>Opacity · spatial overlap</h3><div class="scale depth"><span>Fainter</span><span>Denser</span></div>
+          <p>Overlapping poses make the cloud more opaque. Looking through a deeper part of the cloud also increases opacity. Rotate the pocket to check the overlap from another angle.</p></div>
+      </div>
+      <h3>One contribution per pose</h3>
+      <p>Counting every nearby atom would give a dense ring too much influence. I kept the saved receptor coordinates and used only the nearest atom from each pose at each grid point. Its weight falls off as a Gaussian with σ = 0.8 Å and a cutoff of 2.4 Å.</p>
+      <h3>Two renderers, one scoring method</h3>
+      <p>On desktop, my Rust code packs occupancy and weighted score into a filterable 3D texture. A WGSL fragment shader uses wgpu to sample the volume along each viewing ray and accumulate color and opacity on the GPU. I wrote a JavaScript software renderer for browsers using the same definitions of score and overlap.</p>
+      <h3>Keeping thermodynamics separate</h3>
+      <p>I also added a binding free-energy calculator using <strong>ΔG° = RT ln(K<sub>d</sub> / 1 M)</strong>. It takes a supplied dissociation constant and temperature. The docking scores alone give neither an experimental binding free energy nor the probability of a pose.</p>
+    </section>
+    <section>
+      <h2>Cross-platform verification</h2>
+      <p>Snifim merged <a href="https://github.com/Snifim/oxiranyl/pull/2/files">my changes as Ky13r13</a> into Oxiranyl. I extended the existing Mac packaging checks to compile the translated density shader with Apple’s Metal compiler.</p>
+      <p>In GitHub Actions, the <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137050754">Windows release build</a> passed 14 tests and the <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137051153">Apple Silicon build</a> passed 15. Each suite ignored three tests. The hosted Mac also opened an application window.</p>
+      <p>After the merge, <a href="https://github.com/Snifim/oxiranyl/commit/b3c5759823df596498d4f7436b57e49ec260a8be">Snifim added numerical checks and a capture tool</a>. The three images above come from that <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49714414123/job/153142549186">render check</a> on a hosted Apple Silicon Mac with a virtual Metal adapter.</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>
+</body>
+</html>

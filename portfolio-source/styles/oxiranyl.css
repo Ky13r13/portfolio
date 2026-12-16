@@ -1,0 +1,75 @@
+.overview, .key {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(24px, 3vw, 44px);
+  align-items: center;
+}
+.oxy h1 { font-size: clamp(3rem, 6vw, 5rem); }
+.oxy h1 span {
+  display: block;
+  margin-top: 12px;
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  letter-spacing: -.035em;
+  line-height: 1.14;
+}
+.oxy .case-lead { font-size: 1.12rem; }
+.merge-badge, .oxy .stack {
+  font: 600 .83rem/1.6 var(--mono);
+  color: #94eaff;
+}
+.merge-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border: 1px solid #64ddff55;
+  border-radius: 6px;
+  background: #42cfff0e;
+}
+.oxy .stack { margin: 18px 0; color: var(--text); }
+.captures {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  position: relative;
+  padding: clamp(8px, 1.3vw, 18px);
+  border: 1px solid var(--line);
+  border-radius: var(--tile-radius);
+  background: var(--glass);
+  box-shadow: var(--highlight), var(--pane-shadow);
+}
+.captures input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.captures label {
+  cursor: pointer;
+  text-align: center;
+  padding: 12px 2px;
+  font-size: clamp(.8rem, 1.5vw, .98rem);
+  border-bottom: 2px solid var(--line);
+}
+.captures label:hover { background: #ffffff12; }
+.captures input:checked + label { color: #94eaff; background: #42cfff12; border-color: currentColor; }
+.captures input:focus-visible + label, .oxy a:focus-visible { outline: 2px solid #ffd174; outline-offset: 2px; }
+.frames, .hint { grid-column: 1 / -1; }
+.frames { margin-top: 14px; }
+.frames figure { display: none; }
+#leaders:checked ~ .frames .leaders,
+#sticks:checked ~ .frames .sticks,
+#all:checked ~ .frames .all { display: block; }
+.frames a { display: block; cursor: zoom-in; }
+.frames img { width: 100%; height: auto; }
+.oxy figcaption { font-size: .96rem; color: var(--text); }
+.oxy .hint { font-size: .85rem; margin-top: 6px; }
+.oxy section { max-width: 850px; margin-inline: auto; }
+.key { grid-template-columns: 1fr 1fr; align-items: start; }
+.key h3 { margin-top: 0; }
+.scale {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 5px;
+  margin-bottom: 10px;
+  border-top: 5px solid;
+  border-image: linear-gradient(90deg, #60e7ff, #ffd174) 1;
+  font: .83rem/1.5 var(--mono);
+}
+.depth { border-image: linear-gradient(90deg, #60e7ff22, #60e7ff) 1; }
+@media (max-width: 880px) {
+  .overview, .key { grid-template-columns: minmax(0, 1fr); }
+  .oxy { padding-top: 32px; }
+}
