@@ -73,3 +73,29 @@
   .overview, .key { grid-template-columns: minmax(0, 1fr); }
   .oxy { padding-top: 32px; }
 }
+
+.oxy .pose-films {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+  gap: 20px;
+  margin-block: 22px;
+}
+.pose-films figure { min-width: 0; }
+.oxy .pose-films video {
+  display: block;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+.oxy .pose-films figcaption { color: var(--muted); }
+.pose-films strong { color: var(--text); }
+.oxy .compare-poses {
+  font: inherit;
+  font-weight: 600;
+  color: #94eaff;
+  cursor: pointer;
+  background: #42cfff12;
+  border-color: #64ddff55;
+}
+.compare-poses[hidden] { display: none; }
+.compare-poses:focus-visible { outline: 2px solid #ffd174; outline-offset: 3px; }

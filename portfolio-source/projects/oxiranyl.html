@@ -34,8 +34,8 @@
       <div>
         <span class="merge-badge">Merged Open-Source Contribution</span>
         <h1>Oxiranyl <span>— 3D Molecular Docking &amp; Thermal Density Visualization</span></h1>
-        <p class="case-lead">Where do six docking runs agree? I built a 3D view that lets you compare a single molecule’s orientation against the best-scoring pose from each run.</p>
-        <p class="stack">Rust · wgpu · WGSL · JavaScript · Metal</p>
+        <p class="case-lead">I built the Rust backend for Oxiranyl’s move from the browser to a standalone Windows app. Molecular models rendered faster on our desktop, and I used the new viewer to show where six docking runs agree.</p>
+        <p class="stack">Rust · Vulkan · CUDA · wgpu · WGSL · JavaScript · Metal</p>
         <a class="button primary" href="https://github.com/Snifim/oxiranyl/pull/2">View Merged Pull Request ↗</a>
       </div>
       <div class="captures" role="group" aria-label="Compare Oxiranyl screenshots">
@@ -60,32 +60,77 @@
       </div>
     </div>
     <section>
-      <h2>From a score to a shape</h2>
-      <p><a href="https://github.com/Snifim/oxiranyl">Snifim’s Oxiranyl</a> lets you inspect molecular structures and docking results in 3D. Its imatinib example has 26 saved orientations, or poses, in the binding pocket of ABL kinase. A table can tell you that the first two poses in run 1 scored −13.297 and −11.329 kcal/mol. Where does the molecule actually move?</p>
+      <h2>Native Rust desktop app with Vulkan and CUDA</h2>
+      <p>When I started helping my roommate with <a href="https://github.com/Snifim/oxiranyl">Oxiranyl</a>, we could only inspect molecular structures in the browser. I wanted to make rotating a protein and exploring its binding pocket feel more responsive. The <a href="https://github.com/Snifim/oxiranyl/commit/2fa6acdb83c095f49a213939e15494e35add1881">native desktop port</a> compiles to a Windows executable that opens its own window without starting a local web server.</p>
+      <p>I split the GPU work into two jobs. Vulkan draws the 3D scene through wgpu. CUDA calculates the density grid used to build molecular surfaces. If CUDA is unavailable, Rust computes the grid on the CPU while Vulkan keeps drawing on the GPU.</p>
+      <p>On our <a href="https://github.com/Snifim/oxiranyl/blob/2fa6acdb83c095f49a213939e15494e35add1881/docs/native.md">GeForce RTX 4070 SUPER desktop</a>, rotating a structure felt faster than it did in the browser. The viewer used saved results from the existing chemistry engines. We didn’t time docking searches or measure a frame-rate gain.</p>
+    </section>
+    <section>
+      <h2>Interactive docking score heatmap</h2>
+      <p>Once we had the desktop viewer, I tackled a second problem in <a href="https://github.com/Snifim/oxiranyl/pull/2">pull request #2</a>. Oxiranyl’s imatinib example has 26 saved orientations, or poses, in the binding pocket of ABL kinase. A table can tell you that the first two poses in run 1 scored −13.297 and −11.329 kcal/mol. Where does the molecule actually move?</p>
       <p>I made the color-coded score heatmap a control for the 3D viewer. Select a cell to overlay that pose, hide the sticks to isolate the cloud, or adjust transparency to see through it. Switching to the six leaders keeps the camera and score range fixed. Picking a lower rank changes the overlay without changing the reference cloud.</p>
     </section>
     <section>
-      <h2>Reading the cloud</h2>
+      <h2>Stick models and thermal density clouds</h2>
+      <p>Both clips show the same 26 imatinib poses. Follow the pink sticks at the bend in the molecule. In the first view, the other poses cross over them. In the second, the cloud shows where those poses cluster around the selection.</p>
+      <div class="pose-films">
+        <figure>
+          <video controls playsinline muted preload="none" width="896" height="560" poster="../assets/oxiranyl/sticks.webp" src="../assets/oxiranyl/sticks.mp4" aria-label="Rotating ABL pocket with 26 imatinib stick models" aria-describedby="sticks-caption"></video>
+          <figcaption id="sticks-caption"><strong>Stick models</strong> · The thicker pink bonds mark run 1, rank 2.</figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline muted preload="none" width="896" height="560" poster="../assets/oxiranyl/cloud.webp" src="../assets/oxiranyl/cloud.mp4" aria-label="Rotating ABL pocket with a thermal density cloud" aria-describedby="cloud-caption"></video>
+          <figcaption id="cloud-caption"><strong>Thermal density cloud</strong> · The same pink pose stays visible inside the volume.</figcaption>
+        </figure>
+      </div>
+      <button class="button secondary compare-poses" type="button" hidden>Play both views</button>
+      <p class="hint">I rendered these silent clips frame by frame with Oxiranyl’s JavaScript viewer using the same camera path. Playback speed is fixed for comparison.</p>
+    </section>
+    <section>
+      <h2>Docking scores and spatial overlap</h2>
       <div class="key">
         <div><h3>Color · local score</h3><div class="scale"><span>Lower</span><span>Higher</span></div>
           <p>Cyan marks a lower weighted mean AutoDock Vina score. Gold marks a higher one. Each region takes its color from the poses that pass through it.</p></div>
         <div><h3>Opacity · spatial overlap</h3><div class="scale depth"><span>Fainter</span><span>Denser</span></div>
           <p>Overlapping poses make the cloud more opaque. Looking through a deeper part of the cloud also increases opacity. Rotate the pocket to check the overlap from another angle.</p></div>
       </div>
-      <h3>One contribution per pose</h3>
+      <h3>Gaussian weighting by nearest atom</h3>
       <p>Counting every nearby atom would give a dense ring too much influence. I kept the saved receptor coordinates and used only the nearest atom from each pose at each grid point. Its weight falls off as a Gaussian with σ = 0.8 Å and a cutoff of 2.4 Å.</p>
-      <h3>Two renderers, one scoring method</h3>
+      <h3>GPU and JavaScript volume rendering</h3>
       <p>On desktop, my Rust code packs occupancy and weighted score into a filterable 3D texture. A WGSL fragment shader uses wgpu to sample the volume along each viewing ray and accumulate color and opacity on the GPU. I wrote a JavaScript software renderer for browsers using the same definitions of score and overlap.</p>
-      <h3>Keeping thermodynamics separate</h3>
+      <h3>Binding free-energy calculator</h3>
       <p>I also added a binding free-energy calculator using <strong>ΔG° = RT ln(K<sub>d</sub> / 1 M)</strong>. It takes a supplied dissociation constant and temperature. The docking scores alone give neither an experimental binding free energy nor the probability of a pose.</p>
     </section>
     <section>
-      <h2>Cross-platform verification</h2>
+      <h2>Windows and macOS build verification</h2>
       <p>Snifim merged <a href="https://github.com/Snifim/oxiranyl/pull/2/files">my changes as Ky13r13</a> into Oxiranyl. I extended the existing Mac packaging checks to compile the translated density shader with Apple’s Metal compiler.</p>
       <p>In GitHub Actions, the <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137050754">Windows release build</a> passed 14 tests and the <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137051153">Apple Silicon build</a> passed 15. Each suite ignored three tests. The hosted Mac also opened an application window.</p>
       <p>After the merge, <a href="https://github.com/Snifim/oxiranyl/commit/b3c5759823df596498d4f7436b57e49ec260a8be">Snifim added numerical checks and a capture tool</a>. The three images above come from that <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49714414123/job/153142549186">render check</a> on a hosted Apple Silicon Mac with a virtual Metal adapter.</p>
     </section>
   </main>
+  <script>
+    const films = [...document.querySelectorAll('.pose-films video')];
+    const compare = document.querySelector('.compare-poses');
+    compare.hidden = false;
+    function updatePlayback() {
+      compare.textContent = films.some(film => !film.paused) ? 'Pause playback' : 'Play both views';
+    }
+    for (const film of films) {
+      film.addEventListener('play', updatePlayback);
+      film.addEventListener('pause', updatePlayback);
+    }
+    compare.addEventListener('click', () => {
+      if (films.some(film => !film.paused)) {
+        films.forEach(film => film.pause());
+        return;
+      }
+      const start = films.some(film => film.ended) ? 0 : Math.min(...films.map(film => film.currentTime));
+      for (const film of films) {
+        film.currentTime = start;
+        film.play().catch(updatePlayback);
+      }
+    });
+  </script>
   <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>
 </body>
 </html>
