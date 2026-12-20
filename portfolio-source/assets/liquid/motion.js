@@ -1,6 +1,5 @@
 (() => {
   const root = document.documentElement;
-  const field = document.querySelector('.liquid-field');
   const toggle = document.querySelector('.motion-toggle');
   const sculpture = document.querySelector('.liquid-sculpture');
   const film = document.querySelector('.alloy-film');
@@ -67,8 +66,6 @@
   }
 
   function positionLayers() {
-    field.style.setProperty('--drift-x', `${x * -23}px`);
-    field.style.setProperty('--drift-y', `${y * -18}px`);
     if (sculpture && !glass) {
       sculpture.style.setProperty('--attract-x', `${x * 30}px`);
       sculpture.style.setProperty('--attract-y', `${y * 23}px`);
@@ -93,6 +90,7 @@
   }
 
   function aim(horizontal, vertical) {
+    if (!sculpture || glass) return;
     targetX = horizontal;
     targetY = vertical;
     if (!frame) {
@@ -125,7 +123,6 @@
     glass?.setOptions({ motion: prismMotion() });
     toggle.ariaLabel = running ? 'Pause ambient motion' : 'Resume ambient motion';
     toggle.title = toggle.ariaLabel;
-    field.classList.toggle('field-suspended', document.hidden);
     if (!running || document.hidden) reset();
     syncFilm();
   }

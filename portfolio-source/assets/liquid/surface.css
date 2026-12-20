@@ -11,46 +11,7 @@
 }
 html { background: #090a18; }
 body { background: transparent; isolation: isolate; }
-.liquid-field {
-  position: fixed; z-index: -1; inset: 0; overflow: hidden; pointer-events: none;
-  background:
-    radial-gradient(ellipse at 72% 1%, #5149a5 0%, transparent 49%),
-    radial-gradient(ellipse at 2% 97%, #313674 0%, transparent 57%),
-    linear-gradient(115deg, #0b101e 9%, #131332 52%, #12142e);
-}
-.flow-light {
-  position: absolute; inset: -15%; opacity: .9;
-  background:
-    radial-gradient(ellipse 28% 42% at 81% 64%, #8b64ee70, transparent 85%),
-    radial-gradient(ellipse 17% 43% at 27% 3%, #7188ff65, transparent 90%),
-    radial-gradient(ellipse 35% 16% at 24% 92%, #697fffa1, transparent 91%);
-  animation: light-drift 18s ease-in-out infinite alternate;
-}
-.field-drop {
-  position: absolute; background: url(droplet.webp) center / contain no-repeat;
-  mix-blend-mode: screen; aspect-ratio: .79; pointer-events: none;
-  translate: var(--drift-x, 0px) var(--drift-y, 0px);
-}
-.field-drop-near {
-  width: clamp(230px, 32vw, 610px); left: -16%; bottom: -23%; opacity: .77;
-  animation: near-orbit 16s ease-in-out infinite alternate;
-}
-.field-drop-far {
-  width: clamp(270px, 37vw, 730px); right: -16%; top: -26%; opacity: .76;
-  animation: far-orbit 21s ease-in-out infinite alternate;
-}
-@keyframes light-drift {
-  from { transform: translate(-2%, 1%) rotate(-6deg); }
-  to { transform: translate(4%, -3%) rotate(8deg); }
-}
-@keyframes near-orbit {
-  from { transform: translate(0, -2%) rotate(-42deg) scale(1.06, .92); }
-  to { transform: translate(12%, -13%) rotate(-18deg) scale(.95, 1.07); }
-}
-@keyframes far-orbit {
-  from { transform: translate(-2%, 3%) rotate(54deg) scale(1.14, .88); }
-  to { transform: translate(-14%, 18%) rotate(28deg) scale(.98, 1.08); }
-}
+.liquid-field { display: none; }
 
 /* Low fill and short blur keep the objects behind each surface visible. */
 .header-inner, .hero, .model-showcase, .case-nav, .roles, .education-overview,
@@ -128,7 +89,6 @@ body { background: transparent; isolation: isolate; }
 .project:hover, .career-projects a:hover, .course-library a:hover {
   border-color: #e6e8ffb0; box-shadow: var(--highlight), inset 0 0 45px #bcb3ff10;
 }
-[data-motion="paused"] .liquid-field *, .field-suspended * { animation-play-state: paused; }
 @media (max-width: 720px) {
   .hero { grid-template-columns: 1fr; width: calc(100% - 22px); padding: 36px 26px 14px; margin-top: 15px; }
   .hero h1 { font-size: clamp(5.1rem, 18vw, 8.8rem); }
@@ -139,18 +99,12 @@ body { background: transparent; isolation: isolate; }
   .hero-lead { max-width: 33ch; }
   .work-opening { grid-template-columns: minmax(0,1fr); }
   .work-opening .model-showcase { justify-self: start; }
-  .field-drop-far { right: -38%; top: -12%; }
-  .field-drop-near { left: -37%; bottom: -10%; }
 }
 @media (max-width: 420px) {
   .header-inner nav { gap: 7px; font-size: .83rem; }
   .header-inner { gap: 6px; padding-right: 6px; }
   .motion-toggle { width: 32px; height: 36px; }
 }
-@media (prefers-reduced-motion: reduce) {
-  html:not([data-motion="running"]) .liquid-field * { animation-play-state: paused; }
-}
-
 
 .liquid-ripple {
   position: fixed; z-index: 10; pointer-events: none; width: 104px; height: 104px;

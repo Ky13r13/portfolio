@@ -55,31 +55,6 @@
   // motion.js toggles data-motion on <html>; follow it.
   new MutationObserver(syncAll).observe(root, {attributes: true, attributeFilter: ['data-motion']});
 
-  /* ---------- Scroll reveals ---------- */
-  const reveals = [...document.querySelectorAll('.reveal')];
-  if ('IntersectionObserver' in window && !reducedMotion.matches) {
-    root.classList.add('can-reveal');
-    const revealWatch = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        const el = entry.target;
-        el.classList.add('is-in');
-        revealWatch.unobserve(el);
-        // Hand transitions back to the element's own hover styles.
-        setTimeout(() => el.classList.add('settled'), 950 + parseInt(el.style.getPropertyValue('--stagger') || 0, 10));
-      }
-    }, {rootMargin: '0px 0px -8% 0px', threshold: .08});
-    // Stagger siblings that enter together.
-    const groups = new Map();
-    for (const el of reveals) {
-      const siblings = groups.get(el.parentElement) || [];
-      el.style.setProperty('--stagger', `${Math.min(siblings.length, 6) * 70}ms`);
-      siblings.push(el);
-      groups.set(el.parentElement, siblings);
-      revealWatch.observe(el);
-    }
-  }
-
   /* ---------- Cursor spotlight on cards ---------- */
   const lit = '.tile, .side-card, .career-projects a, .course-library a, .skill-card';
   document.addEventListener('pointermove', event => {

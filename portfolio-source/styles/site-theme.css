@@ -14,9 +14,6 @@ html { background: var(--ink); }
 body { font-family: var(--sans); -webkit-font-smoothing: antialiased; }
 ::selection { background: #c9c2ff; color: #140f2e; }
 h2 { font-weight: 600; letter-spacing: -.055em; }
-.liquid-field { background: radial-gradient(ellipse at 83% 13%, #232036, transparent 52%), var(--ink); }
-.flow-light { opacity: .28; }
-.field-drop { opacity: .38; }
 footer { background: var(--ink); border-color: var(--line); }
 footer a { text-decoration: none; }
 footer a:hover { color: var(--accent); }

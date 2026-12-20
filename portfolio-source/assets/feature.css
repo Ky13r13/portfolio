@@ -1,4 +1,4 @@
-/* Homepage palette, typography, featured projects, and scroll reveals.
+/* Homepage palette, typography, and featured projects.
    Loads after portfolio.css, liquid/surface.css, and the shared site theme. */
 
 :root {
@@ -9,7 +9,6 @@
 
 .career, .contact { background: var(--ink); border-color: var(--line); }
 .career { background: linear-gradient(125deg, #0e0e11, var(--ink) 65%); }
-.contact { background: radial-gradient(ellipse at 92% 108%, #211a36, transparent 60%), var(--ink); }
 
 /* ---------- Film grain keeps the gradients from banding ---------- */
 .grain {
@@ -348,12 +347,6 @@
 
 /* ---------- Contact ---------- */
 .contact-inner > div { max-width: 48ch; }
-
-/* ---------- Scroll reveals (only when JS + motion allowed) ---------- */
-.can-reveal .reveal:not(.is-in) { opacity: 0; translate: 0 34px; filter: blur(6px); }
-.can-reveal .reveal.is-in:not(.settled) {
-  transition: opacity .9s var(--ease-out) var(--stagger, 0ms), translate .9s var(--ease-out) var(--stagger, 0ms), filter .9s var(--ease-out) var(--stagger, 0ms);
-}
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1080px) {
