@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
   <link rel="stylesheet" href="../styles/site-theme.css">
+  <link rel="stylesheet" href="../styles/bio-mim.css">
   <script defer src="../assets/liquid/motion.js"></script>
 </head>
 <body>
@@ -21,39 +22,73 @@
     <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
     <nav aria-label="Main navigation"><a href="../index3.html#personal-projects">Back to projects</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
   </div></header>
-  <main id="main" class="case-main">
-    <p class="label accent">SDSU senior design / Experimental fixtures</p>
-    <h1>Biomimetic test chamber</h1>
-    <p class="case-lead">A team-designed benchtop platform for studying an idealized silicone aneurysm model inside a controlled, optically accessible fixture.</p>
-    <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#contribution">My contribution</a><a href="#need">Why a physical test chamber?</a><a href="#subsystems">Three subsystems</a><a href="#verification">Material selection and flow estimates</a><a href="#running">Chamber in operation</a><a href="#poster">Design Day</a></nav>
-    <div class="case-body">
-
-    <section id="contribution"><h2>My contribution</h2>
-<p>I led the senior design team. I modeled the aneurysm geometries in SolidWorks and proposed using a 3D-printed, water-soluble PVA core to form the hollow silicone vessel. I helped my teammates coat the core with silicone. Once the silicone cured, the core could be dissolved to leave the flow passage.</p>
-<p>I cut and machined the acrylic panels using a waterjet and a mill, then assembled the test chamber. I also helped my teammates conduct material tests for the project.</p>
-    </section>
-    <section id="need"><h2>Why a physical test chamber?</h2>
-<p>A benchtop model lets a researcher observe the vessel surrogate, change one test condition at a time, and repeat a setup across specimens. The fixture design separates the specimen geometry, the surrounding tissue surrogate, and the containment chamber so those components can be studied independently.</p>
-    </section>
-    <section id="subsystems"><h2>Three subsystems</h2>
-<p><strong>Vessel phantom.</strong> A revolved spline in SolidWorks represents a fusiform shape, with a gradual transition from the parent vessel into the enlargement. The geometry is an idealization for a controlled experiment.</p>
-<p><strong>Tissue surrogate.</strong> The design explored transparent hydrogel materials as mechanical support for the phantom. Stiffness and optical visibility affect different parts of the experiment and need to be evaluated separately.</p>
-<p><strong>Containment.</strong> The acrylic assembly provides visibility and mechanical support. The drawing package defines panels and interfaces. A peristaltic pump circulates fluid through the vessel model.</p>
-<p><a href="../assets/showcase/chamber-assembly.pdf">View the chamber assembly drawing (PDF)</a></p>
-
-      <figure class="evidence-figure">
-        <a href="../assets/visuals/chamber-sheet.webp"><img src="../assets/visuals/chamber-sheet.webp" alt="Assembly drawing with an exploded chamber view and parts list" loading="lazy" decoding="async"></a>
-        <figcaption>The team drawing shows how the chamber panels locate around the specimen. The adjacent parts list ties each callout to a component.</figcaption>
+  <main id="main" class="case-main bio">
+    <div class="bio-intro">
+      <div>
+        <p class="label">SDSU senior design · Team lead · 2026</p>
+        <h1>Biomimetic test chamber</h1>
+        <p class="case-lead">I led a six-person team that built a transparent flow loop to measure how a silicone aneurysm model expands with each pump pulse.</p>
+        <p>I modeled the vessel in SolidWorks, proposed a dissolvable core for the hollow passage, and machined and assembled the acrylic chamber.</p>
+        <div class="bio-actions">
+          <a class="button primary" href="#running">Watch the flow test</a>
+          <a class="button secondary" href="#deliverables">Final deliverables</a>
+        </div>
+      </div>
+      <figure>
+        <a href="../assets/bio-mim/finished-chamber.webp"><img src="../assets/bio-mim/finished-chamber.webp" width="1086" height="640" alt="Finished clear acrylic chamber with a horizontal silicone vessel connected to a peristaltic pump"></a>
+        <figcaption>Assembled test chamber and pump on the bench</figcaption>
       </figure>
-</section>
-    <section id="verification"><h2>Material selection and flow estimates</h2>
-<p>Our team selected SortaClear 40A silicone after comparing candidate materials with published cerebral artery properties. For the surrounding tissue, we compared the elastic modulus of a gelatin–agarose hydrogel with mouse brain reference data at 10% strain and 0.05 Hz.</p>
-<p>For water at 37 °C and an assumed 3/8-inch inlet diameter, our calculated mean inlet velocity ranged from 0.117 m/s at 500 mL/min to 0.351 m/s at 1,500 mL/min. The corresponding inlet Reynolds numbers were approximately 1,600 and 4,800.</p>
-<div class="gallery"><figure class="case-visual"><a href="../assets/bio-mim/finished-chamber.webp"><img src="../assets/bio-mim/finished-chamber.webp" alt="Finished acrylic test chamber connected to a peristaltic pump" loading="lazy"></a><figcaption>The assembled chamber and pump on the test bench.</figcaption></figure><figure class="case-visual"><img src="../assets/bio-mim/drawingidea.png" alt="Reference drawing used to define the vessel geometry" loading="lazy"><figcaption>Geometry reference used during design.</figcaption></figure></div>
-    </section>
+    </div>
+    <dl class="bio-summary">
+      <div><dt>Chamber leak test</dt><dd>No visible leaks <small>after sealing and retesting the joints</small></dd></div>
+      <div><dt>Hydrogel stiffness</dt><dd>3.3–9.3 kPa <small>all three formulations within the 1–10 kPa target</small></dd></div>
+      <div><dt>Diameter change at 60 rpm</dt><dd>2.47% neck · 1.31% bulge <small>measured from video in ImageJ</small></dd></div>
+    </dl>
+    <div class="reading-layout">
+      <nav class="case-nav" aria-label="On this page">
+        <a href="#contribution">My contribution</a>
+        <a href="#verification">Test results</a>
+        <a href="#running">Flow videos</a>
+        <a href="#deliverables">Final deliverables</a>
+        <a href="#subsystems">System design</a>
+        <a href="#poster">Design Day</a>
+      </nav>
+      <div class="case-body">
+        <section id="contribution">
+          <h2>My design and fabrication work</h2>
+          <h3>Hollow silicone vessel</h3>
+          <p>The enlarged middle of a fusiform aneurysm makes it difficult to pull a rigid mold through either narrow end. I modeled the gradual enlargement with a revolved spline in SolidWorks and proposed printing the internal shape in water-soluble PVA.</p>
+          <p>I helped coat the printed core with silicone. Our best specimens used two coats of SortaClear 40A. Once the silicone cured, running water dissolved the core in 45–60 minutes and left the enlarged section intact.</p>
+          <div class="bio-process">
+            <figure><a href="../assets/bio-mim/final/cores.webp"><img src="../assets/bio-mim/final/cores.webp" alt="Printed PVA cores with different vessel geometries" loading="lazy"></a><figcaption>Printed cores</figcaption></figure>
+            <figure><a href="../assets/bio-mim/final/coating.webp"><img src="../assets/bio-mim/final/coating.webp" alt="A vessel core suspended over a cup of silicone" loading="lazy"></a><figcaption>Silicone coating</figcaption></figure>
+            <figure><a href="../assets/bio-mim/final/vessel.webp"><img src="../assets/bio-mim/final/vessel.webp" alt="Translucent hollow vessel mounted between fittings in the acrylic chamber" loading="lazy"></a><figcaption>Installed vessel</figcaption></figure>
+          </div>
+          <h3>Acrylic machining and leak testing</h3>
+          <p>Our first waterjet cuts chipped the acrylic around small holes and cracked panels. We switched to rough cuts on a bandsaw, milled the edges for parallel mating surfaces, and drilled the holes on a drill press. I used the waterjet for the interior lid opening, where a saw couldn’t reach.</p>
+          <p>I assembled the chamber from quarter-inch acrylic. The first water test exposed small leaks at the bonded joints. We sealed the seams with silicone and inspected the same areas after curing. No visible leaks remained on the second test.</p>
+          <div class="bio-pair">
+            <figure><a href="../assets/bio-mim/final/panels.webp"><img loading="lazy" src="../assets/bio-mim/final/panels.webp" alt="Cut acrylic chamber panels laid out before bonding"></a><figcaption>Machined panels before assembly</figcaption></figure>
+            <figure><a href="../assets/bio-mim/final/gel.webp"><img loading="lazy" src="../assets/bio-mim/final/gel.webp" alt="A translucent polygonal hydrogel sample held in a hand"></a><figcaption>Gelatin–agarose test specimen</figcaption></figure>
+          </div>
+        </section>
+        <section id="verification">
+          <h2>Vessel expansion and material tests</h2>
+          <p>Our team used ImageJ to compare the vessel diameter at the neck and the widest part of the bulge. The location with the larger relative change switched between the two pump settings.</p>
+          <table>
+            <caption>Relative diameter increase during pulsatile flow</caption>
+            <thead><tr><th scope="col">Pump speed</th><th scope="col">Neck</th><th scope="col">Bulge</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">60 rpm</th><td>2.47%</td><td>1.31%</td></tr>
+              <tr><th scope="row">70 rpm</th><td>1.08%</td><td>1.90%</td></tr>
+            </tbody>
+          </table>
+          <p>I helped the team test candidate materials. We compared silicone stiffness with published cerebral artery properties and evaluated three gelatin–agarose mixtures against mouse brain reference data at 10% strain and 0.05 Hz. The gels had approximate elastic moduli of 3.3, 6.7 and 9.3 kPa.</p>
+          <p><strong>Next test.</strong> We could measure local expansion, but the tests didn’t isolate the effect of gel stiffness. I’d compare the same vessel with and without each gel under a matched pressure waveform, recording pressure and diameter together over multiple cycles.</p>
+          <p><a href="../assets/bio-mim/final/report.pdf#page=7">See the measurements and conclusions in the final report (pp. 7–8)</a></p>
+        </section>
     <section id="running">
-      <h2>Chamber in operation</h2>
+      <h2>Pulsatile flow videos</h2>
       <div class="gallery">
         <figure class="evidence-figure">
           <video controls playsinline preload="none" poster="../assets/bio-mim/chamber-2130.webp" aria-label="Close-up of the clear vessel at its widest point."><source src="../assets/bio-mim/chamber-2130.mp4" type="video/mp4"></video>
@@ -72,6 +107,36 @@
           <figcaption>Detail of the model at the presentation table.</figcaption>
         </figure>
       </div>
+    </section>
+    <section id="deliverables">
+      <h2>Final deliverables</h2>
+      <p>Our six-person SDSU mechanical engineering team prepared these files for the Fall 2026 senior design project.</p>
+      <div class="bio-files">
+        <a href="../assets/bio-mim/final/report.pdf"><strong>Final engineering report</strong><span>Design requirements, material tests and measured expansion</span><small>PDF · 9 pages</small></a>
+        <a href="../assets/bio-mim/final/presentation.pdf"><strong>Final presentation</strong><span>Project scope, fabrication progress and lessons learned</span><small>PDF · 13 slides</small></a>
+        <a href="../assets/bio-mim/final/procedure.pdf"><strong>Assembly and test procedure</strong><span>Machining, sealing, vessel coating and gel preparation</span><small>PDF · 12 pages</small></a>
+        <a href="../assets/bio-mim/final/assembly-rev-c.pdf"><strong>Assembly drawings · Rev C</strong><span>Exploded system view, parts list and assembly dimensions</span><small>PDF · 2 sheets</small></a>
+        <a href="../assets/bio-mim/final/panels-rev-c.pdf"><strong>Panel drawings · Rev C</strong><span>Panel dimensions, cutouts and hole locations</span><small>PDF · 4 sheets</small></a>
+        <a href="../assets/bio-mim/final/solidworks-rev-c.zip"><strong>SolidWorks 2026 assembly · Rev C</strong><span>Native assembly and component files</span><small>ZIP · 14.2 MB</small></a>
+        <a href="../assets/bio-mim/final/bill-of-materials.xlsx"><strong>Bill of materials</strong><span>Parts, suppliers, quantities and costs</span><small>XLSX · 3 sheets</small></a>
+        <a href="../assets/bio-mim/final/system-diagram.jpg"><strong>System diagram</strong><span>Component connections and system interfaces</span><small>JPG · 1036 × 760</small></a>
+        <a href="../assets/bio-mim/Design%20Day%20Poster.pdf"><strong>Design Day poster</strong><span>Project overview and prototype photographs</span><small>PDF · 1 sheet</small></a>
+      </div>
+    </section>
+    <section id="subsystems">
+      <h2>Flow loop and chamber design</h2>
+      <p id="need">The fixture separates the vessel geometry, the surrounding tissue surrogate and the transparent enclosure. Researchers can change the specimen or support material and observe the vessel through the acrylic walls. A peristaltic pump circulates fluid through the model.</p>
+      <div class="bio-pair">
+        <figure><a href="../assets/bio-mim/final/cad.webp"><img src="../assets/bio-mim/final/cad.webp" alt="CAD model of the pump and tubing connected to the chamber" loading="lazy"></a><figcaption>Flow loop CAD model</figcaption></figure>
+        <figure><a href="../assets/bio-mim/drawingidea.png"><img src="../assets/bio-mim/drawingidea.png" alt="Reference drawing used to define the vessel geometry" loading="lazy"></a><figcaption>Vessel geometry reference</figcaption></figure>
+      </div>
+      <h3>Inlet flow estimates</h3>
+      <p>For water at 37 °C and an assumed 3/8-inch inlet, we calculated mean velocities of 0.117 m/s at 500 mL/min and 0.351 m/s at 1,500 mL/min. The corresponding Reynolds numbers were approximately 1,600 and 4,800. These estimates describe the inlet conditions assumed during design.</p>
+      <p><a href="../assets/showcase/chamber-assembly.pdf">Original chamber assembly drawing (PDF)</a></p>
+      <figure class="evidence-figure">
+        <a href="../assets/visuals/chamber-sheet.webp"><img src="../assets/visuals/chamber-sheet.webp" alt="Assembly drawing with an exploded chamber view and parts list" loading="lazy" decoding="async"></a>
+        <figcaption>The team drawing shows how the chamber panels locate around the specimen. The adjacent parts list ties each callout to a component.</figcaption>
+      </figure>
     </section>
     <section id="poster">
       <h2>Design Day</h2>
