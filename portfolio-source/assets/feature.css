@@ -50,7 +50,7 @@
 @media (max-width: 740px) {
   .landing-banner .prism { width: 76%; right: -8%; }
   .landing-banner:has(.prism)::after {
-    background: linear-gradient(90deg, var(--prism-ink) 32%, #101017bb 85%, #101017ab);
+    background: linear-gradient(90deg, var(--prism-ink) 32%, #101017c2 85%);
   }
 }
 .landing-banner::after {
