@@ -11,6 +11,8 @@
   let choice = storage?.getItem('portfolio-ambient-motion');
   let running;
   let inView = false;
+  let glass;
+  let loadingGlass = false;
   let frame = 0;
   let targetX = 0;
   let targetY = 0;
@@ -20,8 +22,41 @@
   let lastFrame = 0;
   let ripple = null;
 
+  function prismMotion() {
+    return choice ? (running ? 'playing' : 'paused') : 'auto';
+  }
+
+  // Keep the existing poster visible until the WebGL scene can take over.
+  async function mountPrism() {
+    if (location.protocol === 'file:') return;
+    loadingGlass = true;
+    const canvas = document.createElement('canvas');
+    canvas.className = 'prism';
+    canvas.tabIndex = 0;
+    canvas.setAttribute('aria-label', 'Prism light patterns. Use the arrow keys to steer.');
+    try {
+      const { createGlass, presets } = await import('../../glass/index.js');
+      sculpture.after(canvas);
+      glass = createGlass(canvas, {
+        ...presets.prism,
+        motion: prismMotion(),
+        speed: 0.28,
+        yaw: -0.28,
+        maxPixels: 300000
+      });
+      sculpture.hidden = true;
+      film.pause();
+    } catch (error) {
+      canvas.remove();
+      console.warn('Prism unavailable. Keeping the original hero film.', error);
+    } finally {
+      loadingGlass = false;
+      syncFilm();
+    }
+  }
+
   function syncFilm() {
-    if (!film) return;
+    if (!film || glass || loadingGlass) return;
     if (running && inView && !document.hidden) {
       film.play().catch(error => {
         if (error.name !== 'AbortError') console.error('Ambient film could not play.', error);
@@ -34,7 +69,7 @@
   function positionLayers() {
     field.style.setProperty('--drift-x', `${x * -23}px`);
     field.style.setProperty('--drift-y', `${y * -18}px`);
-    if (sculpture) {
+    if (sculpture && !glass) {
       sculpture.style.setProperty('--attract-x', `${x * 30}px`);
       sculpture.style.setProperty('--attract-y', `${y * 23}px`);
       sculpture.style.setProperty('--liquid-lean', `${(targetX - x) * 8}deg`);
@@ -87,6 +122,7 @@
   function syncMotion() {
     running = choice === 'running' || (choice !== 'paused' && !preference.matches);
     root.dataset.motion = running ? 'running' : 'paused';
+    glass?.setOptions({ motion: prismMotion() });
     toggle.ariaLabel = running ? 'Pause ambient motion' : 'Resume ambient motion';
     toggle.title = toggle.ariaLabel;
     field.classList.toggle('field-suspended', document.hidden);
@@ -102,6 +138,12 @@
   preference.addEventListener('change', syncMotion);
   document.addEventListener('visibilitychange', syncMotion);
   if (sculpture) {
+    mountPrism();
+    window.addEventListener('pagehide', event => {
+      if (event.persisted) return;
+      glass?.dispose();
+      glass = null;
+    });
     new IntersectionObserver(([entry]) => {
       inView = entry.isIntersecting;
       syncFilm();

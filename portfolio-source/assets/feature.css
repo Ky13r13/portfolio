@@ -33,6 +33,27 @@
   width: min(68%, 780px); height: 100%; aspect-ratio: auto;
 }
 .landing-banner .alloy-film { width: 100%; top: 40%; }
+.landing-banner .prism {
+  position: absolute; inset: 0 0 0 auto; width: 64%; height: 100%;
+}
+.landing-banner:has(.prism) {
+  --prism-ink: #101017;
+  --copy-edge: 53%;
+  background: var(--prism-ink);
+}
+.landing-banner:has(.prism:focus-visible) { outline: 2px solid var(--accent); outline-offset: 4px; }
+.landing-banner:has(.prism)::after {
+  background: linear-gradient(90deg, var(--prism-ink) 36%, #101017c7 var(--copy-edge), transparent max(68%, var(--copy-edge) + 19%), #10101763);
+}
+@media (max-width: 1080px) {
+  .landing-banner:has(.prism) { --copy-edge: 70%; }
+}
+@media (max-width: 740px) {
+  .landing-banner .prism { width: 76%; right: -8%; }
+  .landing-banner:has(.prism)::after {
+    background: linear-gradient(90deg, var(--prism-ink) 32%, #101017bb 85%, #101017ab);
+  }
+}
 .landing-banner::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background: linear-gradient(0deg, #07070ce8, transparent 72%), linear-gradient(90deg, #1010179c 12%, transparent 72%);
