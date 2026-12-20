@@ -29,6 +29,27 @@
     return path;
   }
 
+  // Add course evidence to existing project skills and create course-only nodes.
+  for (const [key, skill] of coursework.skills) {
+    const panel = source.querySelector('#skills-' + skill.branch);
+    let row = panel.querySelector('[data-skill="' + key + '"]');
+    if (!row) {
+      row = node('details', 'course-only');
+      row.dataset.skill = key;
+      row.append(node('summary', '', skill.label));
+      panel.append(row);
+    }
+    const courses = node('ul', 'map-courses');
+    for (const course of skill.courses) {
+      const item = document.createElement('li');
+      const link = node('a', '', course.code + ' · ' + course.name);
+      link.href = 'classes/curriculum-skills.html#' + course.slug;
+      item.append(link);
+      courses.append(item);
+    }
+    row.append(node('h4', '', 'Related coursework'), courses);
+  }
+
   const branches = [...source.children].map((panel, index) => {
     const color = colors[index];
     const label = node('button', 'map-branch', panel.querySelector('h3').textContent);
@@ -44,6 +65,7 @@
       const rating = summary.querySelector('.skill-rating')?.textContent;
       const button = node('button', 'map-skill', name);
       button.type = 'button';
+      if (row.dataset.skill) button.id = 'skill-' + row.dataset.skill;
       button.style.setProperty('--branch', color);
       button.setAttribute('aria-controls', evidence.id);
       button.setAttribute('aria-pressed', 'false');
@@ -66,7 +88,9 @@
         evidence.style.setProperty('--branch', color);
         const heading = node('h3', '', name);
         heading.id = 'skill-evidence-title';
-        const meta = node('p', 'map-meta', label.textContent + (rating ? ' · Self-rated ' + rating : ' · Applied in project work'));
+        const meta = node('p', 'map-meta', label.textContent);
+        if (rating) meta.append(' · Self-rated ' + rating);
+        if (row.classList.contains('course-only')) meta.append(' · Coursework');
         const content = [...row.children].filter(el => el !== summary).map(el => el.cloneNode(true));
         const body = evidence.querySelector('.map-evidence-body');
         body.replaceChildren(meta, heading, ...content);
@@ -77,6 +101,7 @@
           link.prepend(image);
         }
         evidence.showModal();
+        evidence.scrollTop = 0;
       });
       return {button, path};
     });
@@ -115,7 +140,10 @@
     const width = portrait ? 400 : 1080;
     const focused = focusedBranch >= 0;
     const count = Math.max(...branches.map(branch => branch.skills.length));
-    const height = focused ? (portrait ? 420 : 490) : (portrait ? count * 152 + 188 : count * 140 + 80);
+    const rows = focused ? Math.ceil(branches[focusedBranch].skills.length / 2) : count;
+    const height = focused
+      ? Math.max(portrait ? 420 : 490, rows * 84 + (portrait ? 120 : 0))
+      : count * 152 + (portrait ? 240 : 86);
     const center = [width / 2, height / 2];
     const scale = viewport.clientWidth / width * zoom;
     world.classList.toggle('portrait', portrait);
@@ -204,5 +232,20 @@
   source.hidden = true;
   map.hidden = false;
   draw();
+  function openLinkedSkill() {
+    if (!location.hash.startsWith('#skill-')) return;
+    const button = document.getElementById(location.hash.slice(1));
+    if (!button || !button.matches('.map-skill')) return;
+    const index = branches.findIndex(branch => branch.skills.some(skill => skill.button === button));
+    focusBranch(index);
+    button.scrollIntoView({ block: 'center', behavior: 'instant' });
+    button.focus({ preventScroll: true });
+    button.click();
+  }
+  evidence.addEventListener('close', () => {
+    if (location.hash.startsWith('#skill-')) history.replaceState(null, '', '#skills');
+  });
+  window.addEventListener('hashchange', openLinkedSkill);
+  openLinkedSkill();
   new ResizeObserver(draw).observe(map.querySelector('.map-toolbar'));
 })();

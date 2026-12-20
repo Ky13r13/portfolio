@@ -4,6 +4,11 @@
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
   const motionAllowed = () => root.dataset.motion ? root.dataset.motion === 'running' : !reducedMotion.matches;
 
+  /* ---------- Email link: built at runtime so the address is not in the HTML for scrapers ---------- */
+  for (const link of document.querySelectorAll('[data-email-user]')) {
+    link.href = `mailto:${link.dataset.emailUser}@${link.dataset.emailDomain}`;
+  }
+
   /* ---------- STL turntable switcher ---------- */
   const modelSwitch = document.querySelector('.model-switch');
   if (modelSwitch) {

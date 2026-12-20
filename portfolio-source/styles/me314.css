@@ -1,0 +1,58 @@
+.matlab, .report-pages a {
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.matlab { margin: 16px 0; }
+.matlab figcaption { margin: 0; padding: 10px 16px; color: var(--accent); font: 600 .85rem var(--mono); }
+.matlab pre {
+  margin: 0;
+  padding: 16px;
+  background: #10101c;
+  color: #efedff;
+  font: .9rem/1.65 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.matlab pre:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+.matlab b { color: #81e6d4; }
+.matlab i { color: #b5aecf; }
+.report-pages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+.report-pages a { padding: 12px; text-decoration: none; font-size: .9rem; }
+.report-pages a:hover { border-color: var(--accent); }
+.report-pages img { width: 100%; aspect-ratio: 8.5 / 11; object-fit: contain; background: white; }
+.report-pages strong { display: block; color: var(--text); font-size: 1rem; margin: 12px 0 4px; }
+
+.design-reports {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 430px), 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.design-reports a {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--text);
+}
+.design-reports a:hover { border-color: var(--accent); }
+.design-reports img { width: 100%; border-radius: 4px; }
+.design-reports h2 { margin: 6px 0; font-size: 1.45rem; line-height: 1.15; }
+.design-reports p { margin: 10px 0 14px; font-size: .97rem; color: var(--muted); }
+.design-reports strong { color: var(--accent); font-size: .9rem; }
+@media (max-width: 520px) {
+  .design-reports a { grid-template-columns: 1fr; gap: 14px; }
+  .design-reports img { max-height: 190px; object-fit: contain; }
+}

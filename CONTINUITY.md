@@ -1,9 +1,12 @@
 ## Snapshot
 
-The buildless portfolio opens at `portfolio-source/index3.html`. The landing page has a liquid-glass banner, profile photo, and shortcuts to the Terran Orbital role and Local LLM desk robot. Projects opens with the biomimetic chamber feature. Coursework pages return to `index3.html#classes`.
+The buildless portfolio opens at `portfolio-source/index3.html`. The landing page has a liquid-glass banner, profile photo, and shortcuts to the Terran Orbital role and Local LLM desk robot. Projects opens with Oxiranyl followed by the biomimetic chamber. Coursework and the skills map share course records in `portfolio-source/assets/coursework.js`.
+
+Skills graph — permanent work in progress. Update evidence alongside project and course changes per `AGENTS.md`.
 
 ## Done (recent)
 
+- 2026-12-20 — User approved eight projects covering the biomimetic chamber and materials research, two-axis IMU gimbal, maze-solving robot, Jeep headlight mount, fin spar, homemade metal foundry, Parker Aerospace actuator analysis, and Claude SDK GUI. ME 314, MATH 543 and CS 420/496 are complete. Curriculum approved. The initial graph review is complete.
 - 2026-11-29 — Added the 2015 homemade metal foundry under More projects, with three captioned photos of the build and cast ingots in `portfolio-source/projects/old-metal-foundry.html`.
 
 - 2026-11-28 — Changed the Glass portfolio demo accent from lime to blue, including primary button text and selected-agent borders. Browser verification remains pending under the previously documented preview restriction.
@@ -12,8 +15,7 @@ The buildless portfolio opens at `portfolio-source/index3.html`. The landing pag
 
 - 2026-11-24 — Added dates and skills to the cards, expanded Maze Car and IMU gimbal with build media and original code excerpts, and integrated the old PDF write-ups on five project pages. The gimbal uses verbatim build passages from pages 16–24.
 - 2026-11-24 — Added a MATH 543 course overview and seven homework write-ups with original plots, reports, and code. Updated ME 314 resources, shared the homepage theme with coursework, and trimmed the grid to four cards.
-- 2026-11-24 — Added the CS 496 Survival RPG to Classes and Demos. The local runner accepts a key for one story request and blocks access to the original course directory.
-- 2026-11-21 through 2026-11-24 — Restructured the homepage around featured builds, added the CAD bench and liquid motion controls, simplified the styling, and shipped three original C++ demos as WebAssembly. See `portfolio-source/index3.html`, `portfolio-source/demos/`, and the verification receipts below.
+- 2026-11-21 through 2026-11-24 — Added the CS 496 Survival RPG and restructured the homepage around featured builds, added the CAD bench and liquid motion controls, simplified the styling, and shipped three original C++ demos as WebAssembly. See `portfolio-source/index3.html`, `portfolio-source/demos/`, and the verification receipts below.
 
 ## Working set
 
@@ -26,9 +28,9 @@ The buildless portfolio opens at `portfolio-source/index3.html`. The landing pag
 - `portfolio-source/projects/`
 - `portfolio-source/classes/`
 - `portfolio-source/demos/`
-- `tools/blackjack/`
-- `tools/cs420/`
-- `tools/rpg/`
+- `portfolio-source/assets/coursework.js`
+- `portfolio-source/assets/skills.js`
+- `portfolio-source/assets/curriculum.js`
 
 ## Receipts
 

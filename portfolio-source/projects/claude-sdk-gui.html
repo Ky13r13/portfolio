@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050506">
+  <title>Claude SDK GUI · Kyler Bock</title>
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <link rel="stylesheet" href="../styles/site-theme.css">
+  <link rel="stylesheet" href="../styles/claude-sdk-gui.css">
+  <script defer src="../assets/permission-demo.js"></script>
+  <script defer src="../assets/liquid/motion.js"></script>
+</head>
+<body>
+  <div class="liquid-field" aria-hidden="true">
+    <div class="flow-light"></div>
+    <div class="field-drop field-drop-near"></div>
+    <div class="field-drop field-drop-far"></div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
+    <nav aria-label="Main navigation"><a href="../index3.html#ai">Back to AI</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
+  </div></header>
+  <main id="main" class="case-main agent-case">
+    <p class="label accent">Personal project · Python / Tkinter · November 2026</p>
+    <h1>Claude SDK GUI</h1>
+    <p class="case-lead">I wanted to get different AI assistants talking to each other. First, I wanted to understand how a desktop app like Codex takes a prompt, shows what the agent is doing and pauses to ask for permission.</p>
+    <p>I started with one agent. I built a Python desktop client around the Claude Agent SDK where I could choose a working folder, select a model and follow each tool request as it came in.</p>
+    <a class="text-link" href="https://github.com/Ky13r13/claude-sdk-gui">View the project on GitHub ↗</a>
+
+    <section id="permission" class="approval-example" aria-labelledby="permission-title">
+      <div>
+        <h2 id="permission-title">Who gets to edit a file?</h2>
+        <p>The app starts in read-only mode. With edits enabled and manual approval selected, Claude can propose a change and wait for my decision.</p>
+        <p>Try both choices in this simulation. It runs entirely in the browser with a sample request. It never calls Claude or changes a file.</p>
+      </div>
+      <div class="request-panel">
+        <div class="request-header"><span>Claude Permission Request</span><span>Simulation</span></div>
+        <h3>Claude requests: Edit</h3>
+        <div class="request-diff">
+          <code>README.md</code>
+          <code>− Run the app.</code>
+          <code>+ Run the app with python ui.py.</code>
+        </div>
+        <p id="decision" role="status">Waiting for your decision.</p>
+        <div class="request-actions">
+          <button class="button primary" id="allow" type="button">Allow Once</button>
+          <button class="button secondary" id="deny" type="button">Deny</button>
+          <button class="button secondary" id="reset" type="button" hidden>Try again</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Keeping the window responsive</h2>
+      <p>The part that interested me most was making the agent wait while the window stayed usable. I ran the SDK on a background thread and used a queue to pass messages back to Tkinter. The window checks the queue every 100 milliseconds for text, permission requests and completion events.</p>
+      <p>Each permission request carries a Python <code>Future</code>. When I click a button, the window sets its result. The waiting SDK callback receives that decision and allows or denies the operation.</p>
+      <div class="course-file-links">
+        <a href="https://github.com/Ky13r13/claude-sdk-gui/blob/main/ui.py#L317-L334">Permission callback in ui.py ↗</a>
+        <a href="https://github.com/Ky13r13/claude-sdk-gui/blob/main/sdk.py#L29-L50">Tool permissions in sdk.py ↗</a>
+      </div>
+    </section>
+    <section>
+      <h2>Picking up where I left off</h2>
+      <p>I saved the session ID for each working folder in a local JSON file. Returning to a folder resumes its conversation. Starting a new session clears that folder’s saved ID without disturbing the others.</p>
+      <p>That left the question that got me started. How could I follow a task when one agent hands it to another? My <a href="../demos/glass/index.html">Glass agents walkthrough</a> shows that exchange in a scripted example.</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html#ai">Back to AI</a></div></footer>
+</body>
+</html>

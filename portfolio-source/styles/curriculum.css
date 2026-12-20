@@ -1,0 +1,39 @@
+.curriculum .reading-layout { grid-template-columns: 245px minmax(0, 1fr); gap: clamp(24px, 4vw, 58px); }
+.curriculum aside { position: sticky; top: 88px; max-height: calc(100vh - 100px); overflow: auto; }
+.curriculum label { font-weight: 600; font-size: .95rem; }
+#course-search {
+  display: block; margin: 8px 0; width: 100%; padding: 12px; color: var(--text);
+  background: var(--panel); border: 1px solid #585667; border-radius: 8px; font: inherit;
+}
+#course-search:focus-visible { outline: 2px solid var(--accent); }
+#course-count { font-size: .88rem; margin: 6px 0 14px; }
+.curriculum .case-nav { position: static; }
+.curriculum [hidden] { display: none; }
+#course-list section { margin: 0 0 44px; border: 0; padding: 0; }
+#course-list h2 { font-size: clamp(1.7rem, 3vw, 2.25rem); }
+#course-list article { padding: 22px 16px; border-top: 1px solid var(--line); }
+#course-list article:target { background: #b4abff10; box-shadow: inset 3px 0 var(--accent); }
+#course-list h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 0; font-size: 1.14rem; }
+#course-list h3 span { color: var(--accent); font: 600 .91rem var(--mono); letter-spacing: 0; }
+#course-list p { margin-block: 8px 12px; }
+.course-skills { display: flex; flex-wrap: wrap; gap: 8px; }
+.course-skills a {
+  display: inline-flex; align-items: center; gap: 7px; padding: 7px 10px;
+  font-size: .86rem; line-height: 1.35; border: 1px solid #474554; border-radius: 7px;
+  text-decoration: none; background: var(--panel); color: var(--text);
+}
+.course-skills a::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--branch); flex: none; }
+.course-skills a:hover { border-color: var(--branch); }
+.mechanical { --branch: #76dbcc; }
+.electrical { --branch: #efbb82; }
+.software { --branch: #a7b6ff; }
+.optics { --branch: #e5a6dc; }
+.course-work { display: inline-block; margin-top: 14px; font-size: .94rem; text-underline-offset: 4px; }
+@media (max-width: 800px) {
+  .curriculum .reading-layout { display: block; }
+  .curriculum aside { position: static; max-height: none; margin-bottom: 32px; }
+  .curriculum .case-nav { display: flex; flex-wrap: wrap; }
+  .curriculum .case-nav a { padding: 7px 8px; }
+  #course-list article { padding-inline: 10px; }
+  #course-list h3 span { width: 100%; }
+}

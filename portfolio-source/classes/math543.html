@@ -53,6 +53,10 @@
           <p>I used NumPy to factor small square and rectangular matrices into left singular vectors, singular values, and right singular vectors. The plots connect points on a unit circle to their images under each matrix, showing how the singular directions stretch.</p>
           <p>For a rank-deficient example, a zero singular value collapses one direction. The image of the circle becomes a line segment.</p>
           <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW2/Math543_HW2_Complete_KylerBock.pdf">HW 2 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW2/HW%202.py" download>Download Python script</a></div>
+          <figure class="evidence-figure">
+            <a href="../assets/math-543/plots/svd.png"><img src="../assets/math-543/plots/svd.png" alt="Blue unit circle mapped onto a red horizontal segment between −2 and 2." loading="lazy" decoding="async"></a>
+            <figcaption>One singular value is zero, so the circle collapses to a line segment. The gray lines connect each point to its image.</figcaption>
+          </figure>
         </article>
 
         <article class="course-assignment" id="hw3">
@@ -60,6 +64,10 @@
           <p>I implemented classical Gram–Schmidt in Python and tested it on 3×3, 5×5, and 251×251 matrices. The checks measure whether the columns of Q are orthonormal and whether QR reconstructs the input matrix.</p>
           <p>Comparing with NumPy’s QR routine exposed a sign ambiguity: flipping a column of Q and the corresponding row of R leaves the product intact. The nearly dependent test case illustrates why a small reconstruction error alone does not establish that Q is orthogonal.</p>
           <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW3/M543_Hw3.pdf">HW 3 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW3/HW3-GS-Process.py" download>Download Python script</a></div>
+          <figure class="evidence-figure">
+            <a href="../assets/math-543/plots/angles.svg"><img src="../assets/math-543/plots/angles.svg" alt="Column pairs 1–2, 1–3 and 2–3 start at 24.2°, 36.5° and 23.9°. All three angles in Q round to 90°." loading="lazy" decoding="async"></a>
+            <figcaption>In the 3×3 example, Gram–Schmidt turns three closely aligned columns into mutually perpendicular directions. Angles calculated from A and Q in Figure 2 of the report.</figcaption>
+          </figure>
         </article>
 
         <article class="course-assignment" id="qr">
@@ -100,6 +108,10 @@
           <p>I used Gaussian elimination with partial pivoting on matrices drawn from normal and uniform distributions. Scatter plots track the growth factor with matrix size, and density plots show how much it varies across samples at fixed sizes.</p>
           <p>The reported samples show larger growth factors as matrix size increases. The normal samples have a wider spread in parts of the experiment, which illustrates why a typical result and an occasional large result are both worth measuring.</p>
           <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW6.5/hw_6_5.pdf">HW 6.5 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW6.5/homework6_5_FIXED.m" download>Download MATLAB script</a></div>
+          <figure class="evidence-figure">
+            <a href="../assets/math-543/plots/growth.png"><img src="../assets/math-543/plots/growth.png" alt="Logarithmic scatter plot of growth factor versus matrix size with a dashed square-root reference line." loading="lazy" decoding="async"></a>
+            <figcaption>Across 1,024 matrices with normally distributed entries, the growth factor generally increases with matrix size. The dashed line marks the square root of the matrix size for comparison.</figcaption>
+          </figure>
         </article>
 
         <article class="course-assignment" id="hw7">

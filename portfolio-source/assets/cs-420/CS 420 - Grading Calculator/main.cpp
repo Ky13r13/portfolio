@@ -148,7 +148,7 @@ int main() {
     
     std::ofstream outfile("grades.txt");
     outfile << "kyler, 100.0, 80.0, 80\n";
-    outfile << "mak, 70, 75.5, 73\n";
+    outfile << "jordan, 70, 75.5, 73\n";
     outfile.close();
 
     

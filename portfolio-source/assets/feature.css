@@ -20,7 +20,7 @@
 .landing { padding-top: clamp(20px, 3vw, 44px); }
 .landing-banner {
   position: relative; isolation: isolate; overflow: hidden;
-  display: grid; align-items: end;
+  display: grid; align-items: center;
   min-height: clamp(230px, 29vw, 370px);
   padding: clamp(22px, 4vw, 54px);
   border: 1px solid #bdb5ff55; border-radius: var(--tile-radius);
@@ -55,10 +55,18 @@
 }
 .landing-banner::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(0deg, #07070ce8, transparent 72%), linear-gradient(90deg, #1010179c 12%, transparent 72%);
+  background: linear-gradient(0deg, #07070ce8, transparent 72%), linear-gradient(90deg, #101017ed 12%, #101017bf 48%, transparent 90%);
 }
+.landing-intro {
+  position: relative; z-index: 1; min-width: 0;
+  display: grid; gap: 12px; color: #fff;
+}
+.landing-role { color: #d5cfff; font-size: clamp(1rem, 1.6vw, 1.3rem); font-weight: 650; line-height: 1.35; }
+.landing-focus { max-width: 48ch; font-size: clamp(1rem, 1.5vw, 1.2rem); text-wrap: pretty; }
+.landing-employers { display: flex; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; font-weight: 600; }
+.landing-employers li + li::before { content: "/"; color: var(--accent); margin-inline: .4em; }
+.landing-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
 .landing-banner h1 {
-  position: relative; z-index: 1; max-width: 24ch; color: #fff;
   font-size: clamp(2.25rem, 5.3vw, 4.8rem); font-weight: 650;
   line-height: 1.02; letter-spacing: -.055em;
 }
@@ -86,7 +94,7 @@
   object-fit: cover; border-radius: 4px;
 }
 .landing-bio { max-width: 70ch; color: var(--muted); }
-.landing-bio > p:first-child { color: var(--text); font-size: clamp(1.03rem, 1.5vw, 1.2rem); }
+.landing-bio > p:first-child { color: var(--text); }
 .landing-bio > p + p, .landing-bio .about-life { margin-top: 12px; }
 .landing-bio .about-life { margin-bottom: 0; }
 .landing-links { display: grid; gap: 12px; }
@@ -292,9 +300,9 @@
 .cad-list .label { color: var(--accent); font-size: .7rem; text-transform: uppercase; }
 .cad-list strong { font-size: clamp(1.1rem, 1.6vw, 1.4rem); letter-spacing: -.03em; }
 .cad-copy .card-summary { color: #cfcde2; font-size: .92rem; line-height: 1.45; }
-.cad-list #fabrication .card-summary {
-  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
-}
+#model-fitting { position: relative; }
+#model-fitting figcaption a::after { content: ""; position: absolute; inset: 0; }
+
 
 /* ---------- Secondary cards ---------- */
 .side-builds { margin-top: clamp(40px, 5vw, 70px); }
@@ -327,8 +335,14 @@
 .coursework .education-overview p { margin: 0; }
 .course-library a { padding: 14px 14px 20px; }
 .course-library .course-thumbnail { height: clamp(110px, 11vw, 150px); }
-@media (min-width: 961px) {
-  .course-library { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.course-library .course-code {
+  display: grid;
+  align-content: center;
+  white-space: pre;
+  padding-inline: 14px;
+  color: #bce5ff;
+  background: #121223;
+  font: .82rem/1.3 var(--mono);
 }
 
 /* ---------- Demos ---------- */
@@ -366,6 +380,11 @@
   .cad-list a { grid-template-columns: 72px minmax(0, 1fr); }
 }
 @media (max-width: 560px) {
+  .landing-banner::after { background: linear-gradient(90deg, #0b0b13ef, #10101788); }
+  .landing-role { text-wrap: balance; }
+  .landing-employers { display: grid; gap: 2px; font-size: .95rem; }
+  .landing-employers li + li::before { display: none; }
+  .landing-actions .button { flex: 1 1 100%; }
   .landing-banner .liquid-sculpture { width: 96%; right: -20%; }
   .landing-banner .alloy-film { top: 37%; }
   .landing-profile { grid-template-columns: minmax(0, 1fr); }
@@ -398,3 +417,15 @@
   .tile-oxy { grid-template-columns: minmax(0, 1fr); }
   .tile-oxy > img { padding-top: 0; }
 }
+
+.ai-feature + .ai-feature { margin-top: 18px; }
+.ai-feature .button { margin-top: 16px; }
+.agent-preview {
+  display: grid; gap: 12px; padding: clamp(16px, 2vw, 28px); min-width: 0;
+  background: linear-gradient(125deg, #26243a, #141420);
+  border: 1px solid #56506f; border-radius: 12px; text-decoration: none;
+}
+.agent-preview:hover { border-color: var(--accent); }
+.agent-preview span:first-child { color: var(--muted); font: .8rem var(--mono); }
+.agent-preview span:last-child { color: var(--accent); font-weight: 600; }
+.agent-preview code { padding: 10px; background: #0c0c16; border-radius: 6px; }

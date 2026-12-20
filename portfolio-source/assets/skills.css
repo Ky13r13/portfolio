@@ -154,3 +154,6 @@
   @keyframes map-trace { to { stroke-dashoffset: -36; } }
   @keyframes map-detail-in { from { opacity: .4; transform: translateY(8px); } }
 }
+.map-evidence h4 { margin: 1.4rem 0 .6rem; font-size: 1rem; }
+.map-evidence .map-courses { margin: 0; }
+.map-evidence .map-courses a { font-size: .94rem; line-height: 1.35; }
