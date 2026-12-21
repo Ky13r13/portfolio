@@ -64,19 +64,19 @@ const coursework = (() => {
       ['ME 696', 'Electrical, magnetic and optical properties of materials', 'Related material structure to conductivity, magnetic behavior and the absorption of light.', 'electronic fields radiation']
     ]],
     ['systems', 'Thermal and fluid systems', [
-      ['ME 350', 'Thermodynamics', 'Used control volumes to balance energy, heat and work in open and closed systems.', 'thermal', 'engineering-foundations.html#thermo', 'Energy balances'],
-      ['ME 360', 'Fluids engineering', 'Applied conservation of mass and momentum to flow through a control volume.', 'fluids', 'engineering-foundations.html#fluid', 'Fluid mechanics notes'],
-      ['AE 341', 'Fluid mechanics laboratory', 'Compared measured jet forces, pressure losses and discharge rates with theoretical predictions.', 'fluids instruments measurement matlab modeling', 'ae341.html', 'Lab reports'],
+      ['ME 350', 'Thermodynamics', 'Used control volumes to balance energy, heat and work in open and closed systems.', 'thermal'],
+      ['ME 360', 'Fluids engineering', 'Applied conservation of mass and momentum to flow through a control volume.', 'fluids'],
+      ['AE 341', 'Fluid mechanics laboratory', 'Compared measured jet forces, pressure losses and discharge rates with theoretical predictions.', 'fluids instruments measurement matlab modeling'],
       ['ME 452', 'Principles of heat transfer', 'Estimated heat flow through solids and across surfaces by conduction, convection and radiation.', 'thermal']
     ]],
     ['bioengineering', 'Bioengineering', [
-      ['BIOL 336', 'Principles of human physiology', 'Studied organ systems and reviewed the design of a clinical study on cystic fibrosis complications.', 'bio communication', 'engineering-foundations.html#writing', 'Literature review'],
+      ['BIOL 336', 'Principles of human physiology', 'Studied how human organ systems function and interact.', 'bio'],
       ['BIOL 436', 'Human physiology laboratory', 'Collected physiological measurements and interpreted how the body responds to changes in conditions.', 'bio measurement'],
       ['ME 582', 'Introduction to nanobiotechnology', 'Studied how the size and surface properties of nanoscale materials influence their interactions with biological systems.', 'bio materials']
     ]],
     ['electronics', 'Mechatronics', [
-      ['ME 230', 'Basics of mechatronics', 'Analyzed rectifiers, transistor switches and circuit response across a range of frequencies.', 'circuits response', 'mechatronics.html#response', 'Circuit measurements'],
-      ['ME 330', 'Mechatronics laboratory', 'Used analog-to-digital conversion to sample signals and programmed a microcontroller to drive a DC motor.', 'embedded firmware instruments', 'mechatronics.html#embedded', 'Embedded systems work']
+      ['ME 230', 'Basics of mechatronics', 'Analyzed rectifiers, transistor switches and circuit response across a range of frequencies.', 'circuits response'],
+      ['ME 330', 'Mechatronics laboratory', 'Used analog-to-digital conversion to sample signals and programmed a microcontroller to drive a DC motor.', 'embedded firmware instruments']
     ]],
     ['physics', 'Physics and astronomy', [
       ['PHYS 195', 'Principles of physics · Mechanics', 'Applied Newton’s laws and conservation of energy and momentum to moving systems.', 'mechanics dynamics'],
@@ -86,7 +86,7 @@ const coursework = (() => {
       ['PHYS 197', 'Principles of physics · Waves and modern physics', 'Studied wave motion, light propagation, thermodynamics and relativity.', 'optics thermal'],
       ['PHYS 197L', 'Waves and optics laboratory', 'Compared measured wave and optical behavior with physical models.', 'optics measurement'],
       ['PHYS 350', 'Classical mechanics', 'Equations of motion, symmetry and conservation laws.', 'mechanics equations'],
-      ['PHYS 354', 'Modern physics', 'Modeled how the maximum energy of emitted electrons changes with incident light frequency.', 'photoelectric radiation matlab', 'physics.html#modern', 'Photoelectric effect'],
+      ['PHYS 354', 'Modern physics', 'Modeled how the maximum energy of emitted electrons changes with incident light frequency.', 'photoelectric radiation matlab'],
       ['PHYS 360', 'Thermal physics', 'Temperature, entropy, energy and statistical mechanics.', 'thermal'],
       ['PHYS 406', 'Optics', 'Analyzed light propagation through optical systems, including polarization, interference and diffraction.', 'optics fourier'],
       ['ASTR 303', 'A walk through the stellar graveyard', 'Studied how stars evolve into white dwarfs, neutron stars and black holes, and how radiation reveals their properties.', 'radiation']

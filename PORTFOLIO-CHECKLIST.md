@@ -1,6 +1,6 @@
 # Kyler Bock | Portfolio review before applying
 
-1 homepage, 18 projects, 8 coursework pages and 5 demos
+[Current inventory](SITE-INVENTORY.md) · 1 homepage, 15 projects, 4 coursework pages and 5 demos
 
 **Start here** · [Homepage](#homepage) · [Projects](#projects) · [Coursework](#coursework) · [Demos](#demos) · [Final walkthrough](#final-walkthrough)
 
@@ -73,6 +73,7 @@ Open every listed link signed out. Inspect downloads, including each archive mem
 - [ ] Pet Simulator
 - [ ] Grading Calculator
 - [ ] Survival RPG
+
 **Skills graph · Permanent work in progress**
 
 Update skill evidence with every project or course change. See [AGENTS.md](AGENTS.md).
@@ -97,10 +98,9 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] Software
 - [x] Python & test automation 5/5
 - [x] C++ & object-oriented design 4/5
-- [x] Data analysis & SQL 3/5
+- [x] Data analysis & SQL 3/5 (includes SQLite)
 - [x] Numerical modeling 3/5
 - [x] MATLAB
-- [x] SQLite
 - [x] Numerical linear algebra
 - [x] Graph traversal
 - [ ] AI agent integration · Claude SDK GUI and Glass agents
@@ -126,8 +126,8 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [ ] Demos → `index3.html#demos`
 - [ ] Skills → `index3.html#skills`
 - [ ] Contact → `index3.html#contact`
-- [ ] Associate Mechanical Engineer at Terran Orbital → → `index3.html#terran-orbital`
-- [ ] Local LLM desk robot → → `projects/desk-robot.html`
+- [ ] Associate Mechanical Engineer at Terran Orbital → `index3.html#terran-orbital`
+- [ ] Local LLM desk robot → `projects/desk-robot.html`
 - [ ] Oxiranyl: view docking visualization project → `projects/oxiranyl.html`
 - [ ] Biomimetic test chamber: view project → `projects/bio-mim.html`
 - [ ] Two-axis IMU gimbal: view project → `projects/imu-gimbal.html`
@@ -135,7 +135,7 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [ ] JEEP JK HEADLIGHT MOUNT → `projects/jk-jeep-mt.html`
 - [ ] Washer hose fitting → `projects/washer-hose-fitting.html`
 - [ ] Fin spar → `projects/fin-spar.html`
-- [ ] Gain & distortion pedal → `projects/pedal.html`
+- [x] Gain & distortion pedal → `projects/pedal.html`
 - [ ] Lint: dimension-aware language → `projects/lint.html`
 - [ ] Homemade metal foundry → `projects/old-metal-foundry.html`
 - [ ] Python rate table controller → `projects/rate-table-controller.html`
@@ -145,6 +145,9 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] View full curriculum → `classes/curriculum-skills.html`
 - [x] Numerical matrix analysis → `classes/math543.html`
 - [x] CS 420 / 496 → `classes/computing.html`
+- [x] Explore the desktop client → `projects/claude-sdk-gui.html`
+- [x] Try the approval prompt → `projects/claude-sdk-gui.html#permission`
+- [x] [Claude SDK GUI repository](https://github.com/Ky13r13/claude-sdk-gui)
 - [ ] Explore Glass demo → `demos/glass/index.html`
 - [ ] View on GitHub → [https://github.com/Ky13r13/glass-agents](https://github.com/Ky13r13/glass-agents)
 - [ ] Play blackjack → `demos/blackjack/index.html`
@@ -156,24 +159,17 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [ ] CS 496 coursework → `classes/computing.html#cs496`
 - [ ] Source on GitHub → [https://github.com/Ky13r13/cs496-rpg](https://github.com/Ky13r13/cs496-rpg)
 - [x] Explore coursework by skill → `classes/curriculum-skills.html`
-- [ ] Jet force, pressure loss and discharge → `classes/ae341.html`
-- [ ] Mechatronics and instrumentation → `classes/mechatronics.html`
 - [ ] ESP32 communication → `projects/imu-gimbal.html#debug`
 - [ ] Maze rover firmware → `projects/maze-car.html#architecture`
 - [ ] ESP32 I²C scanner → `projects/imu-gimbal.html#scan-excerpt`
 - [x] CS 420 / 496 → `classes/computing.html`
-- [ ] Launch landing analysis → `projects/launch-analysis.html`
-- [ ] Data pipelines and web interfaces → `projects/software-studies.html`
 - [ ] Maze rover · Depth-first search → `projects/maze-car.html#search`
-- [ ] Capacitor discharge analyzer → `projects/capacitor-discharge.html`
-- [ ] PHYS 354 · Threshold frequency → `classes/physics.html#modern`
 - [ ] Email Kyler → `mailto:` built by `assets/portfolio.js` from `data-email-*` (masked from scrapers)
 - [ ] LinkedIn → [https://www.linkedin.com/in/kyler-b-2bb276214/](https://www.linkedin.com/in/kyler-b-2bb276214/)
 
 **Embedded media**
 
-- [ ] Inspect `assets/liquid/alloy-loop.webm`
-- [ ] Inspect `images/IMG_6881.jpg`
+- [ ] Inspect `assets/showcase/portrait.webp` and `images/IMG_6881.jpg`
 - [ ] Inspect `assets/showcase/running.webp`
 - [ ] Inspect `assets/oxiranyl/thermal-leaders.webp`
 - [ ] Inspect `assets/bio-mim/finished-chamber.webp`
@@ -185,7 +181,7 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [ ] Inspect `assets/showcase/jeep-cad.webp`
 - [ ] Inspect `assets/showcase/fin-spar.webp`
 - [ ] Inspect `assets/visuals/washer-fitting.webp`
-- [ ] Inspect `assets/visuals/pedal-clipping.webp`
+- [x] Inspect `assets/pedal/breadboard.jpg`
 - [ ] Inspect `assets/visuals/desk-concept.webp`
 - [ ] Inspect `assets/old-metal-foundry/foundry-cover.webp`
 - [ ] Inspect `assets/visuals/rate-table.webp`
@@ -219,23 +215,6 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] Assembly, test procedure, manufacturing photos and flow videos.
 - [x] Vessel expansion, silicone stiffness and hydrogel comparison with mouse brain tissue.
 - [x] Procedure and report previews, Design Day photos and full poster.
-
-### [Capacitor discharge analyzer](portfolio-source/projects/capacitor-discharge.html)
-
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Why I started collecting traces
-- [ ] How I captured each run
-- [ ] Solution so far
-- [ ] Takeaways and next experiment
-
-**Links and downloads**
-
-- [ ] Skip to content → `projects/capacitor-discharge.html#main`
-- [ ] Why → `projects/capacitor-discharge.html#why`
-- [ ] How → `projects/capacitor-discharge.html#logger`
-- [ ] Solution → `projects/capacitor-discharge.html#baseline`
-- [ ] Takeaways → `projects/capacitor-discharge.html#next`
-- [ ] Measured voltage versus elapsed time for two capacitor discharge runs → `assets/showcase/capacitor-discharge.webp`
 
 ### [Local LLM desk robot](portfolio-source/projects/desk-robot.html)
 
@@ -329,26 +308,6 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 **Embedded media**
 
 - [x] Inspect `assets/visuals/headlight-ring.mp4`
-
-### [Launch landing analysis](portfolio-source/projects/launch-analysis.html)
-
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Collection and cleaning
-- [ ] Exploration and dashboard
-- [ ] Model evaluation
-- [ ] How to read the findings
-
-**Links and downloads**
-
-- [ ] Skip to content → `projects/launch-analysis.html#main`
-- [ ] Collection and cleaning → `projects/launch-analysis.html#data`
-- [ ] Exploration and dashboard → `projects/launch-analysis.html#dashboard`
-- [ ] Model evaluation → `projects/launch-analysis.html#models`
-- [ ] How to read the findings → `projects/launch-analysis.html#limits`
-- [ ] Flight number and landing outcome by site → `assets/showcase/launch-analysis.webp`
-- [ ] Map showing launch-site locations → `assets/showcase/launch-map.webp`
-- [ ] Confusion matrix for a landing classifier → `assets/showcase/launch-confusion.webp`
-- [ ] Read the capstone presentation (PDF) → `assets/showcase/launch-analysis.pdf`
 
 ### [Lint: a dimension-aware language experiment](portfolio-source/projects/lint.html)
 
@@ -460,20 +419,25 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [ ] Equipment integration → `projects/pallet.html#integration`
 - [ ] Concept illustration of an adjustable pallet with side clamps and a clearance… → `assets/visuals/pallet-concept.webp`
 
-### [Gain & distortion pedal](portfolio-source/projects/pedal.html)
+### [Gain & distortion pedal](portfolio-source/projects/pedal.html) · Done for now
 
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Gain and clipping
-- [ ] Bench debugging
-- [ ] First-iteration outcome
+- [x] Review opening copy, page title, navigation and return path.
+- [x] Gain and clipping
+- [x] Bench debugging
+- [x] First-iteration outcome
+
+The [proposed schematic](portfolio-source/assets/pedal/lm324-pedal.svg) remains unverified against the breadboard.
+
+- [ ] Record and add a short audio clip demonstrating the pedal’s distortion.
 
 **Links and downloads**
 
-- [ ] Skip to content → `projects/pedal.html#main`
-- [ ] Gain and clipping → `projects/pedal.html#circuit`
-- [ ] Bench debugging → `projects/pedal.html#debug`
-- [ ] First-iteration outcome → `projects/pedal.html#result`
-- [ ] Illustrated sinusoidal input and a clipped output → `assets/visuals/pedal-clipping.webp`
+- [x] Skip to content → `projects/pedal.html#main`
+- [x] Gain and clipping → `projects/pedal.html#circuit`
+- [x] Bench debugging → `projects/pedal.html#debug`
+- [x] First-iteration outcome → `projects/pedal.html#result`
+- [x] Illustrated sinusoidal input and a clipped output → `assets/visuals/pedal-clipping.webp`
+- [x] Open the breadboard photo → `assets/pedal/breadboard.jpg`
 
 ### [Python rate table controller](portfolio-source/projects/rate-table-controller.html)
 
@@ -490,19 +454,6 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [ ] Integration and verification → `projects/rate-table-controller.html#outcome`
 - [ ] Illustration of a sensor rotating on a table beside a schematic telemetry trace → `assets/visuals/rate-table.webp`
 
-### [Data pipelines and web interfaces](portfolio-source/projects/software-studies.html)
-
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Bank market-cap ETL
-- [ ] Travel recommendation interface
-
-**Links and downloads**
-
-- [ ] Skip to content → `projects/software-studies.html#main`
-- [ ] Bank market-cap ETL → `projects/software-studies.html#etl`
-- [ ] Travel recommendation interface → `projects/software-studies.html#travel`
-- [ ] Horizontal chart of the four highest US-dollar market caps in the saved proje… → `assets/visuals/bank-output.webp`
-
 ### [Washer hose fitting](portfolio-source/projects/washer-hose-fitting.html)
 
 - [ ] Open from the CAD card and rotating preview. Check the description, video and Back to CAD link.
@@ -511,40 +462,11 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 ## Coursework
 
 
-### [Experimental fluid mechanics](portfolio-source/classes/ae341.html)
-
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Jet momentum
-- [ ] Head and discharge
-- [ ] Pipe flow and network losses
-- [ ] Discharge over weirs
-
-**Links and downloads**
-
-- [ ] Skip to content → `classes/ae341.html#main`
-- [ ] Jet momentum → `classes/ae341.html#jet`
-- [ ] Head and discharge → `classes/ae341.html#orifice`
-- [ ] Pipe flow and network losses → `classes/ae341.html#pipe`
-- [ ] Discharge over weirs → `classes/ae341.html#weirs`
-- [ ] Read the jet momentum report (PDF) → `assets/showcase/jet-momentum.pdf`
-- [ ] Bench apparatus used for the jet momentum experiment → `assets/visuals/jet-bench.webp`
-- [ ] Measured and theoretical force for a flat jet deflector → `assets/visuals/jet-force.webp`
-- [ ] Read the straight-pipe flow report (PDF) → `assets/showcase/pipe-flow.pdf`
-- [ ] Read the pipe network report (PDF) → `assets/showcase/pipe-network.pdf`
-- [ ] Pipe network test bench photographed during the laboratory exercise → `assets/visuals/pipe-rig.webp`
-- [ ] Plot of total head loss against velocity head for three fittings → `assets/visuals/pipe-loss.webp`
-- [ ] Log-scale plot of flow versus water height for the V-notch weir → `assets/showcase/weir-geometry.webp`
-- [ ] Read the weir discharge report (PDF) → `assets/showcase/weir-discharge.pdf`
-
 ### [CS 420 / 496](portfolio-source/classes/computing.html) — Done
 
 - [x] Review opening copy, page title, navigation and return path.
-- [x] CS 420
-- [x] Blackjack in C++
-- [x] Pet Simulator
-- [x] Grading Calculator
-- [x] CS 496
-- [x] Survival RPG
+- [x] CS 420 · C++ programming
+- [x] CS 496 · Python
 
 **Links and downloads**
 
@@ -575,21 +497,6 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] Mathematics — MATH 252, MATH 254, MATH 342A, MATH 342B, MATH 543
 - [x] Programming — ME 202, CS 420, CS 496
 - [x] California State University, Chico — Elective
-
-### [Engineering fundamentals and technical writing](portfolio-source/classes/engineering-foundations.html)
-
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Thermodynamics
-- [ ] Fluid mechanics
-- [ ] Technical literature review
-
-**Links and downloads**
-
-- [ ] Skip to content → `classes/engineering-foundations.html#main`
-- [ ] Thermodynamics → `classes/engineering-foundations.html#thermo`
-- [ ] Fluid mechanics → `classes/engineering-foundations.html#fluid`
-- [ ] Technical literature review → `classes/engineering-foundations.html#writing`
-- [ ] Control-volume diagram showing mass flow and heat transfer across a system bo… → `assets/visuals/control-volume.webp`
 
 ### [Numerical matrix analysis](portfolio-source/classes/math543.html) — Done
 
@@ -661,34 +568,6 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] Isometric accessory gearbox and gear-center layout → `assets/visuals/gearbox-layout.webp`
 - [x] Read gearbox report (PDF) → `assets/me-314/ME - 314 - Mechanical Component Design/ME 314 - Gearbox Group Design/ME 314 GEARBOX FINAL DESIGN REPORT .pdf`
 - [x] Read fatigue calculations (PDF) → `assets/me-314/ME - 314 - Mechanical Component Design/ME 314 - Gearbox Group Design/Accessory Shaft Fatigue Calculations .pdf`
-
-### [Mechatronics and instrumentation](portfolio-source/classes/mechatronics.html)
-
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Frequency response
-- [ ] Rectifiers, clippers, and transistor switches
-- [ ] Embedded and bench work
-
-**Links and downloads**
-
-- [ ] Skip to content → `classes/mechatronics.html#main`
-- [ ] Frequency response → `classes/mechatronics.html#response`
-- [ ] Rectifiers, clippers, and transistor switches → `classes/mechatronics.html#diodes`
-- [ ] Embedded and bench work → `classes/mechatronics.html#embedded`
-- [ ] Measured Bode response from the ME 230 work → `assets/showcase/mechatronics-bode.webp`
-- [ ] Read the team diode and BJT lab report (PDF) → `assets/showcase/mechatronics-diode-lab.pdf`
-- [ ] MOSFET lab bench setup → `assets/showcase/mosfet-lab.webp`
-
-### [Physics coursework](portfolio-source/classes/physics.html)
-
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Modern physics
-
-**Links and downloads**
-
-- [ ] Skip to content → `classes/physics.html#main`
-- [ ] Modern physics → `classes/physics.html#modern`
-- [ ] Maximum photoelectron kinetic energy versus frequency → `assets/showcase/photoelectric.webp`
 
 ## Demos
 
@@ -766,7 +645,7 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 
 - [ ] Repeat the recruiter journey on desktop and phone in Chrome, Safari and Firefox. Check portrait, landscape, narrow screens and 200% zoom. Inspect long equations, code, tables, dialogs and card wrapping.
 - [ ] Use keyboard only. Test skip link, menu, visible focus, tab order, Enter, Space, Escape and browser Back. Check headings, link names, form labels, errors and contrast with a screen reader and accessibility inspector.
-- [ ] Pause and resume ambient motion. Enable system reduced motion, reload and scroll. Check liquid effects, reveal animations, offscreen video, hidden tabs and static posters.
+- [ ] Pause and resume ambient motion. Enable system reduced motion, reload and scroll. Check the Prism backgrounds, scroll response, offscreen video, hidden tabs and static posters.
 - [ ] Open deep links directly and reload. Check sticky navigation offsets, logo, footer, home links and section returns on every page.
 - [ ] Test a cold load on slow mobile data. Inspect network and console for failed assets, fonts, scripts, styles, WebAssembly, API requests and media. Check loading delays and layout shifts.
 - [ ] Inspect search and social previews for the application URL. Check title, description, thumbnail, favicon, HTTPS and indexing settings.

@@ -1,7 +1,6 @@
 (() => {
   const root = document.documentElement;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
   const motionAllowed = () => root.dataset.motion ? root.dataset.motion === 'running' : !reducedMotion.matches;
 
   /* ---------- Email link: built at runtime so the address is not in the HTML for scrapers ---------- */
@@ -59,17 +58,6 @@
   reducedMotion.addEventListener('change', syncAll);
   // motion.js toggles data-motion on <html>; follow it.
   new MutationObserver(syncAll).observe(root, {attributes: true, attributeFilter: ['data-motion']});
-
-  /* ---------- Cursor spotlight on cards ---------- */
-  const lit = '.tile, .side-card, .career-projects a, .course-library a, .skill-card';
-  document.addEventListener('pointermove', event => {
-    if (!finePointer.matches) return;
-    const card = event.target.closest(lit);
-    if (!card) return;
-    const box = card.getBoundingClientRect();
-    card.style.setProperty('--mx', `${event.clientX - box.left}px`);
-    card.style.setProperty('--my', `${event.clientY - box.top}px`);
-  }, {passive: true});
 
   /* ---------- Header state ---------- */
   const header = document.querySelector('.site-header');

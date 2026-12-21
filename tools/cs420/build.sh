@@ -4,7 +4,7 @@ set -euo pipefail
 # Activate Emscripten 4.0.21 before running this script.
 repo=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)
 tools="$repo/tools/cs420"
-course="$repo/portfolio-source/assets/cs-420"
+course="$tools/source"
 demos="$repo/portfolio-source/demos"
 pet="$course/CS 420 - Pet Simulator"
 grades="$course/CS 420 - Grading Calculator"

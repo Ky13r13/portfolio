@@ -1,18 +1,18 @@
 /* Shared color, type, and navigation. Load after the base and liquid styles. */
 :root {
-  --ink: #050506;
-  --panel: #101013;
-  --line: #303038;
+  --ink: #080911;
+  --panel: #111320;
+  --line: #2a2d40;
   --glass-edge: #ffffff24;
-  --glass: linear-gradient(135deg, #16161c, var(--panel) 70%);
+  --glass: var(--panel);
   --highlight: inset 0 1px 0 #ffffff07;
   --pane-shadow: 0 20px 50px -28px #000;
-  --tile-radius: 10px;
+  --tile-radius: 3px;
 }
 
 html { background: var(--ink); }
 body { font-family: var(--sans); -webkit-font-smoothing: antialiased; }
-::selection { background: #c9c2ff; color: #140f2e; }
+::selection { background: var(--indigo); color: #fff; }
 h2 { font-weight: 600; letter-spacing: -.055em; }
 footer { background: var(--ink); border-color: var(--line); }
 footer a { text-decoration: none; }

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760" role="img" aria-labelledby="title desc">
+  <title id="title">LM324 distortion pedal with adjustable negative feedback</title>
+  <desc id="desc">Proposed wiring. The input couples to pin 3. A 500 kilohm variable resistor connects output pin 1 to inverting input pin 2. Pin 2 returns to the 4.5 volt reference through 10 kilohms and 10 microfarads in series. The AC-coupled output drives a pair of antiparallel diodes through 4.7 kilohms.</desc>
+  <style>
+    text { font: 20px sans-serif; fill: #15213a }
+    .head { font-size: 30px; font-weight: bold }
+    .label { font-weight: bold }
+    .small { font-size: 18px }
+    .accent { fill: #4348aa; font-weight: bold }
+    .wire { fill: none; stroke: #15213a; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round }
+    .feedback { stroke: #4348aa; stroke-width: 4 }
+    .node { fill: #15213a }
+    .rule { stroke: #bdc6d8; stroke-width: 1.5 }
+  </style>
+  <defs>
+    <path id="ground" class="wire" d="M0 0v9m-18 0h36m-29 7h22m-15 7h8"/>
+    <path id="resistor" class="wire" d="M0 0h8l6 -11 12 22 12 -22 12 22 12 -22 12 22 6 -11h8"/>
+    <g id="diode" class="wire">
+      <path d="M0 -32v16M-16 -16h32L0 14zM-16 14h32M0 14v18"/>
+    </g>
+  </defs>
+  <rect width="1120" height="760" fill="#f8f9fc"/>
+  <text x="36" y="51" class="head">LM324 distortion pedal</text>
+  <text x="1084" y="49" text-anchor="end" class="small">Proposed circuit · Verify against breadboard</text>
+  <path class="rule" d="M36 76H1084M36 480H1084M435 503V730"/>
+
+  <!-- Non-inverting stage. Only the inverting node joins the feedback path. -->
+  <path class="wire" fill="none" d="M390 178V390L590 284Z"/>
+  <text x="403" y="249" class="head">−</text>
+  <text x="403" y="343" class="head">+</text>
+  <text x="437" y="291" class="label">LM324</text>
+  <text x="365" y="225">2</text><text x="365" y="318">3</text><text x="588" y="269">1</text>
+  <path class="wire" d="M320 238H390M590 284H680"/>
+  <g id="gain-control">
+    <path class="wire feedback" d="M320 238V147H427l6 -11 12 22 12 -22 12 22 12 -22 12 22 6 -11H625V284"/>
+    <path class="wire feedback" d="M441 176L489 121"/>
+    <path fill="#4348aa" d="M495 114L474 124L486 134Z"/>
+    <text x="470" y="108" text-anchor="middle" class="accent">Gain · 500 kΩ</text>
+    <circle cx="320" cy="238" r="6" fill="#4348aa"/>
+    <circle cx="625" cy="284" r="6" fill="#4348aa"/>
+  </g>
+  <text x="36" y="245" class="accent">Vref</text>
+  <path class="wire" d="M92 238H135M149 238H193M281 238H320M135 219V257M149 219V257"/>
+  <text x="117" y="204">10 µF</text><text x="158" y="227" class="label">+</text>
+  <use href="#resistor" x="193" y="238"/>
+  <text x="207" y="204">10 kΩ</text>
+  <text x="36" y="338" class="label">Input</text>
+  <circle class="wire" cx="110" cy="331" r="7"/>
+  <path class="wire" d="M117 331H170M184 331H390M170 312V350M184 312V350"/>
+  <text x="142" y="298">100 nF</text>
+  <circle class="node" cx="260" cy="331" r="5"/>
+  <path class="wire" d="M260 331V342M260 430V442"/>
+  <use href="#resistor" transform="translate(260 342) rotate(90)"/>
+  <text x="282" y="393">100 kΩ</text>
+  <text x="260" y="464" text-anchor="middle" class="accent">Vref</text>
+
+  <!-- Output coupling and opposite diode orientations. -->
+  <path class="wire" d="M680 264V304M694 264V304M694 284H738M826 284H1040"/>
+  <text x="655" y="273" class="label">+</text>
+  <text x="687" y="245" text-anchor="middle">10 µF</text>
+  <use href="#resistor" x="738" y="284"/>
+  <text x="782" y="245" text-anchor="middle">4.7 kΩ</text>
+  <circle class="wire" cx="1047" cy="284" r="7"/>
+  <text x="1047" y="252" text-anchor="middle" class="label">Output</text>
+  <path class="wire" d="M872 284V320M872 384V413H974V384M974 320V284M923 413V426"/>
+  <use href="#diode" x="872" y="352"/>
+  <use href="#diode" transform="translate(974 352) rotate(180)"/>
+  <g class="node"><circle cx="872" cy="284" r="5"/><circle cx="974" cy="284" r="5"/><circle cx="923" cy="413" r="5"/></g>
+  <text x="814" y="359">D1</text><text x="1004" y="359">D2</text>
+  <use href="#ground" x="923" y="426"/>
+
+  <!-- The divider and bypass capacitor share the signal ground. -->
+  <text x="36" y="523" class="label">Bias reference</text>
+  <text x="36" y="564">+9 V</text>
+  <path class="wire" d="M91 557H111M199 557H337V619M221 557V587M221 675V686H337V633M279 686V700M315 619H359M315 633H359"/>
+  <use href="#resistor" x="111" y="557"/>
+  <use href="#resistor" transform="translate(221 587) rotate(90)"/>
+  <text x="121" y="597">10 kΩ</text><text x="133" y="638">10 kΩ</text>
+  <text x="246" y="541" class="accent">Vref · 4.5 V</text>
+  <text x="299" y="606" class="label">+</text><text x="255" y="664">100 µF</text>
+  <circle class="node" cx="221" cy="557" r="5"/><circle class="node" cx="279" cy="686" r="5"/>
+  <use href="#ground" x="279" y="700"/>
+  <text x="469" y="523" class="label">LM324 · 14-pin package</text>
+  <text x="469" y="560">Pin 4 to +9 V. Pin 11 and both jack sleeves to ground.</text>
+  <text x="469" y="596">Unused inputs 5, 10 and 12 to Vref.</text>
+  <text x="469" y="632">Connect pins 6 to 7, 8 to 9, and 13 to 14.</text>
+  <text x="469" y="686" class="accent">Negative feedback</text>
+  <text x="469" y="721">Use the wiper and one end of the pot between pins 1 and 2.</text>
+</svg>

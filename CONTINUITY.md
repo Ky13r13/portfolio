@@ -1,21 +1,20 @@
 ## Snapshot
 
-The buildless portfolio opens at `portfolio-source/index3.html`. The landing page has a liquid-glass banner, profile photo, and shortcuts to the Terran Orbital role and Local LLM desk robot. Projects opens with Oxiranyl followed by the biomimetic chamber. Coursework and the skills map share course records in `portfolio-source/assets/coursework.js`.
+The buildless portfolio opens at `portfolio-source/index3.html`. The landing page has a steerable WebGL Graphite Prism banner (`portfolio-source/glass/`, mounted by `assets/liquid/motion.js`), profile photo, and shortcuts to the Terran Orbital role and Local LLM desk robot. Projects opens with Oxiranyl followed by the biomimetic chamber. Coursework and the skills map share course records in `portfolio-source/assets/coursework.js`.
 
 Skills graph — permanent work in progress. Update evidence alongside project and course changes per `AGENTS.md`.
 
+See [SITE-INVENTORY.md](SITE-INVENTORY.md) for the 25 pages, skill evidence, curriculum and file list. Refresh it with the checklist when the public site changes. The CS 420 demo sources live in `tools/cs420/source/` outside the public directory.
+
 ## Done (recent)
 
-- 2026-12-20 — User approved eight projects covering the biomimetic chamber and materials research, two-axis IMU gimbal, maze-solving robot, Jeep headlight mount, fin spar, homemade metal foundry, Parker Aerospace actuator analysis, and Claude SDK GUI. ME 314, MATH 543 and CS 420/496 are complete. Curriculum approved. The initial graph review is complete.
-- 2026-11-29 — Added the 2015 homemade metal foundry under More projects, with three captioned photos of the build and cast ingots in `portfolio-source/projects/old-metal-foundry.html`.
+- Added the pedal breadboard photo and retired three projects previously linked only through the skill map. The site now has 15 project pages and 46 skill dialogs.
 
-- 2026-11-28 — Changed the Glass portfolio demo accent from lime to blue, including primary button text and selected-agent borders. Browser verification remains pending under the previously documented preview restriction.
-
-- 2026-11-27 — Added AI navigation and Glass agents feature to index3.html, with a standalone browser-only demo at demos/glass/index.html. Reuses the supplied Glass droplet atlas and portrait renderer; includes two scripted scenarios, agent inspection, play/pause, stepping, reset, and clearly labeled synthetic checks. Local asset references passed. Browser verification remains pending because the sandbox refused the preview server socket; system Node is unavailable. Original Glass application sources unchanged.
-
-- 2026-11-24 — Added dates and skills to the cards, expanded Maze Car and IMU gimbal with build media and original code excerpts, and integrated the old PDF write-ups on five project pages. The gimbal uses verbatim build passages from pages 16–24.
-- 2026-11-24 — Added a MATH 543 course overview and seven homework write-ups with original plots, reports, and code. Updated ME 314 resources, shared the homepage theme with coursework, and trimmed the grid to four cards.
-- 2026-11-21 through 2026-11-24 — Added the CS 496 Survival RPG and restructured the homepage around featured builds, added the CAD bench and liquid motion controls, simplified the styling, and shipped three original C++ demos as WebAssembly. See `portfolio-source/index3.html`, `portfolio-source/demos/`, and the verification receipts below.
+- Verified the public file inventory and moved C++ sources out of the deployment tree. Removed unlinked source media, old course material and obsolete visual styles.
+- Retained four coursework pages. Other classes remain in the curriculum and skills map.
+- Simplified project labels, actions and poster styling. Pedal and desk robot use the shared theme. Home has three scroll-responsive Prism scenes, with decorative optics on project and coursework pages.
+- The user approved the biomimetic chamber, IMU gimbal, maze robot, Jeep mount, fin spar, foundry, actuator analysis, Claude SDK GUI, ME 314, MATH 543, CS 420/496 and curriculum.
+- Added Glass agents, Survival RPG and three WebAssembly demos. See the verification history below.
 
 ## Working set
 
@@ -34,6 +33,7 @@ Skills graph — permanent work in progress. Update evidence alongside project a
 
 ## Receipts
 
+- Local cleanup review loaded 28 pages and opened 47 skill dialogs in Firefox. Local file and section references resolved. Native C++ syntax checks passed. Emscripten was unavailable for a rebuild.
 - 2026-11-29 — Opened the foundry card, verified the three photos at phone and desktop widths, opened the enlarged ingot photo, checked the return link, and confirmed the WebP copies carry no EXIF, XMP, or IPTC metadata.
 - 2026-11-24 — Checked the landing banner, glass portrait frame, and current-work cards at desktop, tablet, and phone widths. Verified both quick links and the project return link.
 - 2026-11-24 — Verified the biomimetic chamber leads Projects at phone, tablet, and desktop widths, including the case study link and return link. Checked its Featured label and glass artwork on phone and desktop.
@@ -49,8 +49,3 @@ Skills graph — permanent work in progress. Update evidence alongside project a
 - 2026-11-24 — Rebuilt all three engines and verified browser gameplay and calculations over localhost after removing the old split artifacts from the serving path. The in-app browser could not open a `file://` URL for direct verification.
 - 2026-11-24 — Verified pet state changes and reset, grade averages and letter grades, schedule filtering, both navigation paths, and Blackjack after sharing the demo stylesheet.
 - 2026-11-24 — Opened blackjack through Classes and Demos, verified the return links, and checked both navigation entries at 320 pixels.
-- 2026-11-24 — Verified a native blackjack build, then opened the coursework demo link and played two rounds in the browser with Deal, Hit, Stand, and Deal again.
-- 2026-11-24 — Checked homepage layout at 375 and 1440 pixels with no horizontal overflow. Verified the motion pause and CAD model switch in the browser.
-- 2026-11-21 — Compared page text before and after the visual changes. All original text retained.
-- 2026-11-21 — Verified 408 local page and media references.
-- 2026-11-21 — Browser checks covered the desktop animation, mobile width, pause/resume, filters, STL selection, and coursework navigation.

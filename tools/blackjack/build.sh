@@ -3,7 +3,7 @@ set -euo pipefail
 
 # Activate Emscripten 4.0.21 before running this script.
 repo=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)
-source_dir="$repo/portfolio-source/assets/cs-420/CS 420 - Blackjack game"
+source_dir="$repo/tools/cs420/source/CS 420 - Blackjack game"
 demo_dir="$repo/portfolio-source/demos/blackjack"
 engine_sources=(Card Deck Game GenericPlayer Hand House Player)
 sources=()

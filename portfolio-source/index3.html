@@ -17,11 +17,6 @@
   <script defer src="assets/liquid/motion.js"></script>
 </head>
 <body>
-  <div class="liquid-field" aria-hidden="true">
-    <div class="flow-light"></div>
-    <div class="field-drop field-drop-near"></div>
-    <div class="field-drop field-drop-far"></div>
-  </div>
   <div class="grain" aria-hidden="true"></div>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
@@ -43,11 +38,7 @@
   <main id="main">
     <div class="wrap landing" id="top">
       <header class="landing-banner">
-        <div class="liquid-sculpture" aria-hidden="true">
-          <video class="alloy-film" muted loop playsinline preload="none" poster="assets/liquid/alloy-loop.webp" tabindex="-1">
-            <source src="assets/liquid/alloy-loop.webm" type="video/webm">
-          </video>
-        </div>
+        <div class="hero-prism" data-prism="steer"></div>
         <div class="landing-intro">
           <h1>Kyler Bock</h1>
           <p class="landing-role">Mechanical Engineer · Optomechanics &amp; Test Automation</p>
@@ -97,12 +88,12 @@
 
     <section class="wrap section featured" id="personal-projects" aria-labelledby="featured-title">
       <span id="experience"></span>
-      <div class="section-heading reveal">
+      <div class="section-heading">
         <h2 id="featured-title">Projects</h2>
       </div>
 
       <div class="bento">
-        <article class="tile tile-oxy reveal">
+        <article class="tile tile-oxy">
           <a class="tile-link" href="projects/oxiranyl.html" aria-label="Oxiranyl: view docking visualization project"></a>
           <div class="tile-copy">
             <span class="tile-feature-label">Merged Open-Source Contribution</span>
@@ -115,7 +106,7 @@
           <img src="assets/oxiranyl/thermal-leaders.webp" width="1024" height="642" alt="A pink molecular pose extends beyond the cyan cloud formed by the six run leaders." loading="lazy">
         </article>
 
-        <article class="tile tile-biomim reveal">
+        <article class="tile tile-biomim">
           <a class="tile-link" href="projects/bio-mim.html" aria-label="Biomimetic test chamber and materials research: view project"></a>
           <div class="tile-copy">
             <span class="tile-feature-label">Featured</span>
@@ -127,14 +118,12 @@
             <span class="tile-cta">View project</span>
           </div>
           <div class="tile-media chamber-stage">
-            <div class="chamber-drawing">
-              <img src="assets/bio-mim/design-day-poster.webp" width="1440" height="1098" alt="Design Day poster for the Biomimetic Cerebral Aneurysm Flow System" loading="lazy">
-            </div>
+            <img src="assets/bio-mim/design-day-poster.webp" width="1440" height="1098" alt="Design Day poster for the Biomimetic Cerebral Aneurysm Flow System" loading="lazy">
           </div>
         </article>
 
         <!-- Gimbal -->
-        <article class="tile tile-gimbal reveal">
+        <article class="tile tile-gimbal">
           <a class="tile-link" href="projects/imu-gimbal.html" aria-label="Two-axis IMU gimbal: view project"></a>
           <div class="tile-media">
             <video class="autoplay" muted loop playsinline preload="none" poster="assets/showcase/gimbal.webp" aria-label="Gimbal stabilizing on the bench"><source src="assets/showcase/gimbal.mp4" type="video/mp4"></video>
@@ -149,7 +138,7 @@
         </article>
 
         <!-- Maze car -->
-        <article class="tile tile-maze reveal">
+        <article class="tile tile-maze">
           <a class="tile-link" href="projects/maze-car.html" aria-label="Maze-solving robot: view project"></a>
           <div class="tile-media maze-stage">
             <svg class="maze-svg" viewBox="-20 -20 340 340" role="img" aria-label="Diagram of depth-first search exploring a three by three maze">
@@ -177,7 +166,7 @@
         </article>
 
         <!-- CAD studio -->
-        <article class="tile tile-cad reveal" id="cad">
+        <article class="tile tile-cad" id="cad">
           <div class="cad-viewer">
             <div class="cad-head">
               <h3>CAD</h3>
@@ -236,29 +225,29 @@
 
       <!-- Secondary personal builds -->
       <div class="side-builds">
-        <h3 class="reveal">More projects</h3>
+        <h3>More projects</h3>
         <div class="side-grid">
-          <a class="side-card reveal" href="projects/pedal.html">
-            <img src="assets/visuals/pedal-clipping.webp" alt="Clipping waveform illustration" loading="lazy">
+          <a class="side-card" href="projects/pedal.html">
+            <img class="pedal-preview" src="assets/pedal/breadboard.jpg" alt="Gain and distortion pedal prototype wired on a breadboard" loading="lazy">
             <div class="card-meta"><span class="label">Electronics / Analog audio</span><span class="card-date"><time datetime="2026-09">Sep 2026</time></span></div>
             <strong>Gain &amp; distortion pedal</strong>
             <span class="card-summary">An LM324 guitar effect with adjustable gain, diode clipping, and bench debugging.</span>
             <ul class="card-skills" role="list" aria-label="Skills"><li>Analog circuits</li><li>Op-amp gain</li><li>Diode clipping</li><li>Bench debugging</li></ul>
           </a>
-          <a class="side-card reveal" href="projects/desk-robot.html">
+          <a class="side-card" href="projects/desk-robot.html">
             <img src="assets/visuals/desk-concept.webp" alt="Desk assistant architecture concept" loading="lazy">
             <div class="card-meta"><span class="label">Robotics / In progress</span><span class="card-date">Documented <time datetime="2026-11">Nov 2026</time></span></div>
             <strong>Local LLM desk robot</strong>
             <span class="card-summary">An OLED desk-assistant concept using an existing GTX 1080 Ti for local inference.</span>
             <ul class="card-skills" role="list" aria-label="Skills"><li>System design</li><li>OLED interfaces</li><li>Local model inference</li></ul>
           </a>
-          <a class="side-card reveal" href="projects/lint.html">
+          <a class="side-card" href="projects/lint.html">
             <div class="card-meta"><span class="label">C / Programming language · In development</span><span class="card-date">Started <time datetime="2026-11">Nov 2026</time></span></div>
             <strong>Lint: dimension-aware language</strong>
             <span class="card-summary">A C-based language experiment exploring quantities with dimensions built into their types, alongside numerical accuracy.</span>
             <ul class="card-skills" role="list" aria-label="Skills"><li>C17</li><li>Type systems</li><li>Dimensional analysis</li><li>Floating-point arithmetic</li></ul>
           </a>
-          <a class="side-card reveal" href="projects/old-metal-foundry.html">
+          <a class="side-card" href="projects/old-metal-foundry.html">
             <img src="assets/old-metal-foundry/foundry-cover.webp" width="760" height="400" alt="" loading="lazy" decoding="async">
             <div class="card-meta"><span class="label">Fabrication / Metal casting</span><span class="card-date"><time datetime="2015">2015</time></span></div>
             <strong>Homemade metal foundry</strong>
@@ -269,24 +258,25 @@
     </section>
 
     <section id="work-projects" class="section career">
+      <div class="career-prism" data-prism></div>
       <div class="wrap">
-        <div class="section-heading reveal"><h2>Experience</h2><p>Optomechanical design, satellite sensor qualification, manufacturing equipment, and engineering data analysis.</p></div>
+        <div class="section-heading"><h2>Experience</h2><p>Optomechanical design, satellite sensor qualification, manufacturing equipment, and engineering data analysis.</p></div>
         <div class="career-projects">
-          <a class="reveal" href="projects/rate-table-controller.html">
+          <a href="projects/rate-table-controller.html">
             <img class="career-thumbnail" src="assets/visuals/rate-table.webp" alt="" loading="lazy">
             <div class="card-meta"><span class="label">Terran Orbital</span><span class="card-date"><time datetime="2026-06">Jun</time>–<time datetime="2026-08">Aug 2026</time></span></div>
             <strong>Python rate table controller</strong>
             <span class="card-summary">Automated hardware control from test scripts.</span>
             <ul class="card-skills" role="list" aria-label="Skills"><li>Python</li><li>Network protocols</li><li>Hardware control</li><li>Test automation</li></ul>
           </a>
-          <a class="reveal" href="projects/pallet.html">
+          <a href="projects/pallet.html">
             <img class="career-thumbnail" src="assets/visuals/pallet-concept.webp" alt="" loading="lazy">
             <div class="card-meta"><span class="label">Tesla</span><span class="card-date"><time datetime="2025-08">Aug 2025</time>–<time datetime="2026-01">Jan 2026</time></span></div>
             <strong>Modular material pallet</strong>
             <span class="card-summary">Adjustable tooling for manufacturing material flow.</span>
             <ul class="card-skills" role="list" aria-label="Skills"><li>SolidWorks</li><li>ANSYS FEA</li><li>Fixture design</li><li>PLC sensing</li></ul>
           </a>
-          <a class="reveal" href="projects/actuator-analysis.html">
+          <a href="projects/actuator-analysis.html">
             <img class="career-thumbnail" src="assets/visuals/actuator-workflow.webp" alt="" loading="lazy">
             <div class="card-meta"><span class="label">Parker Aerospace</span><span class="card-date"><time datetime="2024-05">May</time>–<time datetime="2024-08">Aug 2024</time></span></div>
             <strong>Actuator failure analysis</strong>
@@ -294,7 +284,7 @@
             <ul class="card-skills" role="list" aria-label="Skills"><li>Python</li><li>Excel processing</li><li>Data consolidation</li><li>Failure-trend analysis</li></ul>
           </a>
         </div>
-        <div class="roles reveal">
+        <div class="roles">
           <details class="role" id="terran-orbital" open><summary><span><strong>Terran Orbital</strong><span>Associate Mechanical Engineer · Optics and Sensors</span></span><span class="role-date">August 2026–Present · Irvine, CA</span></summary>
             <dl class="role-details">
               <div><dt>Star tracker qualification</dt><dd>Own and improve a star field simulator used for star tracker qualification. Investigated differences between optical setups, replaced collimation lenses, and checked collimation with a shear plate interferometer. Redesigned hardware around the display and PCB into a more self-contained assembly and improved how it was secured for travel.</dd></div>
@@ -335,24 +325,24 @@
     </section>
 
     <section id="classes" class="wrap section coursework">
-      <div class="section-heading reveal"><h2>Coursework</h2><a class="text-link" href="classes/curriculum-skills.html">View full curriculum</a></div>
-      <div class="education-overview reveal"><h3>San Diego State University</h3><p>Mechanical Engineering (B.S.) and Physics (B.A.) · Mathematics minor · Additional computer science coursework</p><p>2022–2026 · GPA 3.6</p></div>
+      <div class="section-heading"><h2>Coursework</h2><a class="text-link" href="classes/curriculum-skills.html">View full curriculum</a></div>
+      <div class="education-overview"><h3>San Diego State University</h3><p>Mechanical Engineering (B.S.) and Physics (B.A.) · Mathematics minor · Additional computer science coursework</p><p>2022–2026 · GPA 3.6</p></div>
       <div class="course-links course-library">
-        <a class="reveal" href="classes/me314.html">
+        <a href="classes/me314.html">
           <img class="course-thumbnail" src="assets/visuals/gearbox-layout.webp" alt="" loading="lazy">
           <div class="card-meta"><span class="label">ME 314</span><span class="card-date"><time datetime="2025">Spring 2025</time></span></div>
           <strong>Mechanical component design</strong>
           <span class="card-summary">I used MATLAB to calculate suspension loads and fatigue safety factors. Our team also designed an aircraft accessory gearbox.</span>
           <ul class="card-skills" role="list" aria-label="Skills"><li>Machine design</li><li>MATLAB</li><li>Gear stress</li><li>Shaft fatigue</li></ul>
         </a>
-        <a class="reveal" href="classes/math543.html">
+        <a href="classes/math543.html">
           <img class="course-thumbnail" src="assets/showcase/math-conditioning.webp" alt="" loading="lazy">
           <div class="card-meta"><span class="label">MATH 543</span><span class="card-date"><time datetime="2025">Spring 2025</time></span></div>
           <strong>Numerical matrix analysis</strong>
           <span class="card-summary">Python and MATLAB experiments, homework reports, and a final study of shifted QR.</span>
           <ul class="card-skills" role="list" aria-label="Skills"><li>MATLAB</li><li>Python</li><li>Matrix factorizations</li><li>Numerical stability</li></ul>
         </a>
-        <a class="reveal" href="classes/computing.html">
+        <a href="classes/computing.html">
           <code class="course-thumbnail course-code" aria-hidden="true">class Hand {
 public:
     void add(Card* cardPtr);
@@ -368,14 +358,14 @@ public:
     </section>
 
     <section id="ai" class="wrap section" aria-labelledby="ai-title">
-      <div class="section-heading reveal"><h2 id="ai-title">AI</h2></div>
-      <article class="side-card ai-feature reveal">
+      <div class="section-heading"><h2 id="ai-title">AI</h2></div>
+      <article class="side-card ai-feature">
         <div>
           <span class="label">Python / Desktop application</span>
           <h3>Claude SDK GUI</h3>
           <p>I wanted to see what happens between typing a prompt and watching an AI edit a file. I built a desktop client in Python to follow Claude’s tool requests and decide which edits to allow.</p>
           <a class="button primary" href="projects/claude-sdk-gui.html">Explore the desktop client</a>
-          <a class="button" href="https://github.com/Ky13r13/claude-sdk-gui">View on GitHub</a>
+          <a class="text-link" href="https://github.com/Ky13r13/claude-sdk-gui">View on GitHub</a>
         </div>
         <a class="agent-preview" href="projects/claude-sdk-gui.html#permission" aria-label="Try the simulated edit approval">
           <span>Claude Permission Request</span>
@@ -384,21 +374,21 @@ public:
           <span>Try the approval prompt →</span>
         </a>
       </article>
-      <article class="side-card ai-feature reveal">
+      <article class="side-card ai-feature">
         <div><span class="label">Python / Agent orchestration</span>
           <h3>Glass agents</h3>
           <p>A local workspace for Claude Agent SDK, Codex, OpenCode, and Ollama. Follow tasks, peer messages, and review evidence on a communication map.</p>
           <p>Try a scripted walkthrough of the worker, checks, and reviewer workflow.</p>
           <a class="button primary" href="demos/glass/index.html">Explore Glass demo</a>
-          <a class="button" href="https://github.com/Ky13r13/glass-agents">View on GitHub</a>
+          <a class="text-link" href="https://github.com/Ky13r13/glass-agents">View on GitHub</a>
         </div>
-        <div class="ai-droplets" aria-hidden="true"></div>
+        <div class="ai-prism" data-prism></div>
       </article>
     </section>
 
     <section id="demos" class="wrap section demos" aria-labelledby="demos-title">
-      <div class="section-heading reveal"><h2 id="demos-title">Demos</h2></div>
-      <article class="demo-card reveal">
+      <div class="section-heading"><h2 id="demos-title">Demos</h2></div>
+      <article class="demo-card">
         <div class="demo-copy">
           <div class="card-meta"><span class="label">CS 420</span><span class="card-date"><time datetime="2026-03">Mar 2026</time></span></div>
           <h3>Blackjack</h3>
@@ -406,11 +396,11 @@ public:
           <ul class="card-skills" role="list" aria-label="Skills"><li>C++</li><li>Class design</li><li>Game logic</li><li>WebAssembly</li></ul>
         </div>
         <div class="demo-links">
-          <a class="button primary" href="demos/blackjack/index.html">Play blackjack</a>
+          <a class="text-link" href="demos/blackjack/index.html">Play blackjack</a>
           <a class="text-link" href="classes/computing.html#cs420">CS 420 coursework</a>
         </div>
       </article>
-      <article class="demo-card reveal">
+      <article class="demo-card">
         <div class="demo-copy">
           <div class="card-meta"><span class="label">CS 420</span><span class="card-date"><time datetime="2026-02">Feb 2026</time></span></div>
           <h3>Pet Simulator</h3>
@@ -418,11 +408,11 @@ public:
           <ul class="card-skills" role="list" aria-label="Skills"><li>C++</li><li>State modeling</li><li>Input handling</li><li>WebAssembly</li></ul>
         </div>
         <div class="demo-links">
-          <a class="button primary" href="demos/pet-simulator/index.html">Play Pet Simulator</a>
+          <a class="text-link" href="demos/pet-simulator/index.html">Play Pet Simulator</a>
           <a class="text-link" href="classes/computing.html#pet-simulator">CS 420 coursework</a>
         </div>
       </article>
-      <article class="demo-card reveal">
+      <article class="demo-card">
         <div class="demo-copy">
           <div class="card-meta"><span class="label">CS 420</span><span class="card-date"><time datetime="2026-02">Feb 2026</time></span></div>
           <h3>Grading Calculator</h3>
@@ -430,11 +420,11 @@ public:
           <ul class="card-skills" role="list" aria-label="Skills"><li>C++</li><li>CSV parsing</li><li>Data aggregation</li><li>WebAssembly</li></ul>
         </div>
         <div class="demo-links">
-          <a class="button primary" href="demos/grading-calculator/index.html">Open Grading Calculator</a>
+          <a class="text-link" href="demos/grading-calculator/index.html">Open Grading Calculator</a>
           <a class="text-link" href="classes/computing.html#grading-calculator">CS 420 coursework</a>
         </div>
       </article>
-      <article class="demo-card reveal">
+      <article class="demo-card">
         <div class="demo-copy">
           <div class="card-meta"><span class="label">CS 496</span><span class="card-date"><time datetime="2025-03">Mar 2025</time></span></div>
           <h3>Survival RPG</h3>
@@ -442,7 +432,7 @@ public:
           <ul class="card-skills" role="list" aria-label="Skills"><li>Python</li><li>Decision trees</li><li>OpenAI API</li></ul>
         </div>
         <div class="demo-links">
-          <a class="button primary" href="demos/rpg/index.html">Open Survival RPG</a>
+          <a class="text-link" href="demos/rpg/index.html">Open Survival RPG</a>
           <a class="text-link" href="classes/computing.html#cs496">CS 496 coursework</a>
           <a class="text-link" href="https://github.com/Ky13r13/cs496-rpg">Source on GitHub</a>
         </div>
@@ -450,7 +440,7 @@ public:
     </section>
 
     <section id="skills" class="wrap section skills">
-      <div class="section-heading reveal"><h2>Skills &amp; tools</h2><a class="text-link" href="classes/curriculum-skills.html">Explore coursework by skill</a></div>
+      <div class="section-heading"><h2>Skills &amp; tools</h2><a class="text-link" href="classes/curriculum-skills.html">Explore coursework by skill</a></div>
       <div class="skills-explorer">
         <div class="skill-map" hidden>
           <div class="map-toolbar">
@@ -483,8 +473,8 @@ public:
             <details><summary>ANSYS structural simulation</summary><p>I used ANSYS to inspect the material pallet under load.</p><ul><li><a href="projects/pallet.html" data-image="assets/visuals/pallet-concept.webp">Modular material pallet</a></li></ul></details>
             <details data-skill="printing"><summary>3D printing</summary><p>I printed and fit-checked successive designs for the Jeep headlight mount.</p><ul><li><a href="projects/jk-jeep-mt.html" data-image="assets/showcase/jeep-headlight-opening.webp">Jeep headlight mount</a></li></ul></details>
             <details data-skill="loads"><summary>Load paths &amp; fatigue analysis</summary><ul><li><a href="classes/me314.html">Torsion-bar and gearbox design</a></li></ul></details>
-            <details data-skill="fluids"><summary>Fluid mechanics experiments</summary><ul><li><a href="classes/ae341.html">Jet force, pressure loss and discharge</a></li></ul></details></div>
-          <div id="skills-electrical" class="skill-panel"><h3>Electrical</h3><details data-skill="circuits"><summary>Analog circuits &amp; measurement <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/pedal.html" data-image="assets/visuals/pedal-clipping.webp">Gain &amp; distortion pedal</a></li><li><a href="classes/mechatronics.html" data-image="assets/showcase/mechatronics-bode.webp">Mechatronics and instrumentation</a></li></ul></details>
+            <details data-skill="fluids"><summary>Fluid mechanics experiments</summary></details></div>
+          <div id="skills-electrical" class="skill-panel"><h3>Electrical</h3><details data-skill="circuits"><summary>Analog circuits &amp; measurement <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/pedal.html#debug" data-image="assets/pedal/breadboard.jpg">Gain &amp; distortion pedal</a></li></ul></details>
             <details data-skill="embedded"><summary>Embedded sensors &amp; motor control <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/maze-car.html" data-image="assets/maze-car/build-ultrasonic.webp">Maze-solving robot</a></li><li><a href="projects/imu-gimbal.html" data-image="assets/imu-gimbal/build-soldering.webp">Two-axis IMU gimbal</a></li></ul></details>
             <details><summary>Feedback control &amp; PID tuning <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="projects/imu-gimbal.html" data-image="assets/imu-gimbal/build-soldering.webp">Two-axis IMU gimbal</a></li></ul></details>
             <details><summary>ESP32-CAM</summary><p>I used an Arduino Uno as a USB-to-serial bridge to program the ESP32-CAM for the gimbal.</p><ul><li><a href="projects/imu-gimbal.html#debug" data-image="assets/imu-gimbal/build-soldering.webp">ESP32 communication</a></li></ul></details>
@@ -492,10 +482,9 @@ public:
             <details><summary>I²C sensor debugging</summary><p>I used a bus scanner while bringing up the gimbal’s IMU.</p><ul><li><a href="projects/imu-gimbal.html#scan-excerpt" data-image="assets/imu-gimbal/build-soldering.webp">ESP32 I²C scanner</a></li></ul></details></div>
           <div id="skills-software" class="skill-panel"><h3>Software</h3><details data-skill="python"><summary>Python &amp; test automation <span class="skill-rating" title="Self-assessed proficiency">5/5</span></summary><ul><li><a href="projects/claude-sdk-gui.html">Claude SDK GUI · Python and Tkinter</a></li><li><a href="projects/rate-table-controller.html" data-image="assets/visuals/rate-table.webp">Python rate table controller</a></li><li><a href="projects/actuator-analysis.html" data-image="assets/visuals/actuator-workflow.webp">Actuator failure-trend analysis</a></li></ul></details>
             <details data-skill="cpp"><summary>C++ &amp; object-oriented design <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="classes/computing.html">CS 420 / 496</a></li></ul></details>
-            <details><summary>Data analysis &amp; SQL <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="projects/launch-analysis.html" data-image="assets/showcase/launch-analysis.webp">Launch landing analysis</a></li><li><a href="projects/software-studies.html" data-image="assets/visuals/bank-output.webp">Data pipelines and web interfaces</a></li></ul></details>
-            <details data-skill="modeling"><summary>Numerical modeling <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="classes/math543.html">Numerical matrix analysis</a></li><li><a href="classes/ae341.html" data-image="assets/visuals/jet-bench.webp">Experimental fluid mechanics</a></li></ul></details>
+            <details><summary>Data analysis &amp; SQL <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><p>I used Python to standardize table columns, then loaded the records into SQLite and queried the results.</p></details>
+            <details data-skill="modeling"><summary>Numerical modeling <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="classes/math543.html">Numerical matrix analysis</a></li></ul></details>
             <details data-skill="matlab"><summary>MATLAB</summary><p>I used MATLAB to size suspension components, analyze fluid measurements and compare numerical methods.</p><ul><li><a href="classes/me314.html#matlab">Torsion-bar analysis and source code</a></li><li><a href="classes/math543.html">Numerical matrix analysis</a></li></ul></details>
-            <details><summary>SQLite</summary><p>My data pipeline loaded transformed records into SQLite so I could query the results.</p><ul><li><a href="projects/software-studies.html" data-image="assets/visuals/bank-output.webp">Data pipelines and web interfaces</a></li></ul></details>
             <details data-skill="algebra"><summary>Numerical linear algebra</summary><ul><li><a href="classes/math543.html">MATH 543 · Conditioning, factorization and eigenvalues</a></li></ul></details>
             <details>
               <summary>AI agent integration</summary>
@@ -508,10 +497,10 @@ public:
             <details data-skill="traversal"><summary>Graph traversal</summary><ul><li><a href="projects/maze-car.html#search">Maze rover · Depth-first search</a></li></ul></details></div>
           <div id="skills-optics" class="skill-panel"><h3>Optics &amp; test</h3><details><summary>Optical alignment <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="#terran-orbital">Terran Orbital · Optics and Sensors</a></li></ul></details>
             <details><summary>Environmental qualification <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="#terran-orbital">Terran Orbital · Optics and Sensors</a></li></ul></details>
-            <details data-skill="instruments"><summary>Instrumentation &amp; data acquisition <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/capacitor-discharge.html" data-image="assets/showcase/capacitor-discharge.webp">Capacitor discharge analyzer</a></li><li><a href="projects/rate-table-controller.html" data-image="assets/visuals/rate-table.webp">Python rate table controller</a></li><li><a href="classes/ae341.html" data-image="assets/visuals/jet-bench.webp">Experimental fluid mechanics</a></li></ul></details>
+            <details data-skill="instruments"><summary>Instrumentation &amp; data acquisition <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/rate-table-controller.html" data-image="assets/visuals/rate-table.webp">Python rate table controller</a></li></ul></details>
             <details><summary>FFT vibration analysis</summary><p>I used FFT analysis to investigate vibration in IMU test data.</p><ul><li><a href="#terran-orbital">Terran Orbital · IMU qualification</a></li></ul></details>
             <details><summary>Shear plate interferometry</summary><p>I checked collimation with a shear plate interferometer while working on a star-field simulator.</p><ul><li><a href="#terran-orbital">Terran Orbital · Star tracker qualification</a></li></ul></details>
-            <details data-skill="photoelectric"><summary>Photoelectric modeling</summary><ul><li><a href="classes/physics.html#modern">PHYS 354 · Threshold frequency</a></li></ul></details></div>
+            <details data-skill="photoelectric"><summary>Photoelectric modeling</summary></details></div>
         </div>
       </div>
     </section>

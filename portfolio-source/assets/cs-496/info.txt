@@ -1,1 +1,0 @@
-this class is data structures for scientists and engineers

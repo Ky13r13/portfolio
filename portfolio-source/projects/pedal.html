@@ -7,14 +7,11 @@
   <title>Gain &amp; distortion pedal · Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
+  <link rel="stylesheet" href="../styles/site-theme.css">
+  <link rel="stylesheet" href="../styles/project-detail.css">
   <script defer src="../assets/liquid/motion.js"></script>
 </head>
 <body>
-  <div class="liquid-field" aria-hidden="true">
-    <div class="flow-light"></div>
-    <div class="field-drop field-drop-near"></div>
-    <div class="field-drop field-drop-far"></div>
-  </div>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header"><div class="wrap header-inner">
     <a class="brand" href="../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
@@ -31,6 +28,13 @@
     <section id="circuit"><h2>Gain and clipping</h2>
 <p>I experimented with feedback resistor values and added a potentiometer to adjust gain. Increasing gain makes the signal larger at the gain stage output. The clipping diodes then limit larger excursions, reshaping the waveform and changing its harmonic content.</p>
 
+      <figure class="evidence-figure" id="schematic">
+        <a href="../assets/pedal/lm324-pedal.svg">
+          <img src="../assets/pedal/lm324-pedal.svg" alt="LM324 schematic with the input on pin 3, a 500 kΩ gain control from pin 1 to pin 2, and opposing clipping diodes at the output.">
+        </a>
+        <figcaption>Proposed wiring. The indigo path feeds the output at pin 1 back to the inverting input at pin 2. I still need to verify the connections against my breadboard. <a style="display: inline" href="../assets/pedal/lm324-pedal.svg">Open the full-size schematic</a></figcaption>
+      </figure>
+
       <figure class="evidence-figure">
         <a href="../assets/visuals/pedal-clipping.webp"><img src="../assets/visuals/pedal-clipping.webp" alt="Illustrated sinusoidal input and a clipped output" loading="lazy" decoding="async"></a>
         <figcaption>Idealized waveforms. The flat peaks show where an amplitude limit reshapes the signal. The curves illustrate the circuit principle.</figcaption>
@@ -38,9 +42,16 @@
 </section>
     <section id="debug"><h2>Bench debugging</h2>
 <p>I used a multimeter to check the reference and signal voltages and traced problems with grounding and capacitor polarity. Excess gain could also drive the op-amp into saturation, so the circuit could produce distortion even when the diode stage was not the only source of clipping.</p>
+
+      <figure class="evidence-figure" style="max-width: 450px">
+        <a href="../assets/pedal/breadboard.jpg">
+          <img src="../assets/pedal/breadboard.jpg" alt="Pedal circuit on a solderless breadboard with a rotary potentiometer, diodes, capacitors and jumper wires" loading="lazy" decoding="async">
+        </a>
+        <figcaption>My breadboard prototype. The potentiometer on the left adjusts the gain.</figcaption>
+      </figure>
     </section>
     <section id="result"><h2>First-iteration outcome</h2>
-<p>The prototype produced audible distortion and exposed the need for a more controllable gain range. A scope comparison at the input, op-amp output, and diode stage would make it possible to separate the two clipping mechanisms.</p>
+      <p>The prototype produced audible distortion, but I wanted finer control over the gain.</p>
     </section>
     </div>
     </div>

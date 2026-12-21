@@ -3,7 +3,7 @@
   font-family: system-ui, sans-serif;
   color: #faf9ff;
   background: #09090b;
-  --accent: #c9c2ff;
+  --accent: #7d84f5;
   --muted: #c4c2cd;
   --line: #35343e;
 }
@@ -34,7 +34,7 @@ button {
   border-radius: .25rem; background: #211f2a; color: inherit; font: 600 1rem/1.3 system-ui, sans-serif;
 }
 button:enabled { cursor: pointer; }
-.primary:enabled { background: var(--accent); color: #09090b; }
+.primary:enabled { background: #4939bd; color: #fff; }
 button:enabled:hover { border-color: var(--accent); }
 button:disabled { color: #8e8c97; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
