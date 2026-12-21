@@ -63,7 +63,7 @@
             <div class="landing-bio">
               <p>At Terran Orbital, I work on optics and sensors for satellites. I maintain the star field simulator we use to test star trackers, and I brought an automated gyroscope test into production.</p>
               <p>I like figuring out what a measurement is really telling me. When a gyroscope reports an unexpected rotation, I can look at the sensor data, the fixture holding it, and the software driving the test.</p>
-              <p>At Tesla, I designed tooling for the manufacturing floor. At Parker Aerospace, I analyzed service records to identify patterns in actuator failures.</p>
+              <p>At Tesla, I designed manufacturing tooling and built mobile interfaces for logging production events. At Parker Aerospace, I analyzed service records to identify patterns in actuator failures.</p>
               <p>I studied mechanical engineering and physics at San Diego State University, with a minor in mathematics and additional coursework in computer science.</p>
               <p>Away from the bench, I run, lift, and play guitar. The distortion pedal started as a way to bring that last interest back to the electronics bench.</p>
               <details class="about-life"><summary>Outside engineering</summary><figure><img src="assets/showcase/running.webp" alt="Kyler running" loading="lazy"><figcaption>Running outside work.</figcaption></figure></details>
@@ -264,7 +264,7 @@
         <div class="career-projects">
           <a href="projects/rate-table-controller.html">
             <img class="career-thumbnail" src="assets/visuals/rate-table.webp" alt="" loading="lazy">
-            <div class="card-meta"><span class="label">Terran Orbital</span><span class="card-date"><time datetime="2026-06">Jun</time>–<time datetime="2026-08">Aug 2026</time></span></div>
+            <div class="card-meta"><span class="label">Terran Orbital</span><span class="card-date">Internship → Full-time</span></div>
             <strong>Python rate table controller</strong>
             <span class="card-summary">I automated gyroscope and IMU testing in Python, cutting the gyro test from about 90 minutes to 30.</span>
             <ul class="card-skills" role="list" aria-label="Skills"><li>Python</li><li>TCP/IP</li><li>Multithreading</li><li>Test automation</li></ul>
@@ -297,24 +297,53 @@
                 <dd>I redesigned the display and PCB as a self-contained assembly that was easier to secure for transport. I enclosed a fragile, exposed ribbon cable to protect it during use and disassembly.</dd>
               </div>
               <div><dt>Sensor test automation</dt><dd>Responsible engineer for the gyroscope and IMU test stand. Built the multithreaded Python suite that controls the hardware, collects telemetry and analyzes noisy sensor data. Reduced total gyroscope test time from about 90 minutes to 30, including dwells.</dd></div>
-              <div><dt>IMU qualification and fixtures</dt><dd>Designed an IMU thermal-chamber interface plate and used FFT analysis to investigate vibration in test data. Built a graphical test interface for a thermal-vacuum campaign, analyzed telemetry across three weeks of cycles, and helped technicians run functional tests.</dd></div>
-              <div><dt>Mechanical development</dt><dd>Iterated on reaction-wheel concepts and assessed the associated changes in inertia, vibration behavior, and bearing life. Developed qualification planning, updated engineering drawings in SolidWorks and Windchill, and refined vibration fixtures for better characterization.</dd></div>
-              <div><dt>Engineering workflows</dt><dd>Created team documentation for using approved AI tooling in local engineering workflows and supported materials verification for commercial parts.</dd></div>
+              <div id="imu-fixture">
+                <dt>IMU production test fixture</dt>
+                <dd>I designed a plate to mount the IMU in a thermal chamber for production testing. When vibration showed up in the data, I used a fast Fourier transform (FFT) to identify the dominant frequencies. Adding mass to the plate reduced the vibration I saw at those frequencies.</dd>
+              </div>
+              <div id="imu-tvac">
+                <dt>IMU thermal-vacuum qualification</dt>
+                <dd>I led the software updates that captured three weeks of telemetry during thermal-vacuum (TVAC) cycling. To work within storage and network limits, the software automatically backed up and compressed the files before transfer.</dd>
+                <dd>I built the graphical test interface and ran functional tests before and after cycling to check IMU performance against the criteria in the test requirements documents (TRDs).</dd>
+              </div>
+              <div id="reaction-wheel">
+                <dt>Reaction wheel redesign</dt>
+                <dd>A customer needed more angular momentum storage from an existing flight design. I owned the SolidWorks model and drawing updates in Windchill. I added mass within the existing housing to increase the wheel’s moment of inertia about its spin axis.</dd>
+                <dd>I took the axial moment of inertia (I<sub>zz</sub>) from each CAD iteration and used Excel to calculate angular momentum at the target speed. The redesigned module worked in testing. The product owners set the operating limits and test procedures.</dd>
+                <dd id="reaction-wheel-analysis">I’m continuing the analysis in ORBIS to assess how the added mass affects vibration and bearing life. We’re also evaluating whether higher speeds and temperatures warrant a different motor.</dd>
+              </div>
+              <div id="wheel-balancing">
+                <dt>Laser balancing fixture calibration</dt>
+                <dd>We added known masses to characterize how the balancing fixture responded to imbalance. We used that profile to create a calibration wheel for future production runs, where the laser removes material to balance each wheel.</dd>
+              </div>
+              <div id="workflow-opencode">
+                <dt>OpenCode team training</dt>
+                <dd>I showed teammates how to connect OpenCode to internal models through Lockheed Martin’s API. I demonstrated and documented how to run agents from the command line so teammates could edit local files without copying code back and forth from chat.</dd>
+              </div>
+              <div id="workflow-materials">
+                <dt>Materials check for a development unit</dt>
+                <dd>I ran a small experiment to assess whether the materials in commercial off-the-shelf (COTS) parts were suitable for a development unit. Flight qualification was outside the scope of this check.</dd>
+              </div>
             </dl>
           </details>
           <details class="role"><summary><span><strong>Terran Orbital</strong><span>Test Engineering Intern</span></span><span class="role-date">June–August 2026 · Irvine, CA</span></summary>
             <dl class="role-details">
-              <div><dt>Satellite sensor testing</dt><dd>Developed automation for testing three sensor modules. Refactored manual-test Python code, rebuilt data-acquisition scripts, and developed a graphical interface for test operation.</dd></div>
-              <div><dt>Hardware and documentation</dt><dd>Built a reusable Python interface to a thermal rate table and revised mounting-fixture designs and drawings for release.</dd></div>
+              <div id="intern-manual-tests"><dt>Manual sensor testing</dt><dd>I refactored the Python scripts used for manual tests on satellite sensor modules.</dd></div>
+              <div id="intern-fixtures"><dt>Vibration test fixtures</dt><dd>I updated the fixture designs and drawings, then released the fixtures for vibration testing.</dd></div>
             </dl>
           </details>
           <details class="role"><summary><span><strong>Tesla</strong><span>Equipment Engineering Intern</span></span><span class="role-date">August 2025–January 2026 · Fremont, CA</span></summary>
             <dl class="role-details">
-              <div><dt>Manufacturing tooling</dt><dd>Took over an adjustable pallet design and brought it into production. Evaluated loaded stacking in SolidWorks and ANSYS, worked with technicians on welding and assembly, and integrated SICK laser sensors with the PLC for clearance checks.</dd></div>
-              <div><dt>Stack height measurement</dt><dd>Worked on a Keyence laser station and operator interface to measure the height of a stack of blanks after a forklift placed the pallet under the sensor. The station was still in development when I left.</dd></div>
-              <div><dt>Pallet tracking</dt><dd>Worked on a separate system that used QR codes and computer vision to locate pallets on the production floor. It was still in development at the end of my internship.</dd></div>
-              <div><dt>Reverse engineering</dt><dd>Used 3D scanning to reconstruct remote-control housings in CATIA and SolidWorks.</dd></div>
-              <div><dt>Production data</dt><dd>Developed mobile Ignition HMI screens using Python and SQL so technicians could log production activity when it occurred.</dd></div>
+              <div id="tesla-crane">
+                <dt>Reverse engineering a crane controller</dt>
+                <dd>We needed to add a dead man’s switch to a crane remote. I used 3D scans of the existing housing to reconstruct its geometry in CATIA and SolidWorks so we could plan how to fit the switch.</dd>
+              </div>
+              <div id="tesla-ignition">
+                <dt>Mobile production logging in Ignition</dt>
+                <dd>I built mobile HMI screens in Ignition using Python and SQL. Technicians could log production events on the floor as they happened, recording machine cycles, job numbers and what was running on the equipment.</dd>
+              </div>
+              <div><dt>Manufacturing tooling</dt><dd>I brought an adjustable pallet for sheet metal blanks into production. I evaluated loaded stacking in SolidWorks and ANSYS, worked with technicians on welding and assembly, and integrated SICK laser sensors with the PLC for clearance checks.</dd></div>
+              <div><dt>Early prototypes</dt><dd>I also worked on a Keyence laser station to measure stack height and a separate pallet tracking system using QR codes and computer vision. Both were in early development when I left.</dd></div>
             </dl>
           </details>
           <details class="role"><summary><span><strong>Parker Aerospace</strong><span>Design Engineering Intern · Military Flight Controls Division</span></span><span class="role-date">May–August 2024 · Irvine, CA</span></summary>
@@ -385,13 +414,14 @@ public:
         </a>
       </article>
       <article class="side-card ai-feature">
-        <div><span class="label">Python / Agent orchestration</span>
-          <h3>Glass agents</h3>
-          <p>A local workspace for Claude Agent SDK, Codex, OpenCode, and Ollama. Follow tasks, peer messages, and review evidence on a communication map.</p>
-          <p>Try a scripted walkthrough of the worker, checks, and reviewer workflow.</p>
-          <a class="button primary" href="demos/glass/index.html">Explore Glass demo</a>
+        <div>
+          <span class="label">Python / Active development</span>
+          <h3>Glass</h3>
+          <p>I’m building a coding agent harness to learn how agents share work and respond to failed checks. Follow a change through two rounds of review in the Glass dashboard, then try the check yourself.</p>
+          <a class="button primary" href="demos/glass/index.html">Explore Glass</a>
           <a class="text-link" href="https://github.com/Ky13r13/glass-agents">View on GitHub</a>
         </div>
+        <a href="demos/glass/index.html" aria-label="Explore the Glass communication map"><img src="demos/glass/activity.png" width="1360" height="930" loading="lazy" alt="Glass dashboard showing the worker, advisor and reviewer"></a>
         <div class="ai-prism" data-prism></div>
       </article>
     </section>
@@ -438,7 +468,7 @@ public:
         <div class="demo-copy">
           <div class="card-meta"><span class="label">CS 496</span><span class="card-date"><time datetime="2025-03">Mar 2025</time></span></div>
           <h3>Survival RPG</h3>
-          <p>Play a branching story generated with your OpenAI API key.</p>
+          <p>Choose one of three survival stories and follow your path through a decision tree. Play without an API key or generate a new story locally.</p>
           <ul class="card-skills" role="list" aria-label="Skills"><li>Python</li><li>Decision trees</li><li>OpenAI API</li></ul>
         </div>
         <div class="demo-links">
@@ -475,22 +505,41 @@ public:
         </div>
         <div class="skill-panels">
           <div id="skills-mechanical" class="skill-panel"><h3>Mechanical</h3><details data-skill="cad"><summary>SolidWorks &amp; fixture design <span class="skill-rating" title="Self-assessed SolidWorks proficiency">5/5</span></summary>
-              <p>I have well over 400 hours of experience in SolidWorks. At Terran Orbital, I designed test fixtures and revised an existing reaction wheel’s CAD model to increase its momentum storage. At Tesla, I learned Autodesk Inventor to bring part of the material pallet design into SolidWorks.</p>
-              <ul><li><a href="#terran-orbital">Terran Orbital · Optics and Sensors</a></li><li><a href="projects/jk-jeep-mt.html" data-image="assets/showcase/jeep-headlight-opening.webp">Jeep headlight mount</a></li><li><a href="projects/pallet.html#problem" data-image="assets/visuals/pallet-concept.webp">Adjustable pallet clamps</a></li><li><a href="projects/bio-mim.html" data-image="assets/bio-mim/finished-chamber.webp">Biomimetic test chamber and materials research</a></li></ul></details>
+              <p>I have well over 400 hours of experience in SolidWorks. At Terran Orbital, I designed test fixtures and increased a reaction wheel’s moment of inertia within its existing housing. At Tesla, I learned Autodesk Inventor to bring part of the material pallet design into SolidWorks.</p>
+              <ul><li><a href="#reaction-wheel">Terran Orbital · Reaction wheel redesign</a></li><li><a href="#intern-fixtures">Terran Orbital · Vibration test fixtures</a></li><li><a href="#tesla-crane">Tesla · Crane controller housing</a></li><li><a href="projects/jk-jeep-mt.html" data-image="assets/showcase/jeep-headlight-opening.webp">Jeep headlight mount</a></li><li><a href="projects/pallet.html#problem" data-image="assets/visuals/pallet-concept.webp">Adjustable pallet clamps</a></li><li><a href="projects/bio-mim.html" data-image="assets/bio-mim/finished-chamber.webp">Biomimetic test chamber and materials research</a></li></ul></details>
+            <details>
+              <summary>Reverse engineering</summary>
+              <p>I reconstructed a crane controller housing in CATIA and SolidWorks using 3D scans of the original part.</p>
+              <ul><li><a href="#tesla-crane">Tesla · Crane controller housing</a></li></ul>
+            </details>
             <details data-skill="prototyping"><summary>Prototyping &amp; fit checks <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/jk-jeep-mt.html" data-image="assets/showcase/jeep-headlight-opening.webp">Jeep headlight mount</a></li><li><a href="projects/bio-mim.html" data-image="assets/bio-mim/finished-chamber.webp">Biomimetic test chamber and materials research</a></li></ul></details>
             <details data-skill="structures"><summary>Structural analysis &amp; FEA <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="projects/pallet.html#analysis" data-image="assets/visuals/pallet-concept.webp">Loaded pallet stacking</a></li><li><a href="classes/me314.html" data-image="assets/visuals/torsion-assembly.webp">Mechanical component design</a></li></ul></details>
             <details><summary>Autodesk Inventor</summary><p>I used Inventor when moving part of the Tesla material pallet design into SolidWorks.</p><ul><li><a href="projects/pallet.html#analysis" data-image="assets/visuals/pallet-concept.webp">Pallet model transfer to SolidWorks</a></li></ul></details>
             <details><summary>ANSYS structural simulation</summary><p>I used ANSYS to inspect the material pallet under load.</p><ul><li><a href="projects/pallet.html#analysis" data-image="assets/visuals/pallet-concept.webp">Pallet stacking analysis</a></li></ul></details>
+            <details>
+              <summary>ORBIS</summary>
+              <p>I’m using ORBIS to investigate how changes to a reaction wheel affect vibration and bearing life.</p>
+              <ul><li><a href="#reaction-wheel-analysis">Terran Orbital · Ongoing reaction wheel analysis</a></li></ul>
+            </details>
+            <details data-skill="dynamics">
+              <summary>Statics &amp; dynamics</summary>
+              <p>I compared reaction wheel designs in Excel using H = I<sub>zz</sub>ω. I took the spin-axis inertia from SolidWorks and converted the target speed from rpm to radians per second.</p>
+              <ul><li><a href="#reaction-wheel">Terran Orbital · Angular momentum storage</a></li></ul>
+            </details>
             <details data-skill="printing"><summary>3D printing</summary><p>I printed and fit-checked successive designs for the Jeep headlight mount.</p><ul><li><a href="projects/jk-jeep-mt.html" data-image="assets/showcase/jeep-headlight-opening.webp">Jeep headlight mount</a></li></ul></details>
             <details data-skill="loads"><summary>Load paths &amp; fatigue analysis</summary><ul><li><a href="classes/me314.html">Torsion-bar and gearbox design</a></li></ul></details>
-            <details data-skill="fluids"><summary>Fluid mechanics experiments</summary></details></div>
+            <details data-skill="fluids"><summary>Fluid mechanics experiments</summary></details>
+            <details data-skill="materials">
+              <summary>Materials selection &amp; testing</summary>
+              <ul><li><a href="#workflow-materials">Terran Orbital · COTS parts for a development unit</a></li></ul>
+            </details></div>
           <div id="skills-electrical" class="skill-panel"><h3>Electrical</h3><details data-skill="circuits"><summary>Analog circuits &amp; measurement <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/pedal.html#debug" data-image="assets/pedal/breadboard.jpg">Gain &amp; distortion pedal</a></li></ul></details>
             <details data-skill="embedded"><summary>Embedded sensors &amp; motor control <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/maze-car.html" data-image="assets/maze-car/build-ultrasonic.webp">Maze-solving robot</a></li><li><a href="projects/imu-gimbal.html" data-image="assets/imu-gimbal/build-soldering.webp">Two-axis IMU gimbal</a></li><li><a href="projects/desk-robot.html#motion">Desk robot · Joystick and servo control</a></li></ul></details>
             <details><summary>Feedback control &amp; PID tuning <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="projects/imu-gimbal.html" data-image="assets/imu-gimbal/build-soldering.webp">Two-axis IMU gimbal</a></li></ul></details>
             <details><summary>ESP32-CAM</summary><p>I used an Arduino Uno as a USB-to-serial bridge to program the ESP32-CAM for the gimbal.</p><ul><li><a href="projects/imu-gimbal.html#debug" data-image="assets/imu-gimbal/build-soldering.webp">ESP32 communication</a></li><li><a href="projects/desk-robot.html#concept">Desk robot · OLED expressions</a></li></ul></details>
             <details data-skill="firmware"><summary>Arduino firmware</summary><p>The maze rover’s Arduino sketch turned serial commands into motor actions and ultrasonic readings.</p><ul><li><a href="projects/maze-car.html#architecture" data-image="assets/maze-car/build-ultrasonic.webp">Maze rover firmware</a></li></ul></details>
             <details><summary>I²C sensor debugging</summary><p>I used a bus scanner while bringing up the gimbal’s IMU.</p><ul><li><a href="projects/imu-gimbal.html#scan-excerpt" data-image="assets/imu-gimbal/build-soldering.webp">ESP32 I²C scanner</a></li><li><a href="projects/desk-robot.html#telemetry">Desk robot · ICM-20948 identity check</a></li></ul></details></div>
-          <div id="skills-software" class="skill-panel"><h3>Software</h3><details data-skill="python"><summary>Python &amp; test automation <span class="skill-rating" title="Self-assessed proficiency">5/5</span></summary><ul><li><a href="projects/claude-sdk-gui.html">Claude SDK GUI · Python and Tkinter</a></li><li><a href="projects/rate-table-controller.html#outcome" data-image="assets/visuals/rate-table.webp">Production gyroscope and IMU testing</a></li><li><a href="projects/actuator-analysis.html" data-image="assets/visuals/actuator-workflow.webp">Actuator failure-trend analysis</a></li><li><a href="projects/desk-robot.html#telemetry">Desk robot · UDP telemetry receiver</a></li></ul></details>
+          <div id="skills-software" class="skill-panel"><h3>Software</h3><details data-skill="python"><summary>Python &amp; test automation <span class="skill-rating" title="Self-assessed proficiency">5/5</span></summary><ul><li><a href="projects/claude-sdk-gui.html">Claude SDK GUI · Python and Tkinter</a></li><li><a href="projects/rate-table-controller.html#outcome" data-image="assets/visuals/rate-table.webp">Production gyroscope and IMU testing</a></li><li><a href="#intern-manual-tests">Terran Orbital · Manual test code</a></li><li><a href="demos/glass/index.html#experiment">Glass · Automated file checks</a></li><li><a href="projects/actuator-analysis.html" data-image="assets/visuals/actuator-workflow.webp">Actuator failure-trend analysis</a></li><li><a href="projects/desk-robot.html#telemetry">Desk robot · UDP telemetry receiver</a></li></ul></details>
             <details>
               <summary>Multithreading</summary>
               <p>I used Python threads to keep sensor acquisition and analysis running while the stand executed motion commands and monitored power supplies.</p>
@@ -522,7 +571,12 @@ public:
               <ul><li><a href="projects/lint.html#prototype">Lint · Checked multiplication</a></li></ul>
             </details>
             <details data-skill="cpp"><summary>C++ &amp; object-oriented design <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="classes/computing.html">CS 420 / 496</a></li></ul></details>
-            <details><summary>Data analysis &amp; SQL <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><p>I used Python to standardize table columns, then loaded the records into SQLite and queried the results.</p></details>
+            <details>
+              <summary>Ignition HMI</summary>
+              <p>I built mobile screens for technicians to record production events using Python and SQL.</p>
+              <ul><li><a href="#tesla-ignition">Tesla · Production event logging</a></li></ul>
+            </details>
+            <details><summary>Data analysis &amp; SQL <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><p>I used Python to standardize table columns, then loaded the records into SQLite and queried the results.</p><ul><li><a href="#tesla-ignition">Tesla · Production event logging with SQL</a></li></ul></details>
             <details data-skill="modeling"><summary>Numerical modeling <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="classes/math543.html">Numerical matrix analysis</a></li><li><a href="projects/oxiranyl.html#weighting">Oxiranyl · Gaussian weighting</a></li><li><a href="projects/lint.html#research">Lint · Floating-point cancellation</a></li></ul></details>
             <details data-skill="matlab"><summary>MATLAB</summary><p>I used MATLAB to size suspension components, analyze fluid measurements and compare numerical methods.</p><ul><li><a href="classes/me314.html#matlab">Torsion-bar analysis and source code</a></li><li><a href="classes/math543.html">Numerical matrix analysis</a></li></ul></details>
             <details data-skill="algebra"><summary>Numerical linear algebra</summary><ul><li><a href="classes/math543.html">MATH 543 · Conditioning, factorization and eigenvalues</a></li></ul></details>
@@ -530,15 +584,16 @@ public:
               <summary>AI agent integration</summary>
               <p>I connected a desktop interface to the Claude Agent SDK and explored how agents can exchange messages and review one another’s work.</p>
               <ul>
+                <li><a href="#workflow-opencode">Terran Orbital · OpenCode team training</a></li>
                 <li><a href="projects/claude-sdk-gui.html#permission">Claude SDK GUI · Tool approval</a></li>
-                <li><a href="demos/glass/index.html">Glass agents · Scripted walkthrough</a></li>
+                <li><a href="demos/glass/index.html#harness">Glass · Agent roles and review</a></li>
               </ul>
             </details>
-            <details data-skill="traversal"><summary>Graph traversal</summary><ul><li><a href="projects/maze-car.html#search">Maze rover · Depth-first search</a></li></ul></details></div>
+            <details data-skill="traversal"><summary>Graph traversal</summary><ul><li><a href="projects/maze-car.html#search">Maze rover · Depth-first search</a></li><li><a href="demos/rpg/index.html">Survival RPG · Interactive decision tree</a></li></ul></details></div>
           <div id="skills-optics" class="skill-panel"><h3>Optics &amp; test</h3><details><summary>Optical alignment <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><p>I used Gaussian fits to compare focus on two laser focuser stations. After I matched the collimator optics, the stations agreed on which star trackers passed qualification.</p><ul><li><a href="#terran-orbital">Terran Orbital · Laser focuser and star tracker qualification</a></li></ul></details>
-            <details><summary>Environmental qualification <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="#terran-orbital">Terran Orbital · Optics and Sensors</a></li></ul></details>
-            <details data-skill="instruments"><summary>Instrumentation &amp; data acquisition <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/rate-table-controller.html#interface" data-image="assets/visuals/rate-table.webp">Motion and thermal control over TCP/IP</a></li><li><a href="projects/pallet.html#integration" data-image="assets/visuals/pallet-concept.webp">Laser clearance sensing and PLC integration</a></li></ul></details>
-            <details><summary>FFT vibration analysis</summary><p>I used FFT analysis to investigate vibration in IMU test data.</p><ul><li><a href="#terran-orbital">Terran Orbital · IMU qualification</a></li></ul></details>
+            <details><summary>Environmental qualification <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="#imu-tvac">Terran Orbital · IMU thermal-vacuum qualification</a></li></ul></details>
+            <details data-skill="instruments"><summary>Instrumentation &amp; data acquisition <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/rate-table-controller.html#interface" data-image="assets/visuals/rate-table.webp">Motion and thermal control over TCP/IP</a></li><li><a href="projects/pallet.html#integration" data-image="assets/visuals/pallet-concept.webp">Laser clearance sensing and PLC integration</a></li><li><a href="#imu-tvac">Terran Orbital · TVAC telemetry and automated backups</a></li></ul></details>
+            <details><summary>FFT vibration analysis</summary><p>I used an FFT to identify vibration peaks in production IMU data, then added mass to the mounting plate to reduce those peaks.</p><ul><li><a href="#imu-fixture">Terran Orbital · IMU production test fixture</a></li></ul></details>
             <details><summary>Shear plate interferometry</summary><p>I used a shear plate interferometer to check collimation while investigating conflicting star tracker test results.</p><ul><li><a href="#terran-orbital">Terran Orbital · Laser focuser and star tracker qualification</a></li></ul></details>
             <details data-skill="photoelectric"><summary>Photoelectric modeling</summary></details></div>
         </div>

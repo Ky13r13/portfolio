@@ -1,17 +1,75 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10141b"><title>Glass demo · Kyler Bock</title><link rel="stylesheet" href="glass.css"><script defer src="portraits.js"></script><script defer src="demo.js"></script></head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080911">
+  <title>Glass · Coding agent harness · Kyler Bock</title>
+  <meta name="description" content="Explore Glass, Kyler Bock’s Python harness for coding agents. Follow a revision through the dashboard and try the check yourself.">
+  <link rel="stylesheet" href="../../assets/portfolio.css">
+  <link rel="stylesheet" href="../../assets/liquid/surface.css">
+  <link rel="stylesheet" href="../../styles/site-theme.css">
+  <link rel="stylesheet" href="glass.css">
+  <script defer src="../../assets/liquid/motion.js"></script>
+  <script defer src="demo.js"></script>
+</head>
 <body>
-<header><a href="../../index3.html#ai">Kyler Bock / AI</a><span>Interactive portfolio demo</span></header>
-<main>
-<div class="intro"><div><p class="eyebrow">Local agent workspace</p><h1>Glass agents</h1><p>One task. A team you can follow.</p></div><p class="disclosure">Scripted demonstration. All activity and check results are illustrative. No models, accounts, or local files are connected.</p></div>
-<section class="workspace" aria-label="Glass workflow demo">
-<div class="toolbar"><strong>Glass <span>/ portfolio workspace</span></strong><span id="run-state" role="status">Ready to explore</span></div>
-<div class="brief"><label for="scenario">Example task</label><select id="scenario"><option value="csv">Add CSV export to a sensor test tool</option><option value="bug">Fix missing readings in a sensor log</option></select><div class="controls"><button id="play" class="primary">Play walkthrough</button><button id="next">Next step</button><button id="reset">Reset</button></div></div>
-<div class="studio"><aside><h2>Team</h2><div id="agents"></div><p class="hint">Select an agent to inspect its role and messages.</p></aside><div class="stage"><div class="panel-heading"><h2>Communication map</h2><span id="progress">Step 0 of 5</span></div><div class="map" id="map"></div><p id="exchange" class="exchange" aria-live="polite">Choose Play walkthrough or advance one step at a time.</p><div class="inspector"><p class="eyebrow" id="provider"></p><h2 id="agent-name"></h2><p id="role"></p><p id="agent-state"></p></div></div><aside class="activity"><h2>Activity</h2><ol id="events" aria-live="polite"></ol></aside></div>
-<div class="result"><h2>Result &amp; evidence</h2><p id="result" aria-live="polite">The walkthrough will show a handoff, a check failure, a revision, and review.</p></div>
-</section>
-<section class="notes"><div><h2>Built for local projects</h2><p>The full Python dashboard starts CLI processes, prepares project context, and records messages and command evidence.</p></div><div><h2>Review with evidence</h2><p>A provider finishing a task does not prove correctness. Glass keeps command checks distinct from reviewer acceptance.</p></div><div><h2>Multiple runtimes</h2><p>The project supports Claude Agent SDK, Codex, OpenCode, and Ollama. This walkthrough uses a sample three-role team.</p></div></section>
-<nav class="controls" aria-label="Project links"><a class="back" href="../../index3.html#ai">Back to portfolio</a><a class="back" href="https://github.com/Ky13r13/glass-agents">View source on GitHub</a></nav>
-<noscript><p>Enable JavaScript to try the workflow demonstration.</p></noscript>
-</main></body></html>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../../index3.html" aria-label="Kyler Bock home"><span>KB</span> KYLER BOCK</a>
+    <nav aria-label="Main navigation"><a href="../../index3.html#ai">Back to AI</a><a class="nav-contact" href="../../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
+  </div></header>
+  <main id="main" class="case-main">
+    <div class="overview">
+      <div>
+        <p class="label">Python / Active development</p>
+        <h1>Glass</h1>
+        <p class="case-lead">I started Glass to learn how a coding agent harness works. When an agent says it’s done, I want to see what it changed, which checks ran and why a reviewer asked for another pass.</p>
+        <p>I’m building a local dashboard and a command-line tool called <code>agentctl</code> to follow that process across Claude Agent SDK, Codex, OpenCode and Ollama.</p>
+        <div class="actions"><a class="button primary" href="#experiment">Try the check</a><a href="https://github.com/Ky13r13/glass-agents">View on GitHub</a></div>
+      </div>
+      <div>
+        <div class="views" role="group" aria-label="Dashboard screenshot" hidden>
+          <button aria-pressed="true" aria-controls="activity">Activity</button>
+          <button aria-pressed="false" aria-controls="results">Results</button>
+        </div>
+        <figure id="activity">
+          <a href="activity.png"><img src="activity.png" width="1360" height="930" alt="Glass communication map linking the controller, worker, advisor, reviewer, project files and check command"></a>
+          <figcaption>The worker asks the advisor to read the file before editing it. Open the screenshot for the full map.</figcaption>
+        </figure>
+        <figure id="results">
+          <a href="results.png"><img src="results.png" width="1360" height="930" alt="Glass review history showing a failed first check and an accepted second round"></a>
+          <figcaption>One of two checks passed. Glass keeps the original failure visible after the reviewer accepts the revision.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <section id="harness">
+      <h2>What the harness does</h2>
+      <p>I give each agent a role, relevant project files and limits on what it can change. The controller coordinates handoffs and runs the checks I specify. If a check fails, the worker can use that feedback to revise the change.</p>
+      <p>I keep the reviewer’s decision separate from the check results. A reviewer can approve a change while a required check still fails. The person running Glass decides what to merge.</p>
+      <p>I’m also exploring how to split larger tasks into steps with dependencies and retry limits. For isolated edits, Glass can test a proposed patch in disposable Docker containers before I decide whether to apply it.</p>
+    </section>
+    <section id="experiment">
+      <h2>Why the first draft failed</h2>
+      <p>In the <a href="https://github.com/Ky13r13/glass-agents/blob/main/docs/QUICKSTART.md">offline Glass demo</a>, the agents are scripted. Glass writes an actual file and runs a Python check. The worker can only edit <code>note.txt</code>, and the check looks for the exact lowercase text <code>verified</code> anywhere in the file.</p>
+      <ol>
+        <li>The worker writes <code>draft revision</code>. The check exits with code 1 and the reviewer requests the missing text.</li>
+        <li>The worker writes <code>verified</code>. The same check exits with code 0 and the reviewer accepts the revision.</li>
+      </ol>
+      <form id="check" hidden>
+        <label for="note">Try your own version of <code>note.txt</code></label>
+        <textarea id="note" rows="2" spellcheck="false" aria-describedby="scope">draft revision</textarea>
+        <div class="actions">
+          <button type="submit" class="button primary">Run check</button>
+          <button type="button" id="revision">Use revision</button>
+          <button type="reset">Reset</button>
+        </div>
+        <output for="note" aria-live="polite"></output>
+        <p id="scope">This browser example checks the text locally. It makes no model calls and writes no files.</p>
+      </form>
+      <p>Try <code>unverified</code>. It passes too. That’s the part of harness design I keep coming back to. A passing check only tells me that the text contains a marker. It can’t tell me whether someone actually verified the work.</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../../index3.html#ai">Back to AI</a></div></footer>
+</body>
+</html>

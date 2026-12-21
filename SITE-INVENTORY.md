@@ -2,7 +2,7 @@
 
 Local review of the current working tree. The [release checklist](PORTFOLIO-CHECKLIST.md) tracks sign-off separately.
 
-**25 pages** including the homepage, 15 project pages, four coursework pages and five interactive demos. The curriculum contains 41 entries, with both semesters of senior design grouped together. The skills map has 52 selectable skills.
+**25 pages** including the homepage, 15 project pages, four coursework pages and five interactive demos. The curriculum contains 41 entries, with both semesters of senior design grouped together. The skills map has 55 selectable skills.
 
 [Homepage](#homepage) · [Pages](#pages) · [Curriculum](#curriculum) · [Skills](#skills) · [Media and downloads](#media-and-downloads) · [External destinations](#external-destinations) · [Site files](#site-files)
 
@@ -16,7 +16,7 @@ The [homepage](portfolio-source/index3.html) includes a skip link, KB home link,
 | [Projects](portfolio-source/index3.html#personal-projects) | Oxiranyl, biomimetic test chamber, IMU gimbal, maze robot, CAD with headlight ring and hose fitting turntables, fin spar, pedal, desk robot, Lint and foundry |
 | [Experience](portfolio-source/index3.html#work-projects) | Rate table controller, modular pallet and actuator analysis. Expandable details for two Terran Orbital roles, Tesla, Parker Aerospace and Curious Cardinals |
 | [Coursework](portfolio-source/index3.html#classes) | SDSU education, ME 314, MATH 543, CS 420 / 496 and the full curriculum |
-| [AI](portfolio-source/index3.html#ai) | Claude SDK GUI, simulated permission request, Glass agents, scripted walkthrough and repository links |
+| [AI](portfolio-source/index3.html#ai) | Claude SDK GUI, simulated permission request, Glass dashboard screenshots, interactive file check and repository links |
 | [Demos](portfolio-source/index3.html#demos) | Blackjack, Pet Simulator, Grading Calculator and Survival RPG |
 | [Skills & tools](portfolio-source/index3.html#skills) | Four branches, zoom and fit controls, skill ratings where supplied, evidence dialogs and links to coursework |
 | [Contact](portfolio-source/index3.html#contact) | Email and LinkedIn, followed by the footer |
@@ -52,11 +52,11 @@ Each entry links to the page source. Section names and controls describe the ava
 
 ### Interactive demos
 
-- **[Glass demo](portfolio-source/demos/glass/index.html)**  Example task · Play walkthrough · Next step · Reset · Team · Communication map · Activity · Result & evidence · Built for local projects · Review with evidence · Multiple runtimes
+- **[Glass](portfolio-source/demos/glass/index.html)**  Activity and Results screenshots · What the harness does · Why the first draft failed · Interactive marker check
 - **[Blackjack](portfolio-source/demos/blackjack/index.html)**  Round log · Deal · Hit · Stand
 - **[Pet Simulator](portfolio-source/demos/pet-simulator/index.html)**  Pet name · Start · Listen · Feed · Play · New pet
 - **[Grading Calculator](portfolio-source/demos/grading-calculator/index.html)**  Grades · Student scores · Assignment number · Student to look up · Calculate grades · Sample schedule · Start time · Class daysMonday and WednesdayTuesday and Thursday · Find classes
-- **[Survival RPG](portfolio-source/demos/rpg/index.html)**  Generate a story · OpenAI API key · Generate story · Replay story · New story · Local story service and API key required for generation
+- **[Survival RPG](portfolio-source/demos/rpg/index.html)**  The Last Light · Above the Snow Line · Rain on Glass · Decision tree · Your choices · Replay story · Choose another story · Optional local generation with an OpenAI API key
 
 ## Curriculum
 
@@ -134,18 +134,20 @@ These are the rendered skill dialogs, including self-assessments. The graph rema
 
 ### Mechanical
 
-- **SolidWorks & fixture design 5/5**  [Terran Orbital · Optics and Sensors](portfolio-source/index3.html#terran-orbital) · [Jeep headlight mount](portfolio-source/projects/jk-jeep-mt.html) · [Adjustable pallet clamps](portfolio-source/projects/pallet.html#problem) · [Biomimetic test chamber and materials research](portfolio-source/projects/bio-mim.html) · [ME 190](portfolio-source/classes/curriculum-skills.html#me190) · [ME 490 / ME 490W](portfolio-source/classes/curriculum-skills.html#me490)
+- **SolidWorks & fixture design 5/5**  [Terran Orbital · Reaction wheel redesign](portfolio-source/index3.html#reaction-wheel) · [Terran Orbital · Vibration test fixtures](portfolio-source/index3.html#intern-fixtures) · [Tesla · Crane controller housing](portfolio-source/index3.html#tesla-crane) · [Jeep headlight mount](portfolio-source/projects/jk-jeep-mt.html) · [Adjustable pallet clamps](portfolio-source/projects/pallet.html#problem) · [Biomimetic test chamber and materials research](portfolio-source/projects/bio-mim.html) · [ME 190](portfolio-source/classes/curriculum-skills.html#me190) · [ME 490 / ME 490W](portfolio-source/classes/curriculum-skills.html#me490)
+- **Reverse engineering**  [Tesla · Crane controller housing](portfolio-source/index3.html#tesla-crane)
 - **Prototyping & fit checks 4/5**  [Jeep headlight mount](portfolio-source/projects/jk-jeep-mt.html) · [Biomimetic test chamber and materials research](portfolio-source/projects/bio-mim.html) · [ME 490 / ME 490W](portfolio-source/classes/curriculum-skills.html#me490)
 - **Structural analysis & FEA 3/5**  [Loaded pallet stacking](portfolio-source/projects/pallet.html#analysis) · [Mechanical component design](portfolio-source/classes/me314.html) · [ME 304](portfolio-source/classes/curriculum-skills.html#me304)
 - **Autodesk Inventor**  [Pallet model transfer to SolidWorks](portfolio-source/projects/pallet.html#analysis)
 - **ANSYS structural simulation**  [Pallet stacking analysis](portfolio-source/projects/pallet.html#analysis)
+- **ORBIS**  [Terran Orbital · Ongoing reaction wheel analysis](portfolio-source/index3.html#reaction-wheel-analysis)
+- **Statics & dynamics**  [Terran Orbital · Angular momentum storage](portfolio-source/index3.html#reaction-wheel) · [ME 200](portfolio-source/classes/curriculum-skills.html#me200) · [ME 220](portfolio-source/classes/curriculum-skills.html#me220) · [PHYS 195](portfolio-source/classes/curriculum-skills.html#phys195)
 - **3D printing**  [Jeep headlight mount](portfolio-source/projects/jk-jeep-mt.html) · [ME 490 / ME 490W](portfolio-source/classes/curriculum-skills.html#me490) · [ME 596](portfolio-source/classes/curriculum-skills.html#me596)
 - **Load paths & fatigue analysis**  [Torsion-bar and gearbox design](portfolio-source/classes/me314.html) · [ME 200](portfolio-source/classes/curriculum-skills.html#me200) · [ME 304](portfolio-source/classes/curriculum-skills.html#me304) · [ME 314](portfolio-source/classes/curriculum-skills.html#me314)
 - **Fluid mechanics experiments**  [ME 360](portfolio-source/classes/curriculum-skills.html#me360) · [AE 341](portfolio-source/classes/curriculum-skills.html#ae341)
-- **Materials selection & testing**  [ME 490 / ME 490W](portfolio-source/classes/curriculum-skills.html#me490) · [CHEM 202](portfolio-source/classes/curriculum-skills.html#chem202) · [ME 240](portfolio-source/classes/curriculum-skills.html#me240) · [ME 241](portfolio-source/classes/curriculum-skills.html#me241) · [ME 582](portfolio-source/classes/curriculum-skills.html#me582)
+- **Materials selection & testing**  [Terran Orbital · COTS parts for a development unit](portfolio-source/index3.html#workflow-materials) · [ME 490 / ME 490W](portfolio-source/classes/curriculum-skills.html#me490) · [CHEM 202](portfolio-source/classes/curriculum-skills.html#chem202) · [ME 240](portfolio-source/classes/curriculum-skills.html#me240) · [ME 241](portfolio-source/classes/curriculum-skills.html#me241) · [ME 582](portfolio-source/classes/curriculum-skills.html#me582)
 - **Manufacturing processes**  [ME 240](portfolio-source/classes/curriculum-skills.html#me240) · [ME 544](portfolio-source/classes/curriculum-skills.html#me544) · [ME 596](portfolio-source/classes/curriculum-skills.html#me596)
 - **Thermodynamics & heat transfer**  [ME 350](portfolio-source/classes/curriculum-skills.html#me350) · [ME 452](portfolio-source/classes/curriculum-skills.html#me452) · [PHYS 197](portfolio-source/classes/curriculum-skills.html#phys197) · [PHYS 360](portfolio-source/classes/curriculum-skills.html#phys360)
-- **Statics & dynamics**  [ME 200](portfolio-source/classes/curriculum-skills.html#me200) · [ME 220](portfolio-source/classes/curriculum-skills.html#me220) · [PHYS 195](portfolio-source/classes/curriculum-skills.html#phys195)
 ### Electrical
 
 - **Analog circuits & measurement 4/5**  [Gain & distortion pedal](portfolio-source/projects/pedal.html#debug) · [ME 230](portfolio-source/classes/curriculum-skills.html#me230) · [PHYS 196](portfolio-source/classes/curriculum-skills.html#phys196) · [PHYS 196L](portfolio-source/classes/curriculum-skills.html#phys196l)
@@ -160,7 +162,7 @@ These are the rendered skill dialogs, including self-assessments. The graph rema
 - **Quantum circuits**  [Elective](portfolio-source/classes/curriculum-skills.html#quantum)
 ### Software
 
-- **Python & test automation 5/5**  [Claude SDK GUI · Python and Tkinter](portfolio-source/projects/claude-sdk-gui.html) · [Production gyroscope and IMU testing](portfolio-source/projects/rate-table-controller.html#outcome) · [Actuator failure-trend analysis](portfolio-source/projects/actuator-analysis.html) · [MATH 543](portfolio-source/classes/curriculum-skills.html#math543) · [CS 496](portfolio-source/classes/curriculum-skills.html#cs496) · [Desk robot · UDP telemetry receiver](portfolio-source/projects/desk-robot.html#telemetry)
+- **Python & test automation 5/5**  [Claude SDK GUI · Python and Tkinter](portfolio-source/projects/claude-sdk-gui.html) · [Production gyroscope and IMU testing](portfolio-source/projects/rate-table-controller.html#outcome) · [Terran Orbital · Manual test code](portfolio-source/index3.html#intern-manual-tests) · [Glass · Automated file checks](portfolio-source/demos/glass/index.html#experiment) · [Actuator failure-trend analysis](portfolio-source/projects/actuator-analysis.html) · [MATH 543](portfolio-source/classes/curriculum-skills.html#math543) · [CS 496](portfolio-source/classes/curriculum-skills.html#cs496) · [Desk robot · UDP telemetry receiver](portfolio-source/projects/desk-robot.html#telemetry)
 - **Multithreading**  [Concurrent testing on the rate table](portfolio-source/projects/rate-table-controller.html#threads)
 - **Rust desktop development**  [Oxiranyl · Native Windows executable](portfolio-source/projects/oxiranyl.html#desktop)
 - **GPU computing**  [Oxiranyl · CUDA and Vulkan](portfolio-source/projects/oxiranyl.html#gpu)
@@ -168,12 +170,13 @@ These are the rendered skill dialogs, including self-assessments. The graph rema
 - **Shader programming**  [Oxiranyl · WGSL volume rendering](portfolio-source/projects/oxiranyl.html#shaders)
 - **C programming**  [Lint · Checked multiplication](portfolio-source/projects/lint.html#prototype)
 - **C++ & object-oriented design 4/5**  [CS 420 / 496](portfolio-source/classes/computing.html) · [CS 420](portfolio-source/classes/curriculum-skills.html#cs420)
-- **Data analysis & SQL 3/5**  Python and SQLite query experience
+- **Ignition HMI**  [Tesla · Production event logging](portfolio-source/index3.html#tesla-ignition)
+- **Data analysis & SQL 3/5**  Python and SQLite query experience · [Tesla · Production event logging with SQL](portfolio-source/index3.html#tesla-ignition)
 - **Numerical modeling 3/5**  [Numerical matrix analysis](portfolio-source/classes/math543.html) · [Oxiranyl · Gaussian weighting](portfolio-source/projects/oxiranyl.html#weighting) · [ME 314](portfolio-source/classes/curriculum-skills.html#me314) · [AE 341](portfolio-source/classes/curriculum-skills.html#ae341) · [MATH 543](portfolio-source/classes/curriculum-skills.html#math543) · [ME 202](portfolio-source/classes/curriculum-skills.html#me202) · [Lint · Floating-point cancellation](portfolio-source/projects/lint.html#research)
 - **MATLAB**  [Torsion-bar analysis and source code](portfolio-source/classes/me314.html#matlab) · [Numerical matrix analysis](portfolio-source/classes/math543.html) · [ME 314](portfolio-source/classes/curriculum-skills.html#me314) · [AE 341](portfolio-source/classes/curriculum-skills.html#ae341) · [PHYS 354](portfolio-source/classes/curriculum-skills.html#phys354) · [MATH 543](portfolio-source/classes/curriculum-skills.html#math543)
 - **Numerical linear algebra**  [MATH 543 · Conditioning, factorization and eigenvalues](portfolio-source/classes/math543.html) · [MATH 254](portfolio-source/classes/curriculum-skills.html#math254) · [MATH 342A](portfolio-source/classes/curriculum-skills.html#math342a) · [MATH 543](portfolio-source/classes/curriculum-skills.html#math543)
-- **AI agent integration**  [Claude SDK GUI · Tool approval](portfolio-source/projects/claude-sdk-gui.html#permission) · [Glass agents · Scripted walkthrough](portfolio-source/demos/glass/index.html)
-- **Graph traversal**  [Maze rover · Depth-first search](portfolio-source/projects/maze-car.html#search) · [CS 496](portfolio-source/classes/curriculum-skills.html#cs496)
+- **AI agent integration**  [Terran Orbital · OpenCode team training](portfolio-source/index3.html#workflow-opencode) · [Claude SDK GUI · Tool approval](portfolio-source/projects/claude-sdk-gui.html#permission) · [Glass · Agent roles and review](portfolio-source/demos/glass/index.html#harness)
+- **Graph traversal**  [Maze rover · Depth-first search](portfolio-source/projects/maze-car.html#search) · [Survival RPG · Interactive decision tree](portfolio-source/demos/rpg/index.html) · [CS 496](portfolio-source/classes/curriculum-skills.html#cs496)
 - **Programming fundamentals**  [ME 202](portfolio-source/classes/curriculum-skills.html#me202) · [CS 420](portfolio-source/classes/curriculum-skills.html#cs420) · [CS 496](portfolio-source/classes/curriculum-skills.html#cs496)
 - **Vector calculus**  [MATH 252](portfolio-source/classes/curriculum-skills.html#math252) · [MATH 342A](portfolio-source/classes/curriculum-skills.html#math342a)
 - **Differential equations**  [PHYS 350](portfolio-source/classes/curriculum-skills.html#phys350) · [MATH 342A](portfolio-source/classes/curriculum-skills.html#math342a) · [MATH 342B](portfolio-source/classes/curriculum-skills.html#math342b)
@@ -181,9 +184,9 @@ These are the rendered skill dialogs, including self-assessments. The graph rema
 ### Optics & test
 
 - **Optical alignment 4/5**  [Terran Orbital · Laser focuser and star tracker qualification](portfolio-source/index3.html#terran-orbital)
-- **Environmental qualification 4/5**  [Terran Orbital · Optics and Sensors](portfolio-source/index3.html#terran-orbital)
-- **Instrumentation & data acquisition 4/5**  [Motion and thermal control over TCP/IP](portfolio-source/projects/rate-table-controller.html#interface) · [Laser clearance sensing and PLC integration](portfolio-source/projects/pallet.html#integration) · [AE 341](portfolio-source/classes/curriculum-skills.html#ae341) · [ME 330](portfolio-source/classes/curriculum-skills.html#me330)
-- **FFT vibration analysis**  [Terran Orbital · IMU qualification](portfolio-source/index3.html#terran-orbital)
+- **Environmental qualification 4/5**  [Terran Orbital · IMU thermal-vacuum qualification](portfolio-source/index3.html#imu-tvac)
+- **Instrumentation & data acquisition 4/5**  [Motion and thermal control over TCP/IP](portfolio-source/projects/rate-table-controller.html#interface) · [Laser clearance sensing and PLC integration](portfolio-source/projects/pallet.html#integration) · [Terran Orbital · TVAC telemetry and automated backups](portfolio-source/index3.html#imu-tvac) · [AE 341](portfolio-source/classes/curriculum-skills.html#ae341) · [ME 330](portfolio-source/classes/curriculum-skills.html#me330)
+- **FFT vibration analysis**  [Terran Orbital · IMU production test fixture](portfolio-source/index3.html#imu-fixture)
 - **Shear plate interferometry**  [Terran Orbital · Laser focuser and star tracker qualification](portfolio-source/index3.html#terran-orbital)
 - **Photoelectric modeling**  [PHYS 354](portfolio-source/classes/curriculum-skills.html#phys354)
 - **Classical mechanics modeling**  [ME 220](portfolio-source/classes/curriculum-skills.html#me220) · [PHYS 195](portfolio-source/classes/curriculum-skills.html#phys195) · [PHYS 195L](portfolio-source/classes/curriculum-skills.html#phys195l) · [PHYS 350](portfolio-source/classes/curriculum-skills.html#phys350)
@@ -215,6 +218,7 @@ All local media and downloads, including posters, alternate formats, skill previ
 - [jeep-cad.webp](portfolio-source/assets/showcase/jeep-cad.webp)  FEA stress plot of the headlight ring
 - [fin-spar.webp](portfolio-source/assets/showcase/fin-spar.webp)  Finite element results for the fin spar
 - [Pedal card and analog circuits skill preview](portfolio-source/assets/pedal/breadboard.jpg)
+- [activity.png](portfolio-source/demos/glass/activity.png)  Glass dashboard preview
 - [desk-eyes.svg](portfolio-source/assets/visuals/desk-eyes.svg)  OLED eye designs in reading order, neutral, happy, dizzy and angry
 - [foundry-cover.webp](portfolio-source/assets/old-metal-foundry/foundry-cover.webp)
 - [rate-table.webp](portfolio-source/assets/visuals/rate-table.webp)
@@ -389,16 +393,17 @@ All local media and downloads, including posters, alternate formats, skill previ
 - [final.m](portfolio-source/assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/FinalExam/final.m)
 - [Math Final Code.pdf](portfolio-source/assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/FinalExam/Math%20Final%20Code.pdf)
 
-### Glass demo
+### Glass
 
-- [droplets.webp](portfolio-source/demos/glass/droplets.webp)
+- [activity.png](portfolio-source/demos/glass/activity.png)  Dashboard communication map
+- [results.png](portfolio-source/demos/glass/results.png)  Two rounds of review
 
 ## External destinations
 
 ### Kyler Bock · Mechanical Engineer
 
 - [Claude SDK GUI on GitHub](https://github.com/Ky13r13/claude-sdk-gui)
-- [Glass agents on GitHub](https://github.com/Ky13r13/glass-agents)
+- [Glass on GitHub](https://github.com/Ky13r13/glass-agents)
 - [Source on GitHub](https://github.com/Ky13r13/cs496-rpg)
 - [LinkedIn](https://www.linkedin.com/in/kyler-b-2bb276214/)
 
@@ -434,20 +439,22 @@ All local media and downloads, including posters, alternate formats, skill previ
 - [Permission callback in ui.py ↗](https://github.com/Ky13r13/claude-sdk-gui/blob/main/ui.py#L317-L334)
 - [Tool permissions in sdk.py ↗](https://github.com/Ky13r13/claude-sdk-gui/blob/main/sdk.py#L29-L50)
 
-### Glass demo
+### Glass
 
-- [View source on GitHub](https://github.com/Ky13r13/glass-agents)
+- [View on GitHub](https://github.com/Ky13r13/glass-agents)
+- [Offline Glass demo](https://github.com/Ky13r13/glass-agents/blob/main/docs/QUICKSTART.md)
 
 ### Survival RPG
 
 - [Source on GitHub](https://github.com/Ky13r13/cs496-rpg)
+- [Portfolio repository](https://github.com/Ky13r13/portfolio)
 - [open the local demo](http://127.0.0.1:4173/demos/rpg/index.html)
 
-The contact link opens a draft to kyler.bock26@gmail.com. The RPG uses local ready and story endpoints. The shared stylesheet requests Inter Tight and JetBrains Mono from Google Fonts. External destinations were inventoried without verifying remote availability.
+The contact link opens a draft to kyler.bock26@gmail.com. Only optional RPG generation uses the local ready and story endpoints. The shared stylesheet requests Inter Tight and JetBrains Mono from Google Fonts. External destinations were inventoried without verifying remote availability.
 
 ## Site files
 
-The public directory contains 187 files. In addition to 25 pages and 120 distinct media and download files, the following scripts, styles and hosting files support the site.
+The public directory contains 189 files. In addition to 25 pages and 121 distinct media and download files, the following scripts, styles and hosting files support the site.
 
 - [.nojekyll](portfolio-source/.nojekyll)
 - [assets/coursework.js](portfolio-source/assets/coursework.js)
@@ -465,13 +472,14 @@ The public directory contains 187 files. In addition to 25 pages and 120 distinc
 - [demos/demo.css](portfolio-source/demos/demo.css)
 - [demos/glass/demo.js](portfolio-source/demos/glass/demo.js)
 - [demos/glass/glass.css](portfolio-source/demos/glass/glass.css)
-- [demos/glass/portraits.js](portfolio-source/demos/glass/portraits.js)
 - [demos/grading-calculator/engine.js](portfolio-source/demos/grading-calculator/engine.js)
 - [demos/grading-calculator/grading-calculator.js](portfolio-source/demos/grading-calculator/grading-calculator.js)
 - [demos/pet-simulator/engine.js](portfolio-source/demos/pet-simulator/engine.js)
 - [demos/pet-simulator/pet-simulator.js](portfolio-source/demos/pet-simulator/pet-simulator.js)
 - [demos/rpg/rpg.css](portfolio-source/demos/rpg/rpg.css)
 - [demos/rpg/rpg.js](portfolio-source/demos/rpg/rpg.js)
+- [demos/rpg/stories.js](portfolio-source/demos/rpg/stories.js)
+- [demos/rpg/tree.js](portfolio-source/demos/rpg/tree.js)
 - [glass/gpu.js](portfolio-source/glass/gpu.js)
 - [glass/index.js](portfolio-source/glass/index.js)
 - [glass/magnet.js](portfolio-source/glass/magnet.js)

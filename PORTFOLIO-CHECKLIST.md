@@ -42,40 +42,42 @@ Open every listed link signed out. Inspect downloads, including each archive mem
 - [x] Maze-solving robot
 - [ ] CAD
 - [ ] More projects
-- [ ] Experience
-- [ ] Terran Orbital Associate Mechanical Engineer · Optics and Sensors August 2026–Present · Irvine, CA
-- [ ] Laser focuser and star tracker qualification
-- [ ] Star field simulator redesign
-- [ ] Sensor test automation
-- [ ] IMU qualification and fixtures
-- [ ] Mechanical development
-- [ ] Engineering workflows
-- [ ] Terran Orbital Test Engineering Intern June–August 2026 · Irvine, CA
-- [ ] Satellite sensor testing
-- [ ] Hardware and documentation
-- [ ] Tesla Equipment Engineering Intern August 2025–January 2026 · Fremont, CA
-- [ ] Manufacturing tooling
-- [ ] Stack height measurement
-- [ ] Pallet tracking
-- [ ] Reverse engineering
-- [ ] Production data
-- [ ] Parker Aerospace Design Engineering Intern · Military Flight Controls Division May–August 2024 · Irvine, CA
-- [ ] Service data analysis
-- [ ] Electrical verification
-- [ ] Design and manufacturing support
-- [ ] Curious Cardinals Education Mentor February 2024–December 2025 · Remote
-- [ ] Individual instruction
-- [ ] Progress and communication
+- [x] Experience
+- [x] Terran Orbital Associate Mechanical Engineer · Optics and Sensors August 2026–Present · Irvine, CA
+- [x] Laser focuser and star tracker qualification
+- [x] Star field simulator redesign
+- [x] Sensor test automation
+- [x] IMU production test fixture
+- [x] IMU thermal-vacuum qualification
+- [x] Reaction wheel redesign and ongoing ORBIS analysis
+- [x] Laser balancing fixture calibration
+- [x] OpenCode team training
+- [x] Materials check for a development unit
+- [x] Terran Orbital Test Engineering Intern June–August 2026 · Irvine, CA
+- [x] Manual sensor testing
+- [x] Vibration test fixtures
+- [x] Tesla Equipment Engineering Intern August 2025–January 2026 · Fremont, CA
+- [x] Reverse engineering a crane controller
+- [x] Mobile production logging in Ignition
+- [x] Manufacturing tooling
+- [x] Early prototypes · Keyence stack height station and pallet tracking
+- [x] Parker Aerospace Design Engineering Intern · Military Flight Controls Division May–August 2024 · Irvine, CA
+- [x] Service data analysis
+- [x] Electrical verification
+- [x] Design and manufacturing support
+- [x] Curious Cardinals Education Mentor February 2024–December 2025 · Remote
+- [x] Individual instruction
+- [x] Progress and communication
 - [ ] Coursework
 - [ ] San Diego State University
 - [ ] AI
 - [x] Claude SDK GUI
-- [ ] Glass agents
+- [x] Glass
 - [ ] Demos
-- [ ] Blackjack
-- [ ] Pet Simulator
-- [ ] Grading Calculator
-- [ ] Survival RPG
+- [x] Blackjack
+- [x] Pet Simulator
+- [x] Grading Calculator
+- [x] Survival RPG
 
 **Skills graph · Permanent work in progress**
 
@@ -84,13 +86,17 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] Initial skills review
 - [x] Mechanical
 - [x] SolidWorks & fixture design 5/5
+- [x] Reverse engineering · Tesla crane controller housing
 - [x] Prototyping & fit checks 4/5
 - [x] Structural analysis & FEA 3/5
 - [x] Autodesk Inventor
 - [x] ANSYS structural simulation
+- [x] ORBIS · Ongoing reaction wheel analysis
+- [x] Statics & dynamics · Angular momentum storage
 - [x] 3D printing
 - [x] Load paths & fatigue analysis
 - [x] Fluid mechanics experiments
+- [x] Materials selection & testing · Development unit COTS parts
 - [x] Electrical
 - [x] Analog circuits & measurement 4/5
 - [x] Embedded sensors & motor control 4/5
@@ -107,12 +113,13 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] Shader programming · [Oxiranyl · WGSL volume rendering](portfolio-source/projects/oxiranyl.html#shaders)
 - [x] C programming · [Lint · Checked multiplication](portfolio-source/projects/lint.html#prototype)
 - [x] C++ & object-oriented design 4/5
+- [x] Ignition HMI · Tesla production event logging
 - [x] Data analysis & SQL 3/5 (includes SQLite)
 - [x] Numerical modeling 3/5 · [Oxiranyl · Gaussian weighting](portfolio-source/projects/oxiranyl.html#weighting)
 - [x] MATLAB
 - [x] Numerical linear algebra
 - [x] Graph traversal
-- [ ] AI agent integration · Claude SDK GUI and Glass agents
+- [x] AI agent integration · OpenCode, Claude SDK GUI and Glass
 - [x] Optics & test
 - [x] Optical alignment 4/5
 - [x] Environmental qualification 4/5
@@ -135,7 +142,7 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [ ] Demos → `index3.html#demos`
 - [ ] Skills → `index3.html#skills`
 - [ ] Contact → `index3.html#contact`
-- [ ] Associate Mechanical Engineer at Terran Orbital → `index3.html#terran-orbital`
+- [x] Associate Mechanical Engineer at Terran Orbital → `index3.html#terran-orbital`
 - [x] Local LLM desk robot → `projects/desk-robot.html`
 - [x] Oxiranyl: view docking visualization project → `projects/oxiranyl.html`
 - [ ] Biomimetic test chamber: view project → `projects/bio-mim.html`
@@ -157,16 +164,16 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] Explore the desktop client → `projects/claude-sdk-gui.html`
 - [x] Try the approval prompt → `projects/claude-sdk-gui.html#permission`
 - [x] [Claude SDK GUI repository](https://github.com/Ky13r13/claude-sdk-gui)
-- [ ] Explore Glass demo → `demos/glass/index.html`
-- [ ] View on GitHub → [https://github.com/Ky13r13/glass-agents](https://github.com/Ky13r13/glass-agents)
-- [ ] Play blackjack → `demos/blackjack/index.html`
-- [ ] Play Pet Simulator → `demos/pet-simulator/index.html`
-- [ ] CS 420 coursework → `classes/computing.html#pet-simulator`
-- [ ] Open Grading Calculator → `demos/grading-calculator/index.html`
-- [ ] CS 420 coursework → `classes/computing.html#grading-calculator`
-- [ ] Open Survival RPG → `demos/rpg/index.html`
-- [ ] CS 496 coursework → `classes/computing.html#cs496`
-- [ ] Source on GitHub → [https://github.com/Ky13r13/cs496-rpg](https://github.com/Ky13r13/cs496-rpg)
+- [x] Explore Glass → `demos/glass/index.html`
+- [x] View on GitHub → [https://github.com/Ky13r13/glass-agents](https://github.com/Ky13r13/glass-agents)
+- [x] Play blackjack → `demos/blackjack/index.html`
+- [x] Play Pet Simulator → `demos/pet-simulator/index.html`
+- [x] CS 420 coursework → `classes/computing.html#pet-simulator`
+- [x] Open Grading Calculator → `demos/grading-calculator/index.html`
+- [x] CS 420 coursework → `classes/computing.html#grading-calculator`
+- [x] Open Survival RPG → `demos/rpg/index.html`
+- [x] CS 496 coursework → `classes/computing.html#cs496`
+- [x] Source on GitHub → [https://github.com/Ky13r13/cs496-rpg](https://github.com/Ky13r13/cs496-rpg)
 - [x] Explore coursework by skill → `classes/curriculum-skills.html`
 - [ ] ESP32 communication → `projects/imu-gimbal.html#debug`
 - [ ] Maze rover firmware → `projects/maze-car.html#architecture`
@@ -244,7 +251,7 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 
 ### [Claude SDK GUI](portfolio-source/projects/claude-sdk-gui.html) — Done
 
-- [x] Review the desktop client description and the link to Glass agents.
+- [x] Review the desktop client description and the link to Glass.
 - [x] Try Allow Once, Deny and reset. Check the GitHub source links.
 
 ### [Fin spar](portfolio-source/projects/fin-spar.html) — Done
@@ -593,76 +600,76 @@ The [proposed schematic](portfolio-source/assets/pedal/lm324-pedal.svg) remains 
 ## Demos
 
 
-### [Blackjack](portfolio-source/demos/blackjack/index.html)
+### [Blackjack](portfolio-source/demos/blackjack/index.html) · Done
 
-- [ ] Deal, hit, stand, bust and deal again. Check ace scoring, dealer results, ties and disabled controls.
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Round log
-- [ ] Verify code excerpt beginning with `No cards dealt yet`
-
-**Links and downloads**
-
-- [ ] CS 420 coursework → `classes/computing.html#cs420`
-- [ ] All demos → `index3.html#demos`
-
-### [Glass agents](portfolio-source/demos/glass/index.html)
-
-- [ ] Run CSV export and missing readings. Play, pause, step, inspect each agent, finish and reset. Check the scripted scenario and synthetic results are clearly labeled.
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Team
-- [ ] Communication map
-- [ ] Activity
-- [ ] Result & evidence
-- [ ] Built for local projects
-- [ ] Review with evidence
-- [ ] Multiple runtimes
+- [x] Deal, hit, stand, bust and deal again. Check ace scoring, dealer results, ties and disabled controls.
+- [x] Review opening copy, page title, navigation and return path.
+- [x] Round log
+- [x] Verify code excerpt beginning with `No cards dealt yet`
 
 **Links and downloads**
 
-- [ ] Kyler Bock / AI → `index3.html#ai`
-- [ ] View source on GitHub → [https://github.com/Ky13r13/glass-agents](https://github.com/Ky13r13/glass-agents)
+- [x] CS 420 coursework → `classes/computing.html#cs420`
+- [x] All demos → `index3.html#demos`
 
-### [Grading Calculator](portfolio-source/demos/grading-calculator/index.html)
+### [Glass](portfolio-source/demos/glass/index.html) · Done
 
-- [ ] Calculate the sample by hand and compare. Try malformed CSV, missing students and invalid assignments. Test both class-day groups and time boundaries, including no results.
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Grades
-- [ ] Sample schedule
-- [ ] Verify code excerpt beginning with `Grade results appear here`
-- [ ] Verify code excerpt beginning with `Matching classes appear here`
+- [x] Check the independent project description, active development status and harness explanation.
+- [x] Switch Activity and Results, then open each full-size screenshot.
+- [x] Compare the scripted agent feedback and Python check with the offline demo.
+- [x] Try the local text check with the draft, revision, empty input and unverified. Confirm Reset restores the draft.
 
 **Links and downloads**
 
-- [ ] CS 420 coursework → `classes/computing.html#grading-calculator`
-- [ ] All demos → `index3.html#demos`
+- [x] Back to AI → `index3.html#ai`
+- [x] View on GitHub → [Glass](https://github.com/Ky13r13/glass-agents)
+- [x] Offline Glass demo → [Quickstart](https://github.com/Ky13r13/glass-agents/blob/main/docs/QUICKSTART.md)
 
-### [Pet Simulator](portfolio-source/demos/pet-simulator/index.html)
+### [Grading Calculator](portfolio-source/demos/grading-calculator/index.html) · Done
 
-- [ ] Try a blank name, then start a pet. Listen, feed and play repeatedly. Start a new pet and verify state resets.
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Hunger
-- [ ] Boredom
-
-**Links and downloads**
-
-- [ ] CS 420 coursework → `classes/computing.html#pet-simulator`
-- [ ] All demos → `index3.html#demos`
-
-### [Survival RPG](portfolio-source/demos/rpg/index.html)
-
-- [ ] Check /api/rpg/ready and the unavailable state on the public host. Review key handling, cost disclosure and privacy before using a key.
-- [ ] With an approved test key, check /api/rpg/story, failure recovery, branching choices, endings, replay and new story. Verify no key remains in storage or logs.
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Generate a story
+- [x] Calculate the sample by hand and compare. Try malformed CSV, missing students and invalid assignments. Test both class-day groups and time boundaries, including no results.
+- [x] Review opening copy, page title, navigation and return path.
+- [x] Grades
+- [x] Sample schedule
+- [x] Verify code excerpt beginning with `Grade results appear here`
+- [x] Verify code excerpt beginning with `Matching classes appear here`
 
 **Links and downloads**
 
-- [ ] CS 496 coursework → `classes/computing.html#cs496`
-- [ ] All demos → `index3.html#demos`
-- [ ] Source on GitHub → [https://github.com/Ky13r13/cs496-rpg](https://github.com/Ky13r13/cs496-rpg)
-- [ ] open the local demo → `http://127.0.0.1:4173/demos/rpg/index.html`
+- [x] CS 420 coursework → `classes/computing.html#grading-calculator`
+- [x] All demos → `index3.html#demos`
+
+### [Pet Simulator](portfolio-source/demos/pet-simulator/index.html) · Done
+
+- [x] Try a blank name, then start a pet. Listen, feed and play repeatedly. Start a new pet and verify state resets.
+- [x] Review opening copy, page title, navigation and return path.
+- [x] Hunger
+- [x] Boredom
+
+**Links and downloads**
+
+- [x] CS 420 coursework → `classes/computing.html#pet-simulator`
+- [x] All demos → `index3.html#demos`
+
+### [Survival RPG](portfolio-source/demos/rpg/index.html) · Done
+
+- [x] Validate the three included stories with the Python story validator.
+- [x] Reach all 42 endings and check the decision tree, choice history, replay and story switching at 375, 768 and 1440 px.
+- [x] Verify local readiness, rejected key handling and a simulated successful story response.
+- [x] Review the story text, local generation disclosure, navigation and return path.
+
+**Links and downloads**
+
+- [x] CS 496 coursework → `classes/computing.html#cs496`
+- [x] All demos → `index3.html#demos`
+- [x] Source on GitHub → [https://github.com/Ky13r13/cs496-rpg](https://github.com/Ky13r13/cs496-rpg)
+- [x] Portfolio repository → [GitHub](https://github.com/Ky13r13/portfolio)
+- [x] open the local demo → `http://127.0.0.1:4173/demos/rpg/index.html`
 
 ## Final walkthrough
+
+- [ ] Confirm deployed Survival RPG stories play without a key and the public site hides the key form.
+- [ ] With an approved test key, verify live local RPG generation and check that no keys remain in storage or logs.
 
 - [ ] Repeat the recruiter journey on desktop and phone in Chrome, Safari and Firefox. Check portrait, landscape, narrow screens and 200% zoom. Inspect long equations, code, tables, dialogs and card wrapping.
 - [ ] Use keyboard only. Test skip link, menu, visible focus, tab order, Enter, Space, Escape and browser Back. Check headings, link names, form labels, errors and contrast with a screen reader and accessibility inspector.

@@ -7,7 +7,7 @@
   <title>Survival RPG · Kyler Bock</title>
   <link rel="stylesheet" href="../demo.css">
   <link rel="stylesheet" href="rpg.css">
-  <script defer src="rpg.js"></script>
+  <script type="module" src="rpg.js"></script>
 </head>
 <body>
   <main>
@@ -16,29 +16,66 @@
       <a class="back" href="../../index3.html#demos">All demos</a>
       <a class="back" href="https://github.com/Ky13r13/cs496-rpg">Source on GitHub</a>
     </nav>
-    <h1>Survival RPG</h1>
-    <p class="intro">Guide a group of old friends through a world that has fallen apart. Your decisions determine where the story ends.</p>
-
-    <section class="table" aria-labelledby="start-title" id="setup">
-      <h2 id="start-title">Generate a story</h2>
-      <p id="local-setup" class="hint">Run <code>python3 tools/rpg/serve.py</code> from the project folder, then <a href="http://127.0.0.1:4173/demos/rpg/index.html">open the local demo</a> and paste an OpenAI API key to play.</p>
-      <form id="generate" hidden>
-        <label for="api-key">OpenAI API key</label>
-        <input id="api-key" type="password" required maxlength="515" autocomplete="off" spellcheck="false" aria-describedby="key-help">
-        <p id="key-help" class="hint">Paste your OpenAI API key to generate a story. The local preview uses it for this request and discards it.</p>
-        <button class="primary" type="submit">Generate story</button>
-      </form>
-      <p id="status" role="status" hidden></p>
+    <header>
+      <h1>Survival RPG</h1>
+      <svg class="coast" viewBox="0 0 580 170" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x2="0" y2="1">
+            <stop stop-color="#171c3c"/><stop offset="1" stop-color="#716c96"/>
+          </linearGradient>
+          <linearGradient id="beam">
+            <stop stop-color="#fff8d5" stop-opacity="0"/><stop offset="1" stop-color="#fff8d5" stop-opacity=".64"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#sky)" d="M0 0h580v170H0z"/>
+        <circle cx="495" cy="58" r="30" fill="#d5d8ec"/>
+        <path fill="#343960" d="M0 101L172 87l50 10 62-23 44 19 18-8 29 12 96-25 47 8 62-29v85H0Z"/>
+        <path fill="#252945" d="M0 114l193-10 82 1 73-10 50 12 73-15 109 3v27H0Z"/>
+        <path fill="#151a32" d="M0 119h580v51H0z"/>
+        <path stroke="#777fa4" opacity=".65" d="M122 125h135m9 0h40m-20 9h79m-142 10h88m30 4h25m-123 10h47m37-35h69m-29 6h26"/>
+        <path fill="#0a0d1a" d="M341 170l28-17 20-5 17-23 19-6 10-12 40 3 23 10 39 4 43 18v28z"/>
+        <path fill="#cbcce1" d="M435 112l5-55h12l6 55z"/>
+        <path fill="#515979" d="M448 57h4l6 55h-9z"/>
+        <path fill="#0a0d1a" d="M436 58h20v-4h-20zm0-15 10-8 10 8zM455 113v-14l13-10 13 10v14z"/>
+        <path fill="#ffebbc" d="M440 44h12v9h-12zm22 56h5v7h-5z"/>
+        <path fill="url(#beam)" d="M150 7l290 38v7L150 95z"/>
+      </svg>
+    </header>
+    <section id="setup" aria-labelledby="start-title">
+      <h2 id="start-title" tabindex="-1">Choose a story</h2>
+      <p class="hint">Each story has 14 possible endings. Play instantly without an API key.</p>
+      <div id="library"></div>
+      <details id="local">
+        <summary>Generate a new story locally</summary>
+        <p id="local-setup" class="hint">From the <a href="https://github.com/Ky13r13/portfolio">portfolio repository</a>, run <code>python3 tools/rpg/serve.py</code> and <a href="http://127.0.0.1:4173/demos/rpg/index.html">open the local demo</a>. Generation requires your own OpenAI API key and may incur API charges.</p>
+        <form id="generate" hidden>
+          <label for="api-key">OpenAI API key</label>
+          <input id="api-key" type="password" required maxlength="515" autocomplete="off" spellcheck="false" aria-describedby="key-help">
+          <p id="key-help" class="hint">Your local server uses this key for one OpenAI request. API charges may apply. The game does not save your key.</p>
+          <button class="primary" type="submit">Generate story</button>
+        </form>
+        <p id="status" role="status" hidden></p>
+      </details>
     </section>
-
-    <section class="table" id="game" aria-labelledby="story-title" hidden>
-      <h2 id="story-title" tabindex="-1"></h2>
-      <p id="scene" tabindex="-1"></p>
-      <div id="choices" class="rpg-choices"></div>
-      <p id="ending" role="status" hidden>End of the story</p>
+    <section id="game" aria-labelledby="story-title" hidden>
+      <div class="reader">
+        <h2 id="story-title" tabindex="-1"></h2>
+        <p id="scene" tabindex="-1"></p>
+        <div id="choices" class="rpg-choices"></div>
+        <p id="ending" role="status" hidden></p>
+      </div>
+      <aside aria-labelledby="tree-title">
+        <h3 id="tree-title">Decision tree</h3>
+        <svg id="tree" aria-hidden="true"></svg>
+        <p id="progress"></p>
+        <details id="history">
+          <summary>Your choices</summary>
+          <ol></ol>
+        </details>
+      </aside>
       <div class="controls rpg-actions">
         <button id="restart" type="button">Replay story</button>
-        <button id="new-story" type="button">New story</button>
+        <button id="new-story" type="button">Choose another story</button>
       </div>
     </section>
     <noscript><p>Enable JavaScript to play the RPG.</p></noscript>

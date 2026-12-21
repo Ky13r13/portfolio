@@ -19,7 +19,8 @@
   <main id="main" class="case-main">
     <p class="label accent">Terran Orbital / Test automation</p>
     <h1>Python rate table controller</h1>
-    <p class="case-lead">I built the Python test suite that cut a production gyroscope test from about 90 minutes to 30, including dwell time. I’m the responsible engineer for the stand, which now tests both gyroscopes and inertial measurement units (IMUs).</p>
+    <p class="case-lead">I built the Python test suite that cut a production gyroscope test from about 90 minutes to 30, including dwell time. The stand now tests both gyroscopes and inertial measurement units (IMUs).</p>
+    <p>During my internship, I wrote the Python interface for the rate table and built a standalone GUI for development and troubleshooting. After joining the team full time, I brought the stand into production and became its responsible engineer.</p>
     <div class="reading-layout">
       <nav class="case-nav" aria-label="On this page">
         <a href="#context">The operator’s workflow</a>
@@ -51,13 +52,13 @@
           <p>I used the controller’s ASCII command for checking all faults as a handshake. A response confirmed communication. I then implemented the documented commands for readiness, status, velocity, acceleration and movement.</p>
           <p>After a move command, the controller returned <code>&gt;</code>. That acknowledgment alone couldn’t tell me whether the table had reached the requested condition. Checking the table’s status was a separate step.</p>
           <h3>Thermal chamber</h3>
-          <p>I used SCLOOP commands on the second connection to program temperature profiles, including ramps and dwells. I also built a standalone graphical interface so I could operate the table directly during development and troubleshooting.</p>
+          <p>I used SCLOOP commands on the second connection to program temperature profiles, including ramps and dwells.</p>
         </section>
 
         <section id="outcome">
           <h2>Production results</h2>
           <p>Automating the rotation sequence saved roughly an hour per gyroscope test and removed the manual handling between steps. I also integrated the IMU test into the same suite. I haven’t yet measured the time savings for that test.</p>
-          <p>I took the stand from the first controller interface through production deployment. The suite reads the current test requirements document (TRD), and I wrote the operating and troubleshooting guides for the people running the stand.</p>
+          <p>The suite reads the current test requirements document (TRD), and I wrote the operating and troubleshooting guides for the people running the stand.</p>
         </section>
       </div>
     </div>

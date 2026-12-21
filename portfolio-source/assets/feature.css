@@ -354,6 +354,7 @@ main { overflow-x: clip; }
 .ai-feature { display:grid; grid-template-columns: 1.5fr 1fr; gap:2rem; align-items:center; }
 .ai-feature h3 { font-size:clamp(2rem,4vw,3.5rem); margin:.4rem 0; }
 .ai-feature p { max-width:62ch; }
+.ai-feature img { height: auto; aspect-ratio: auto; margin: 0; }
 .ai-feature:has(.ai-prism) { overflow: visible; }
 @media(max-width:760px) { .ai-feature { grid-template-columns:1fr; } }
 
