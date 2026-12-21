@@ -8,9 +8,9 @@ Browser behavior, public access, file contents and claims still need review. Use
 
 ## Before sending a link
 
-- [ ] Open the exact URL from the résumé in a signed-out mobile browser. Confirm it lands on the portfolio. The local entry is `index3.html`, so check the domain root separately.
+- [ ] Open the exact URL from the résumé in a signed-out mobile browser. Confirm it lands on the portfolio. The local entry is `index.html`, so check the domain root separately.
 - [ ] Give someone 15 seconds on the homepage. Ask which roles you want, what you built and how they would reach you. Record anything they missed.
-- [ ] Compare job titles, dates, locations, degrees, current projects and contact details with the résumé and LinkedIn. Decide whether to offer a public résumé download.
+- [ ] Compare job titles, dates, locations, degrees, current projects and contact details with the résumé and LinkedIn. Keep the résumé off the public site for now.
 - [ ] Clear employer and team material for public use, including the gyro cycle times. Check photos, screenshots, test data, CAD, source code, student information, PDF metadata and ZIP contents. Remove sensitive details and credit collaborators.
 - [ ] Confirm the deployment excludes private source trees, keys and local configuration. Check what visitors can download directly.
 
@@ -23,25 +23,28 @@ Open every listed link signed out. Inspect downloads, including each archive mem
 ## Homepage
 
 
-### [Kyler Bock Engineering Portfolio](portfolio-source/index3.html)
+### [Kyler Bock Engineering Portfolio](portfolio-source/index.html)
 
-- [ ] Check the portrait, name, About copy, current job and desk robot shortcuts. Confirm the current role expands and scrolls into view.
-- [ ] Open all four featured builds from their images and titles. Check dates, descriptions and skill tags across More projects, Experience, Coursework, AI and Demos.
-- [ ] Switch Headlight ring → Hose fitting → Headlight ring. Verify the visible turntable, caption, selected state and STL destination. Check the washer fitting jump.
+- [x] Review the portrait, name, About copy, current job and desk robot shortcuts.
+- [ ] Confirm the current role expands and scrolls into view.
+- [x] Open all four featured builds from their images and titles.
+- [ ] Check dates, descriptions and skill tags for Experience.
+- [x] Switch Headlight ring → Hose fitting → Headlight ring. Verify drag rotation, wheel and pinch zoom, panning, keyboard controls, reset, selected state and caption links. Check the washer fitting jump.
 - [ ] Expand and collapse all five roles. Compare the three experience cards with their full entries.
 - [ ] Check SDSU degree names, completion dates and the distinction between course dates and documentation dates.
 - [x] Pan the skills map, zoom both ways, fit all, isolate each branch and restore Engineering. Open each skill, follow its evidence, close via × and Escape, and check focus returns.
 - [ ] Check the footer year, email draft recipient and signed-out LinkedIn profile.
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] About me
-- [ ] Outside engineering
-- [ ] Projects
-- [x] Oxiranyl
-- [x] Biomimetic test chamber and materials research
+- [x] Hero · Opening copy and page title
+- [ ] Check homepage navigation and return path.
+- [x] About me
+- [x] Outside engineering
+- [x] Projects
 - [x] Two-axis IMU gimbal
+- [x] Biomimetic test chamber and materials research
+- [x] Oxiranyl
 - [x] Maze-solving robot
-- [ ] CAD
-- [ ] More projects
+- [x] CAD
+- [x] More projects
 - [x] Experience
 - [x] Terran Orbital Associate Mechanical Engineer · Optics and Sensors August 2026–Present · Irvine, CA
 - [x] Laser focuser and star tracker qualification
@@ -68,12 +71,12 @@ Open every listed link signed out. Inspect downloads, including each archive mem
 - [x] Curious Cardinals Education Mentor February 2024–December 2025 · Remote
 - [x] Individual instruction
 - [x] Progress and communication
-- [ ] Coursework
-- [ ] San Diego State University
-- [ ] AI
-- [x] Claude SDK GUI
+- [x] Coursework
+- [x] San Diego State University
+- [x] AI & Agent Development
 - [x] Glass
-- [ ] Demos
+- [x] Claude SDK GUI
+- [x] Demos
 - [x] Blackjack
 - [x] Pet Simulator
 - [x] Grading Calculator
@@ -81,11 +84,14 @@ Open every listed link signed out. Inspect downloads, including each archive mem
 
 **Skills graph · Permanent work in progress**
 
-Update skill evidence with every project or course change. See [AGENTS.md](AGENTS.md).
+Update skill evidence with every confirmed résumé skill, project or course change. See [AGENTS.md](AGENTS.md).
 
 - [x] Initial skills review
 - [x] Mechanical
 - [x] SolidWorks & fixture design 5/5
+- [x] Windchill and ECOs · Engineering change orders and drawing revisions
+- [x] DFM and DFA · Simulator and pallet assembly
+- [x] GD&T and tolerancing · Reaction wheel and vibration fixture drawings
 - [x] Reverse engineering · Tesla crane controller housing
 - [x] Prototyping & fit checks 4/5
 - [x] Structural analysis & FEA 3/5
@@ -106,6 +112,7 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] I²C sensor debugging
 - [x] Software
 - [x] Python & test automation 5/5
+- [x] Jira · Engineering tasks and documentation
 - [x] Multithreading · [Concurrent testing on the rate table](portfolio-source/projects/rate-table-controller.html#threads)
 - [x] Rust desktop development · [Oxiranyl · Native Windows executable](portfolio-source/projects/oxiranyl.html#desktop)
 - [x] GPU computing · [Oxiranyl · CUDA and Vulkan](portfolio-source/projects/oxiranyl.html#gpu)
@@ -122,38 +129,39 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] AI agent integration · OpenCode, Claude SDK GUI and Glass
 - [x] Optics & test
 - [x] Optical alignment 4/5
+- [x] Zemax OpticStudio · Optical design and ray tracing
 - [x] Environmental qualification 4/5
 - [x] Instrumentation & data acquisition 4/5
 - [x] FFT vibration analysis
 - [x] Shear plate interferometry
 - [x] Classical mechanics modeling
 - [x] Photoelectric modeling
-- [ ] Contact
+- [x] Contact
 
 **Links and downloads**
 
-- [ ] Skip to content → `index3.html#main`
-- [ ] KB KYLER BOCK → `index3.html#top`
-- [ ] About → `index3.html#about`
-- [ ] Projects → `index3.html#personal-projects`
-- [ ] Experience → `index3.html#work-projects`
-- [ ] Classes → `index3.html#classes`
-- [ ] AI → `index3.html#ai`
-- [ ] Demos → `index3.html#demos`
-- [ ] Skills → `index3.html#skills`
-- [ ] Contact → `index3.html#contact`
-- [x] Associate Mechanical Engineer at Terran Orbital → `index3.html#terran-orbital`
+- [ ] Skip to content → `index.html#main`
+- [ ] KB KYLER BOCK → `index.html#top`
+- [ ] About → `index.html#about`
+- [ ] Projects → `index.html#personal-projects`
+- [ ] Experience → `index.html#work-projects`
+- [ ] Classes → `index.html#classes`
+- [x] AI → `index.html#ai`
+- [ ] Demos → `index.html#demos`
+- [ ] Skills → `index.html#skills`
+- [x] Contact → `index.html#contact`
+- [x] Associate Mechanical Engineer at Terran Orbital → `index.html#terran-orbital`
 - [x] Local LLM desk robot → `projects/desk-robot.html`
 - [x] Oxiranyl: view docking visualization project → `projects/oxiranyl.html`
-- [ ] Biomimetic test chamber: view project → `projects/bio-mim.html`
-- [ ] Two-axis IMU gimbal: view project → `projects/imu-gimbal.html`
-- [ ] Maze-solving robot: view project → `projects/maze-car.html`
-- [ ] JEEP JK HEADLIGHT MOUNT → `projects/jk-jeep-mt.html`
+- [x] Biomimetic test chamber: view project → `projects/bio-mim.html`
+- [x] Two-axis IMU gimbal: view project → `projects/imu-gimbal.html`
+- [x] Maze-solving robot: view project → `projects/maze-car.html`
+- [x] JEEP JK HEADLIGHT MOUNT → `projects/jk-jeep-mt.html`
 - [x] Washer hose fitting → `projects/washer-hose-fitting.html`
-- [ ] Fin spar → `projects/fin-spar.html`
+- [x] Fin spar → `projects/fin-spar.html`
 - [x] Gain & distortion pedal → `projects/pedal.html`
-- [x] Lint: dimension-aware language → `projects/lint.html`
-- [ ] Homemade metal foundry → `projects/old-metal-foundry.html`
+- [x] Lint: dimensional analysis → `projects/lint.html`
+- [x] Homemade metal foundry → `projects/old-metal-foundry.html`
 - [x] Python rate table controller → `projects/rate-table-controller.html`
 - [x] Modular material pallet → `projects/pallet.html`
 - [ ] Actuator failure analysis → `projects/actuator-analysis.html`
@@ -161,11 +169,12 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] View full curriculum → `classes/curriculum-skills.html`
 - [x] Numerical matrix analysis → `classes/math543.html`
 - [x] CS 420 / 496 → `classes/computing.html`
+- [x] Physics in practice → verify all four links open the corresponding Terran Orbital entry on desktop and mobile.
+- [x] Explore Glass → `demos/glass/index.html`
+- [x] View on GitHub → [https://github.com/Ky13r13/glass-agents](https://github.com/Ky13r13/glass-agents)
 - [x] Explore the desktop client → `projects/claude-sdk-gui.html`
 - [x] Try the approval prompt → `projects/claude-sdk-gui.html#permission`
 - [x] [Claude SDK GUI repository](https://github.com/Ky13r13/claude-sdk-gui)
-- [x] Explore Glass → `demos/glass/index.html`
-- [x] View on GitHub → [https://github.com/Ky13r13/glass-agents](https://github.com/Ky13r13/glass-agents)
 - [x] Play blackjack → `demos/blackjack/index.html`
 - [x] Play Pet Simulator → `demos/pet-simulator/index.html`
 - [x] CS 420 coursework → `classes/computing.html#pet-simulator`
@@ -180,31 +189,31 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [ ] ESP32 I²C scanner → `projects/imu-gimbal.html#scan-excerpt`
 - [x] CS 420 / 496 → `classes/computing.html`
 - [ ] Maze rover · Depth-first search → `projects/maze-car.html#search`
-- [ ] Email Kyler → `mailto:` built by `assets/portfolio.js` from `data-email-*` (masked from scrapers)
-- [ ] LinkedIn → [https://www.linkedin.com/in/kyler-b-2bb276214/](https://www.linkedin.com/in/kyler-b-2bb276214/)
+- [x] Email Kyler → `mailto:` built by `assets/portfolio.js` from `data-email-*` (masked from scrapers)
+- [x] LinkedIn → [https://www.linkedin.com/in/kyler-b-2bb276214/](https://www.linkedin.com/in/kyler-b-2bb276214/)
+- [x] GitHub profile → [Ky13r13](https://github.com/Ky13r13)
 
 **Embedded media**
 
 - [ ] Inspect `assets/showcase/portrait.webp` and `images/IMG_6881.jpg`
-- [ ] Inspect `assets/showcase/running.webp`
+- [x] Inspect `assets/showcase/running.webp`
 - [x] Inspect `assets/oxiranyl/thermal-leaders.webp`
-- [ ] Inspect `assets/bio-mim/finished-chamber.webp`
-- [ ] Inspect `assets/bio-mim/design-day-poster.webp`
-- [ ] Inspect `assets/showcase/gimbal.mp4`
-- [ ] Inspect `assets/showcase/maze.webp`
-- [ ] Inspect `assets/visuals/headlight-ring.mp4`
-- [x] Inspect `assets/visuals/washer-fitting.mp4`
-- [ ] Inspect `assets/showcase/jeep-cad.webp`
-- [ ] Inspect `assets/showcase/fin-spar.webp`
+- [x] Inspect `assets/bio-mim/finished-chamber.webp`
+- [x] Inspect the gimbal bench photo and video poster
+- [x] Inspect `assets/showcase/gimbal.mp4`
+- [x] Inspect `assets/showcase/maze.webp`
+- [x] Inspect the interactive ring and hose fitting STLs.
+- [x] Inspect `assets/showcase/jeep-cad.webp`
+- [x] Inspect `assets/showcase/fin-spar.webp`
 - [x] Inspect `assets/visuals/washer-fitting.webp`
 - [x] Inspect `assets/pedal/breadboard.jpg`
 - [x] Inspect `assets/visuals/desk-eyes.svg`
-- [ ] Inspect `assets/old-metal-foundry/foundry-cover.webp`
+- [x] Inspect `assets/old-metal-foundry/foundry-cover.webp`
 - [x] Inspect `assets/visuals/rate-table.webp`
 - [x] Inspect `assets/visuals/pallet-concept.webp`
 - [ ] Inspect `assets/visuals/actuator-workflow.webp`
-- [ ] Inspect `assets/visuals/gearbox-layout.webp`
-- [ ] Inspect `assets/showcase/math-conditioning.webp`
+- [x] Inspect `assets/visuals/gearbox-layout.webp`
+- [x] Inspect `assets/showcase/math-conditioning.webp`
 - [ ] Chico State scholarship elective and circuit preview → `classes/curriculum-skills.html#quantum`
 
 ## Projects
@@ -610,7 +619,7 @@ The [proposed schematic](portfolio-source/assets/pedal/lm324-pedal.svg) remains 
 **Links and downloads**
 
 - [x] CS 420 coursework → `classes/computing.html#cs420`
-- [x] All demos → `index3.html#demos`
+- [x] All demos → `index.html#demos`
 
 ### [Glass](portfolio-source/demos/glass/index.html) · Done
 
@@ -621,7 +630,7 @@ The [proposed schematic](portfolio-source/assets/pedal/lm324-pedal.svg) remains 
 
 **Links and downloads**
 
-- [x] Back to AI → `index3.html#ai`
+- [x] Back to AI → `index.html#ai`
 - [x] View on GitHub → [Glass](https://github.com/Ky13r13/glass-agents)
 - [x] Offline Glass demo → [Quickstart](https://github.com/Ky13r13/glass-agents/blob/main/docs/QUICKSTART.md)
 
@@ -637,7 +646,7 @@ The [proposed schematic](portfolio-source/assets/pedal/lm324-pedal.svg) remains 
 **Links and downloads**
 
 - [x] CS 420 coursework → `classes/computing.html#grading-calculator`
-- [x] All demos → `index3.html#demos`
+- [x] All demos → `index.html#demos`
 
 ### [Pet Simulator](portfolio-source/demos/pet-simulator/index.html) · Done
 
@@ -649,7 +658,7 @@ The [proposed schematic](portfolio-source/assets/pedal/lm324-pedal.svg) remains 
 **Links and downloads**
 
 - [x] CS 420 coursework → `classes/computing.html#pet-simulator`
-- [x] All demos → `index3.html#demos`
+- [x] All demos → `index.html#demos`
 
 ### [Survival RPG](portfolio-source/demos/rpg/index.html) · Done
 
@@ -661,7 +670,7 @@ The [proposed schematic](portfolio-source/assets/pedal/lm324-pedal.svg) remains 
 **Links and downloads**
 
 - [x] CS 496 coursework → `classes/computing.html#cs496`
-- [x] All demos → `index3.html#demos`
+- [x] All demos → `index.html#demos`
 - [x] Source on GitHub → [https://github.com/Ky13r13/cs496-rpg](https://github.com/Ky13r13/cs496-rpg)
 - [x] Portfolio repository → [GitHub](https://github.com/Ky13r13/portfolio)
 - [x] open the local demo → `http://127.0.0.1:4173/demos/rpg/index.html`
@@ -677,7 +686,7 @@ The [proposed schematic](portfolio-source/assets/pedal/lm324-pedal.svg) remains 
 - [ ] Open deep links directly and reload. Check sticky navigation offsets, logo, footer, home links and section returns on every page.
 - [ ] Test a cold load on slow mobile data. Inspect network and console for failed assets, fonts, scripts, styles, WebAssembly, API requests and media. Check loading delays and layout shifts.
 - [ ] Inspect search and social previews for the application URL. Check title, description, thumbnail, favicon, HTTPS and indexing settings.
-- [ ] Open the final résumé and LinkedIn links from another device. Walk through one relevant project, its evidence and Contact without signing in.
+- [ ] Open the GitHub and LinkedIn profile links from another device. Walk through one relevant project, its evidence and Contact without signing in.
 - [ ] Record the reviewed URL, commit, date, browser/device and remaining issues below.
 
 | Page | Issue | Priority | Retest result |

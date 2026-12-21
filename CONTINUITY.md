@@ -1,10 +1,12 @@
 ## Snapshot
 
-The buildless portfolio opens at `portfolio-source/index3.html`. The landing page has a steerable WebGL Graphite Prism banner (`portfolio-source/glass/`, mounted by `assets/liquid/motion.js`), profile photo, and shortcuts to the Terran Orbital role and Local LLM desk robot. Projects opens with Oxiranyl followed by the biomimetic chamber. Coursework and the skills map share course records in `portfolio-source/assets/coursework.js`.
+The buildless portfolio opens at `portfolio-source/index.html`. The landing page has a steerable WebGL Graphite Prism banner (`portfolio-source/glass/`, mounted by `assets/liquid/motion.js`), profile photo, and shortcuts to the Terran Orbital role and Local LLM desk robot. Projects leads with the IMU gimbal and biomimetic chamber, followed by Oxiranyl and the maze robot. Coursework and the skills map share course records in `portfolio-source/assets/coursework.js`.
 
-Skills graph — permanent work in progress. Update evidence alongside project and course changes per `AGENTS.md`.
+The CAD section loads a self-hosted Three.js bundle on demand. After editing `tools/cad/viewer.js`, run `npm ci && npm run build` in `tools/cad`. The static site serves the checked-in bundle.
 
-All 15 project reviews complete, including the washer hose fitting. Pedal audio remains open. Lint review complete. Three C excerpts, dimensional arithmetic, experimental rational storage and the MATH 543 link are live locally. The graph has 55 nodes including ORBIS, reverse engineering and Ignition HMI. Reaction wheel portfolio review complete. Module testing succeeded and ORBIS analysis is ongoing.
+Skills graph — permanent work in progress. Update evidence alongside résumé, project and course changes per `AGENTS.md`.
+
+All 15 project reviews complete, including the washer hose fitting. Pedal audio remains open. Lint review complete. Three C excerpts, dimensional arithmetic, experimental rational storage and the MATH 543 link are live locally. The graph includes ORBIS, GD&T, Zemax OpticStudio and Jira. Reaction wheel portfolio review complete. Module testing succeeded and ORBIS analysis is ongoing.
 
 Survival RPG includes three stories with 42 endings and a route diagram. Optional AI generation uses tools/rpg/serve.py on port 4173. Tested with a mocked response.
 
@@ -27,7 +29,7 @@ See [SITE-INVENTORY.md](SITE-INVENTORY.md) for the 25 pages, skill evidence, cur
 
 ## Working set
 
-- `portfolio-source/index3.html`
+- `portfolio-source/index.html`
 - `portfolio-source/assets/feature.css`
 - `portfolio-source/styles/`
 - `portfolio-source/assets/liquid/`

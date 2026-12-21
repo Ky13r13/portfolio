@@ -8,26 +8,6 @@
     link.href = `mailto:${link.dataset.emailUser}@${link.dataset.emailDomain}`;
   }
 
-  /* ---------- STL turntable switcher ---------- */
-  const modelSwitch = document.querySelector('.model-switch');
-  if (modelSwitch) {
-    const modelButtons = [...modelSwitch.querySelectorAll('button')];
-    modelSwitch.hidden = false;
-    for (const button of modelButtons) {
-      button.addEventListener('click', () => {
-        for (const option of modelButtons) {
-          const figure = document.getElementById(option.getAttribute('aria-controls'));
-          const active = option === button;
-          figure.hidden = !active;
-          option.setAttribute('aria-pressed', String(active));
-          const video = figure.querySelector('video');
-          if (!active) video.pause();
-          else syncVideo(video);
-        }
-      });
-    }
-  }
-
   /* ---------- Muted loops play only while visible ---------- */
   const loops = [...document.querySelectorAll('video.autoplay')];
   const visible = new WeakSet();

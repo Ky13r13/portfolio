@@ -30,7 +30,7 @@
       for (const key of course.keys) {
         const skill = coursework.skills.get(key);
         const link = append(links, 'a', skill.label);
-        link.href = '../index3.html#skill-' + key;
+        link.href = '../index.html#skill-' + key;
         link.className = skill.branch;
       }
       if (course.url) {

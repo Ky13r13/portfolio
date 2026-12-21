@@ -1,0 +1,19 @@
+# Keep local credentials, personal documents and generated caches out of Git.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.gpx
+*.kml
+*.kmz
+id_ed25519
+id_rsa
+credentials.json
+secrets.*
+*resume*.pdf
+*Resume*.pdf
+*Resume*.tex
+*resume*.tex
+__pycache__/

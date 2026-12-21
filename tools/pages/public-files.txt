@@ -1,0 +1,191 @@
+b4ca1215ebb139c0b6323e5481bcd44ca6805634e067daf064a83797633bce56  assets/bio-mim/Design Day Poster.pdf
+ab672d8faf6a3b752057dadc97da70b35084039208e7151f6d7978dc71e89d5e  assets/bio-mim/chamber-2130.mp4
+430024a3baefd027bc1b3477c1e17136734d55eaba99281f7adb0dee95c16726  assets/bio-mim/chamber-2130.webp
+6bd43e43378dc2c473e9a7a9a93eff377f4e189ac3bbded41b171ab2c79cbc2e  assets/bio-mim/chamber-2133.mp4
+10ef7127e2b745747e9d38237a8a1905966aa7145f55bd30d617e022b6671ad0  assets/bio-mim/chamber-2133.webp
+2f16bb9280f1144306c3f7d7f5a50b888ca0d3f090b845726bd74833c4f86645  assets/bio-mim/chamber-2142.mp4
+5ade25170f5e3944c6b83c2eb38447be7a7d323c2cdd4a3f41b33dcdb186d6a4  assets/bio-mim/chamber-2142.webp
+7f1c941a91148a74a85ee2a8233bc433ecb021dd36e6bad9f4e8618dd9d234b3  assets/bio-mim/design-day-kyler.webp
+6e35b340ae4f2083a701863bb43b3ea41f76d01270176a908ec2e114e25fa4fb  assets/bio-mim/design-day-poster.webp
+4cee2a37d4cbb9ede7b2cb30fc263db93668c9f80836c9cfd02af08e42e3291b  assets/bio-mim/design-day-setup.webp
+ad9c9073d4072866a919aca8a76934dbf8f114b08aef27fe9b65e73098742fa7  assets/bio-mim/design-day-team.webp
+f8dc3e3d45c5b40a82315d02fb6a14fb4429cfd508503500b7878599e4ef61f2  assets/bio-mim/drawingidea.png
+5a4fe32063cbd1c98c7d72b3a003ab479933a162349e51dbf4f905098bfa8fb3  assets/bio-mim/final/coating.webp
+1c780139a4ae873d246f6cde993d809967f31b2eab744b07c0deee19dbaba149  assets/bio-mim/final/cores.webp
+d6a62faa41dc8488797aca06fdb6fb41e47f5acad4f6ab79b9888ee61adab78e  assets/bio-mim/final/gel.webp
+bfe5060f18df767ed4a2972f609d6cf00a8087444ca92a818d020af21a3e3f65  assets/bio-mim/final/hydrogel-stiffness.png
+02789056b80aa63ce1e61807e4419c254cacef34fc56afac9e5e7c86f38a8e23  assets/bio-mim/final/panels.webp
+420314c064eae2d7806c8db2cd4a096e173c67d55099bf047626b5d12ca76c34  assets/bio-mim/final/procedure-preview.png
+3351359161007839dda02a79995070846807ed9f173afed7983a1b8d81dfe5ad  assets/bio-mim/final/procedure.pdf
+385c427e97b88978f31e9c9055cd0e33646e640bc390579541e4ac910e8e37de  assets/bio-mim/final/report-preview.png
+a09c7d39dac25c66fcb49bf75e7bcbdf24194479299f1c311bd158ffbb76e6e6  assets/bio-mim/final/report.pdf
+0e820a34651f7dcf96bdc08949e798459fef622b14c374eaef43e4cdcfa7f234  assets/bio-mim/final/silicone-stiffness.png
+9367ffe037cddb885215a32de45b39677721ca2ec165ba0428a11fcb5b8c25a0  assets/bio-mim/final/vessel.webp
+267a84fbdb6bdaf8f2b78607034063a0ac6733bf58e6b7ce153505552e957255  assets/bio-mim/finished-chamber.webp
+575342bf8f3e2f657646717c919aba3128b9962481234308b16a6b8c899aedd3  assets/bio-mim/vessel-detail.webp
+405c3213e56b508bfff0313a8d83f620103fc37288d47c36f4f7c6c3683f133c  assets/cad-viewer.js
+text  assets/cad.js
+text  assets/coursework.js
+text  assets/curriculum.js
+text  assets/feature.css
+56ab951ba5eed4e96ab5c6ae8c7b1cc5231809fd80a8da7622c810f82a1c352c  assets/imu-gimbal/PID_Controller.ino
+4d23c9008e5efb168011c06314cea223082a7afa68382ccf4c705a81fa660ec8  assets/imu-gimbal/arduinotest.ino
+bc5c39cfd936c80716cdbda337f0bf1af2fca7a5275d7117de8592996d34408c  assets/imu-gimbal/build-almost-working.mp4
+1fd66cd6411005189d94c3622c84e152968417b6d22d16fa0b05b196818e1ce4  assets/imu-gimbal/build-almost-working.webp
+314fbd91fe87e90f372b11bfb552b64cf1cd7ba6fbbde9dfa9a8b56ca0c51244  assets/imu-gimbal/build-final-working.mp4
+7aaaf96e4d96c45d3b9f6a2a5eba556e96a5ebaed0a41f5bbe808e2dfd5abb8a  assets/imu-gimbal/build-final-working.webp
+bd30355173dd6d9d899f8892d964fe0549ffb03df103afb00f49066ea2ef97ca  assets/imu-gimbal/build-firmware-upload.mp4
+5a2808bc31eef46702d1d40c28af880ab11a6c28bf9c6ef4bd0828bbac184ea9  assets/imu-gimbal/build-firmware-upload.webp
+a01e0a6bbf72f3334edfacf5f06dbb1a081fa785178d001a2949caef36aeb95d  assets/imu-gimbal/build-first-pid.mp4
+ef565577f6ce7ecfc4e6a37afe9138babea362de3623766815036dd0d7a0c058  assets/imu-gimbal/build-first-pid.webp
+d7f099af680bc77db2d17c672c5703b69dd52dd7e1e00f2e2171572e6874b36a  assets/imu-gimbal/build-soldering.webp
+text  assets/liquid/motion.js
+text  assets/liquid/surface.css
+2eea2be61dc593452c0d326d81595143652c698d3a568df59bc31b28bd31bf04  assets/math-543/MATH - 543 - Numerical Matrix analysis/FinalExam/M543_Final.pdf
+3a5e84a0bf016011378f2bcd069058fd385f55000583becefdb3d7da66a8c347  assets/math-543/MATH - 543 - Numerical Matrix analysis/FinalExam/Math Final Code.pdf
+f085af0518396f183fe03c2e0b0b22d350c546db719fa767e5334248f7f635b0  assets/math-543/MATH - 543 - Numerical Matrix analysis/FinalExam/final.m
+98e2e8621e15e26394dadcb99d1c79d549c0736f2aedfaaf52217b30415f17c7  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW2/HW 2.py
+f998328157c01180177788ebdd900146e1ed8346f82e1146375c76bd230cf7cf  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW2/Math543_HW2_Complete_KylerBock.pdf
+1136195820443dace967cc12faba19b58ebca5d41ecebf73aefe6941625716db  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW3/HW3-GS-Process.py
+fe62519bb388fb98ec2cd6bd770b5f70ffb2474c808f78288ed4f8459ee854e5  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW3/M543_Hw3.pdf
+f9fac2cebebfdb14961703915a1db0fb16c4dbbb767e2f6740fa84ebd5d7da1f  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW4/Diagonal Elements of R for CGS and MGS Experiment 2.png
+a8d1fd41fbc18f3d2fde03a9dae82146317da6c8c3a5080a3d79d3945078f738  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW4/HW4.py
+48631e455a89191c8ab70e2a8c0ba1b9239ad0955d8b7299704c84a4b661d10b  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW4/M543_Hw_4.pdf
+ba15ae801df4f32a681241660760a4bdca3a8d11a2105828bd4224cb43030d06  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW5/HW5.py
+eaba54d9d0d8961e09309d7a95c8448589e648395f5bcf828b818f8fb9bff04c  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW5/M543_Hw5.pdf
+1e7618e72f95711692edff77bb2a327c0346c0e602c3860675af3ad1e6956ba1  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW5/fig2.png
+af841411fb3057f942cfc603522a4cd119120e5cb1e13c503bb917d02a0c8eae  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW5/hw5.m
+dd6ba837cc904330e4b61479cc904639fc520a0c5e63cd6c7a21deff7b862716  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW6/hw6.m
+9a96dc2edcbf515187bcb7819c0dff95faea92343bff7e0cbc532438e6930809  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW6/hw6complete.pdf
+4820c685e3d54afd96049e89b5449d307b501d92e98923c459b9a24ab388be00  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW6.5/homework6_5_FIXED.m
+01a803e59d34bb50d6d4e42ac38060e6615dafcb6880a3bdd65e02dd063abf32  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW6.5/hw_6_5.pdf
+c11160977f7f256eed73cecabab6ac1368319b321111584e6fa59024d72876e5  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW7/hw7.m
+b253b95198540b9d8873c392d333e396f453a7725930c3372e9e07385a06833a  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW7/hw7last.jpg
+678420ddb806b3124a1ab7255a55094b994305e538c37af77870b1892cd49383  assets/math-543/MATH - 543 - Numerical Matrix analysis/HW7/hw_7-2.pdf
+c4e37c1a9dc95a48ac2008e555519aceef26bbe5975cce6050a499b243703ae1  assets/math-543/plots/angles.svg
+66be6884252bb6d6a989097cbb31ef72171984b2ca115feebcaf692cac6fef65  assets/math-543/plots/growth.png
+ecd41e4832bfb592de8ab09b69315574d09c12eb827ad0b7bc3bd93f64c31f93  assets/math-543/plots/svd.png
+f84d3c543a4378aba5588b80f9d123166fb71afc2e69e93b108eba537d8abf3e  assets/maze-car/Car.mp4
+52dc150b97137a3be0178e6301438c50a6eb909ff1f481a20d97a5830600ca61  assets/maze-car/build-assembly.webp
+46d54a84d1122a2163ad546842715f8200a01790931d1a021997423e0f550ec1  assets/maze-car/build-testing.webp
+0176b1be537b07e800d37e8591eff10822b41cb414698f8373eeb12871ccc30b  assets/maze-car/build-ultrasonic.webp
+bbf0e4e48c704fd1cf7f7ce2ec19d8d9c6d881545363702268f690ebef56bc8f  assets/maze-car/car_code/car arduino
+faaec67c550d19fa16003d733fdd9bcccac811707297b1851a348c59b116e8e7  assets/maze-car/car_code/python ctrl code
+7c31797972ac03b7a8fcd759b0674055de8ec13e43c245d1e3339724f0006ae0  assets/me-314/ME - 314 - Mechanical Component Design/ME 314 - Gearbox Group Design/Accessory Shaft Fatigue Calculations .pdf
+06d244d9fa1c37f36228a411dfa31b2fd5edbfc3879e097750256e29e1e1c9bc  assets/me-314/ME - 314 - Mechanical Component Design/ME 314 - Gearbox Group Design/ME 314 GEARBOX FINAL DESIGN REPORT .pdf
+0976c7b98beffe9568e338f6f152456f37fc8cbf1d4c8d5a2b94092489f6396b  assets/me-314/ME - 314 - Mechanical Component Design/ME 314 - Torsion Bar Individual Design/ME_314_SPRING_2025_INDIVIDUAL_REPORT.pdf
+dd7e695b8282006e595b57431578fb467328496dce400c1f680e5cad5d84442f  assets/me-314/ME - 314 - Mechanical Component Design/ME 314 - Torsion Bar Individual Design/matlab analysis/MAIN.m
+bdae708483d382c5412d12b6df0c91ac5e6e5146342a5121643af54fa2b02187  assets/me-314/ME - 314 - Mechanical Component Design/ME 314 - Torsion Bar Individual Design/matlab analysis/Material.m
+4acf83350eaf9c95e2d76eb0d3476b6ce4911a3acaa643db46b9a612ce8ced6f  assets/me-314/previews/fatigue.webp
+e10e26452f7160887d3a0809e2022a2f4492b164dd5403e25f497c33d90e7861  assets/me-314/previews/gearbox.webp
+04d588f3a93513a8e6de5213e45b6f770de0a47bbc78d97ea29999f6086fb13f  assets/me-314/previews/layout.webp
+ed061326bd1c3c7809903a63179990025d1d8114f0a52d74f613b9091bb4c35f  assets/me-314/previews/shaft.webp
+f2b8fca17bb53498366430f8c8d963664580f9e70abac3f5ffce1d204eb6c2f1  assets/me-314/previews/suspension.webp
+86bbd2ae625c4e22e64fafdbca26801132459b88416bf33a3f3e19a0984847eb  assets/me-314/previews/torsion.webp
+44cb908e0118b98a36425d30ea74b774489f1229e2fa981eaee55ad9fc0e7e56  assets/old-metal-foundry/cast-ingots.webp
+95fa935243ad3c92da558b375641c6a7708a1960fbc503d76880c7b4eff7205e  assets/old-metal-foundry/foundry-cover.webp
+b54a011e18ed6bee26948edc55b36ecda88c557f03b660631e671cdb23e5b715  assets/old-metal-foundry/foundry-exterior.webp
+46b12515ba70e510a66276742641b4cf5820e3082ee94161f87e4df137704bda  assets/old-metal-foundry/foundry-interior.webp
+a43d256a003e257016c898f9bf6393c02675b404a5faa076df2332723287c8d2  assets/oxiranyl/cloud.mp4
+6f99ee5c3a5d0da1f8d28904853f91c0578395ba0da33e4dee85f4142bb8c367  assets/oxiranyl/cloud.webp
+7e90a288ef45554206f264c2c97a58259303a6f7b2b0c0e31c3d2072aa72c936  assets/oxiranyl/sticks.mp4
+52635ec892b9ed6f99dc31c93ad65b43c7bbc4443fc92452161adb0bd9e3b6b0  assets/oxiranyl/sticks.webp
+142767e4ad1c5f18f2fdc6ea4a27bedfda55bf0dd50cee3c394393d6d5727249  assets/oxiranyl/thermal-all.webp
+bd896230864354cac82bb6384b70eb4261c3de1c1427c91747cbfff57b5cc49d  assets/oxiranyl/thermal-leaders.webp
+eea9c6e3c8cb074e684011217467377613b74af9bb2df2bbb90e7a21cd9a7121  assets/oxiranyl/thermal-sticks.webp
+fb11746bf790b336a82b03973463853b987525092198aac553530c571bf523e8  assets/pedal/breadboard.jpg
+1874a02eed3f5dff2383aa6ce7cdd14e7ca8f56fcaddc8d665646074ebeaa36e  assets/pedal/lm324-pedal.svg
+text  assets/permission-demo.js
+text  assets/portfolio.css
+text  assets/portfolio.js
+342b211092f220bfe9a76a4d8bfa51c8db1a0e9fa5cf30ee589bb858c9ce4438  assets/showcase/fin-spar-cad.webp
+07a0c3b4fa3c5403997c3f0bbc9a73a669a9f11d3a240d144406076a3ab165e2  assets/showcase/fin-spar.webp
+eb71452a829b028df19253b3de8c9b03ddf7b2e47f3a18c60674c05d152a55ed  assets/showcase/gimbal.mp4
+e084051401607f835b881a0a7b7b69697130383e28795879faaff164fb8bcc72  assets/showcase/gimbal.webp
+0003398b50916900915c99e9399ad4ff8970d23edf004e6c02ce97c1a5450f5a  assets/showcase/headlight-ring-r6.stl
+b85d36c706603f9c8fe79a1af042193e7738b7e2afe4daea45fb174d38c2d909  assets/showcase/jeep-build.webp
+9989c89f6a0a2d70c02f92e959eb3452c72cbf913d41e39db6356f5ef3a825b2  assets/showcase/jeep-cad.webp
+4341eed3096f5c590830ed4a3155db21359d06c1a336567bde0fd8d9389f4434  assets/showcase/jeep-front-installed.webp
+8d6a6ae9822219c0ef137bbcfefd685d29f834ab919fbf0ddb3de1af33f8d887  assets/showcase/jeep-headlight-opening.webp
+5f5d56d8e4098ffadbae5f87c1b1ff2534b2c7a47e82d546e755e2f8a1c6ed8e  assets/showcase/jeep-installed.webp
+f93b61cbe3f40fe55db932a7c878c44309249fb24311b0b5c1d240a5d131f7dd  assets/showcase/jeep-solidworks.webp
+f4751af28439c4ec1fe4d198d4b9f5f87a4e6d53318d6c1fe84e46c77bcb7f46  assets/showcase/math-conditioning.webp
+499eae3b5c4f5d264ead4f17084826e61478a53908587b6d910f9c70763e7287  assets/showcase/maze.webp
+2fe0fb99ca1fe9d17e6eccfba96fa2f199d86987614e3cb5290cc5fe758d70a8  assets/showcase/portrait.webp
+9116c235df5d5ab0def52bb229a490e08d8c92c64a80bf2f26bb4ec3b5231187  assets/showcase/quantum-circuit.webp
+a08ec2b7dc216c56039b07d23754c0e32f2f1290322d1b370bcc5857729709a5  assets/showcase/running.webp
+afe3806ce26211d9c1df4fb8882164420fd278f0b834be4c867ba66d5fbc9cb6  assets/showcase/washer-hose-fitting.stl
+text  assets/skills.css
+text  assets/skills.js
+2039b70922bf0d91f903dfe32598a91515f6556d3497e6077769284d7b8bf842  assets/visuals/actuator-workflow.webp
+954f2cfb3389c870c1d42dacd9fffd0a21e3fd44f73388f8409209be4ebffa1d  assets/visuals/desk-eyes.svg
+83f2d36a32886a320f309d790c4cb510e7eed6d949d04690df08bfe2c7734cea  assets/visuals/gearbox-layout.webp
+97a042931b70e61cfdcaf22dcc1191709efb863bd4a01390bad81bef47d02a88  assets/visuals/gimbal-wiring.webp
+af00a10ba5cf751ee68618e202c4198883f77557c3ae4ec99427f8e351d4e050  assets/visuals/headlight-ring.mp4
+7f68b11282c2137d6c7c8980411da1983f250b380fa4256cf2dfecf6b76089b8  assets/visuals/headlight-ring.webp
+eb659a3fe5338556bd20a84e9ef280fa50465141f4b0352218504997804dfca7  assets/visuals/pallet-concept.webp
+7352fc1911ac3cdd2df6510f83f78e81bf334d3ca72d59e511fdcde14a7cdf8b  assets/visuals/pedal-clipping.webp
+caae3e98cad797e27d1edd312a0c8ecd091ebd08b7c354c263fcecc46385cfe6  assets/visuals/rate-table.webp
+9c6af60ba6d7edf5f96d8e4ca3cd9ec5d173ce8827b803083249f25e81b8ffee  assets/visuals/torsion-assembly.webp
+4108460973cc0ece798ef1caaf264ea1a66d8ee8b24ced67df4a44afa1a1b4f7  assets/visuals/washer-fitting.mp4
+52e9f6e8ba9739da6e65b02e7deecfc22e3ee73c574589ad82fac110f51fadd3  assets/visuals/washer-fitting.webp
+text  classes/computing.html
+text  classes/curriculum-skills.html
+text  classes/math543.html
+text  classes/me314.html
+text  demos/blackjack/blackjack.js
+ddec1fe111d919f8fae3b6f99327dae1474b40b5f8c4cff80dd77f74bbe27c88  demos/blackjack/engine.js
+text  demos/blackjack/index.html
+text  demos/demo.css
+2c42714d8841ad9d5e72f0abf2c2269c4d36f0b316a0a9c0e65b8f3a92732079  demos/glass/activity.png
+text  demos/glass/demo.js
+text  demos/glass/glass.css
+text  demos/glass/index.html
+93295a18f138684b2619f1ffe5fea94ed1db190dfc6ecd07f61005c3ca684431  demos/glass/results.png
+db7f7048531372702957d7fa2d2fbecb898830e8626890b936ea1ec1bd231966  demos/grading-calculator/engine.js
+text  demos/grading-calculator/grading-calculator.js
+text  demos/grading-calculator/index.html
+f64d7a6513c5cc83b7da036d1e5d073be912d0a949909c8c49d7070347c0e056  demos/pet-simulator/engine.js
+text  demos/pet-simulator/index.html
+text  demos/pet-simulator/pet-simulator.js
+text  demos/rpg/index.html
+text  demos/rpg/rpg.css
+text  demos/rpg/rpg.js
+text  demos/rpg/stories.js
+text  demos/rpg/tree.js
+text  glass/gpu.js
+text  glass/index.js
+text  glass/magnet.js
+text  glass/options.js
+text  glass/shaders/electric-field.js
+text  glass/shaders/magnetic-glass.js
+text  glass/shaders/material.js
+text  glass/shaders/optics.js
+text  glass/shaders/spectrum.js
+text  glass/shaders/studio.js
+text  glass/shaders/surface.js
+text  glass/shaders/water.js
+93e468b3b0f43eda12df4f166691a2863dcc268094e96875e0e079b6ea74dc2c  images/IMG_6881.jpg
+text  index.html
+text  projects/actuator-analysis.html
+text  projects/bio-mim.html
+text  projects/claude-sdk-gui.html
+text  projects/desk-robot.html
+text  projects/fin-spar.html
+text  projects/imu-gimbal.html
+text  projects/jk-jeep-mt.html
+text  projects/lint.html
+text  projects/maze-car.html
+text  projects/old-metal-foundry.html
+text  projects/oxiranyl.html
+text  projects/pallet.html
+text  projects/pedal.html
+text  projects/rate-table-controller.html
+text  projects/washer-hose-fitting.html
+text  styles/bio-mim.css
+text  styles/claude-sdk-gui.css
+text  styles/curriculum.css
+text  styles/me314.css
+text  styles/oxiranyl.css
+text  styles/project-detail.css
+text  styles/site-theme.css
