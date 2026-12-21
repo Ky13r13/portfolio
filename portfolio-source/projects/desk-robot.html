@@ -18,25 +18,34 @@
     <nav aria-label="Main navigation"><a href="../index3.html#personal-projects">Back to projects</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
   </div></header>
   <main id="main" class="case-main">
-    <p class="label accent">Personal build / In progress</p>
+    <p class="label accent">Personal build / Early prototype</p>
     <h1>Local LLM desk robot</h1>
-    <p class="case-lead">A small desk-assistant concept with OLED displays and a language model running locally on a GTX 1080 Ti.</p>
+    <p class="case-lead">I wanted a desk assistant with a little personality. I liked the idea of asking a question and seeing a pair of eyes turn toward me. I’m starting with the face and motion, then I’ll connect them to a small language model running on my desktop.</p>
     <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#concept">Interface and compute</a><a href="#status">Where the build stands</a></nav>
-    <div class="case-body">
-
-    <section id="concept"><h2>Interface and compute</h2>
-<p>The project notes describe using OLED screens as the robot’s visible interface and the existing desktop GPU for model inference. Keeping those responsibilities distinct makes it possible to prototype the display behavior independently of the model runtime.</p>
-
-      <figure class="evidence-figure">
-        <a href="../assets/visuals/desk-concept.webp"><img src="../assets/visuals/desk-concept.webp" alt="Concept diagram linking a GTX 1080 Ti computer to an OLED face" loading="lazy" decoding="async"></a>
-        <figcaption>Proposed architecture. The desktop handles model inference and the small display gives the assistant a visible state.</figcaption>
-      </figure>
-</section>
-    <section id="status"><h2>Where the build stands</h2>
-<p>The portfolio records the concept and intended hardware. The supplied materials do not establish a working assistant, a selected model, or measured response times. A useful first milestone is a desktop process that generates a response and a bench display that presents its state.</p>
-    </section>
-    </div>
+      <nav class="case-nav" aria-label="On this page"><a href="#concept">A face with four expressions</a><a href="#motion">Turning in place</a><a href="#telemetry">Motion data over Wi-Fi</a><a href="#status">Enclosure and local AI</a></nav>
+      <div class="case-body">
+        <section id="concept">
+          <h2>A face with four expressions</h2>
+          <p>I wrote a MicroPython eye class for the ESP32-CAM that draws two eyes on a 128 × 64 pixel SSD1306 OLED. I can shift the neutral eyes around the screen to change where the robot looks. For other expressions, a few straight lines do the job.</p>
+          <figure class="evidence-figure">
+            <a href="../assets/visuals/desk-eyes.svg"><img src="../assets/visuals/desk-eyes.svg" alt="OLED eye designs in reading order, neutral, happy, dizzy and angry"></a>
+            <figcaption>Neutral, happy, dizzy and angry. I’ve drawn these previews using the coordinates in <code>eyes.py</code>.</figcaption>
+          </figure>
+        </section>
+        <section id="motion">
+          <h2>Turning in place</h2>
+          <p>The robot will stay in one spot on my desk and turn in place. For manual control, I mapped the joystick’s horizontal axis to a servo angle between 0° and 90°. The ESP32-CAM sends the servo a 50 Hz signal with a pulse width between 1 and 2 milliseconds.</p>
+        </section>
+        <section id="telemetry">
+          <h2>Motion data over Wi-Fi</h2>
+          <p>My ICM-20948 driver scans the I²C bus and checks the sensor’s identity before reading acceleration and angular velocity on all three axes.</p>
+          <p>I also wrote a Wi-Fi access point routine for the ESP32-CAM and a Python receiver for my desktop. The sender packages each reading with a timestamp and sequence number and sends it over UDP. I have that path disabled in the current joystick control loop.</p>
+        </section>
+        <section id="status">
+          <h2>Enclosure and local AI</h2>
+          <p>I’m designing the enclosure and developing the controls and expressions separately. I plan to run a small language model on my GTX 1050 Ti and use its responses to drive the robot’s expressions. I haven’t connected the model to the hardware yet.</p>
+        </section>
+      </div>
     </div>
   </main>
   <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>

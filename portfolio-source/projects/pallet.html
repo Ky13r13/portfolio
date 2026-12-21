@@ -19,26 +19,33 @@
   <main id="main" class="case-main">
     <p class="label accent">Tesla / Equipment engineering</p>
     <h1>Modular material pallet</h1>
-    <p class="case-lead">An adjustable, stackable pallet designed to accommodate different material sizes in a manufacturing environment.</p>
+    <p class="case-lead">I took over an adjustable pallet design at Tesla and brought it into production. One pallet could hold several sizes of sheet metal blanks. By the end of my internship, we’d received a shipment of 20 pallets.</p>
     <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#problem">Standardizing the fixture</a><a href="#analysis">CAD, simulation, and fabrication</a><a href="#integration">Equipment integration</a></nav>
-    <div class="case-body">
-
-    <section id="problem"><h2>Standardizing the fixture</h2>
-<p>An adaptable pallet can support multiple material sizes without introducing a different pallet design for every setup. I modeled adjustable clamping and considered stacking, equipment clearance, and how technicians would assemble and handle the pallet.</p>
-    </section>
-    <section id="analysis"><h2>CAD, simulation, and fabrication</h2>
-<p>I developed the design in SolidWorks and evaluated the structure in ANSYS. The simulation helped inspect the load path and evaluate candidate geometry before fabrication. I worked with technicians on welding and assembly to connect the design assumptions with what could be built and handled on the floor.</p>
-    </section>
-    <section id="integration"><h2>Equipment integration</h2>
-<p>I integrated SICK sensing with PLC logic for interference detection. The fixture and control logic address complementary parts of the same problem. The geometry establishes clearance, while the detection logic adds a check during equipment operation.</p>
-
-      <figure class="evidence-figure">
-        <a href="../assets/visuals/pallet-concept.webp"><img src="../assets/visuals/pallet-concept.webp" alt="Concept illustration of an adjustable pallet with side clamps and a clearance sensor" loading="lazy" decoding="async"></a>
-        <figcaption>Functional illustration. The clamps locate the stack, and a separate sensing path checks equipment clearance. The drawing is schematic.</figcaption>
-      </figure>
-</section>
-    </div>
+      <nav class="case-nav" aria-label="On this page">
+        <a href="#problem">Adjustable clamps</a>
+        <a href="#analysis">Stacking under load</a>
+        <a href="#integration">Clearance sensing</a>
+      </nav>
+      <div class="case-body">
+        <section id="problem">
+          <h2>Adjustable clamps</h2>
+          <p>The production floor had a mix of older pallets sized for different sheet metal blanks. The challenge was to let a technician reposition the clamps for a different stack and lock them securely in place.</p>
+          <p>Each clamp could slide along a channel in the pallet. Loosening a bolt at the top of the shaft freed the clamp to move. Once the clamp was against the stack, tightening the bolt pressed the slotted base against the channel and locked the clamp in position.</p>
+          <figure class="evidence-figure">
+            <a href="../assets/visuals/pallet-concept.webp"><img src="../assets/visuals/pallet-concept.webp" alt="Concept illustration of an adjustable pallet with side clamps and a clearance sensor" loading="lazy" decoding="async"></a>
+            <figcaption>Concept sketch. The arrows show how the clamps adjust to the stack width. The dashed line represents the laser beam used to check clearance.</figcaption>
+          </figure>
+        </section>
+        <section id="analysis">
+          <h2>Stacking under load</h2>
+          <p>Could a pallet carrying a stack of blanks support another loaded pallet above it? I calculated the weight of the blank stacks and used those loads to evaluate the stacked configuration.</p>
+          <p>I brought part of the existing design from Autodesk Inventor into SolidWorks and used ANSYS to study how the load passed through the structure. I also worked with technicians on welding and assembly.</p>
+        </section>
+        <section id="integration">
+          <h2>Clearance sensing</h2>
+          <p>I integrated SICK laser sensors with the equipment’s programmable logic controller (PLC). When an object interrupted a beam, the sensor sent a signal to the PLC so the equipment could detect an obstruction.</p>
+        </section>
+      </div>
     </div>
   </main>
   <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>

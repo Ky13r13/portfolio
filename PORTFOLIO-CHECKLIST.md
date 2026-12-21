@@ -11,7 +11,7 @@ Browser behavior, public access, file contents and claims still need review. Use
 - [ ] Open the exact URL from the résumé in a signed-out mobile browser. Confirm it lands on the portfolio. The local entry is `index3.html`, so check the domain root separately.
 - [ ] Give someone 15 seconds on the homepage. Ask which roles you want, what you built and how they would reach you. Record anything they missed.
 - [ ] Compare job titles, dates, locations, degrees, current projects and contact details with the résumé and LinkedIn. Decide whether to offer a public résumé download.
-- [ ] Clear employer and team material for public use. Check photos, screenshots, test data, CAD, source code, student information, PDF metadata and ZIP contents. Remove sensitive details and credit collaborators.
+- [ ] Clear employer and team material for public use, including the gyro cycle times. Check photos, screenshots, test data, CAD, source code, student information, PDF metadata and ZIP contents. Remove sensitive details and credit collaborators.
 - [ ] Confirm the deployment excludes private source trees, keys and local configuration. Check what visitors can download directly.
 
 ## How to check each page
@@ -36,7 +36,7 @@ Open every listed link signed out. Inspect downloads, including each archive mem
 - [ ] About me
 - [ ] Outside engineering
 - [ ] Projects
-- [ ] Oxiranyl
+- [x] Oxiranyl
 - [x] Biomimetic test chamber and materials research
 - [x] Two-axis IMU gimbal
 - [x] Maze-solving robot
@@ -44,7 +44,8 @@ Open every listed link signed out. Inspect downloads, including each archive mem
 - [ ] More projects
 - [ ] Experience
 - [ ] Terran Orbital Associate Mechanical Engineer · Optics and Sensors August 2026–Present · Irvine, CA
-- [ ] Star tracker qualification
+- [ ] Laser focuser and star tracker qualification
+- [ ] Star field simulator redesign
 - [ ] Sensor test automation
 - [ ] IMU qualification and fixtures
 - [ ] Mechanical development
@@ -54,7 +55,9 @@ Open every listed link signed out. Inspect downloads, including each archive mem
 - [ ] Hardware and documentation
 - [ ] Tesla Equipment Engineering Intern August 2025–January 2026 · Fremont, CA
 - [ ] Manufacturing tooling
-- [ ] Measurement and reverse engineering
+- [ ] Stack height measurement
+- [ ] Pallet tracking
+- [ ] Reverse engineering
 - [ ] Production data
 - [ ] Parker Aerospace Design Engineering Intern · Military Flight Controls Division May–August 2024 · Irvine, CA
 - [ ] Service data analysis
@@ -97,9 +100,15 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] I²C sensor debugging
 - [x] Software
 - [x] Python & test automation 5/5
+- [x] Multithreading · [Concurrent testing on the rate table](portfolio-source/projects/rate-table-controller.html#threads)
+- [x] Rust desktop development · [Oxiranyl · Native Windows executable](portfolio-source/projects/oxiranyl.html#desktop)
+- [x] GPU computing · [Oxiranyl · CUDA and Vulkan](portfolio-source/projects/oxiranyl.html#gpu)
+- [x] Scientific visualization · [Oxiranyl · Interactive pose heatmap](portfolio-source/projects/oxiranyl.html#heatmap)
+- [x] Shader programming · [Oxiranyl · WGSL volume rendering](portfolio-source/projects/oxiranyl.html#shaders)
+- [x] C programming · [Lint · Checked multiplication](portfolio-source/projects/lint.html#prototype)
 - [x] C++ & object-oriented design 4/5
 - [x] Data analysis & SQL 3/5 (includes SQLite)
-- [x] Numerical modeling 3/5
+- [x] Numerical modeling 3/5 · [Oxiranyl · Gaussian weighting](portfolio-source/projects/oxiranyl.html#weighting)
 - [x] MATLAB
 - [x] Numerical linear algebra
 - [x] Graph traversal
@@ -127,19 +136,19 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [ ] Skills → `index3.html#skills`
 - [ ] Contact → `index3.html#contact`
 - [ ] Associate Mechanical Engineer at Terran Orbital → `index3.html#terran-orbital`
-- [ ] Local LLM desk robot → `projects/desk-robot.html`
-- [ ] Oxiranyl: view docking visualization project → `projects/oxiranyl.html`
+- [x] Local LLM desk robot → `projects/desk-robot.html`
+- [x] Oxiranyl: view docking visualization project → `projects/oxiranyl.html`
 - [ ] Biomimetic test chamber: view project → `projects/bio-mim.html`
 - [ ] Two-axis IMU gimbal: view project → `projects/imu-gimbal.html`
 - [ ] Maze-solving robot: view project → `projects/maze-car.html`
 - [ ] JEEP JK HEADLIGHT MOUNT → `projects/jk-jeep-mt.html`
-- [ ] Washer hose fitting → `projects/washer-hose-fitting.html`
+- [x] Washer hose fitting → `projects/washer-hose-fitting.html`
 - [ ] Fin spar → `projects/fin-spar.html`
 - [x] Gain & distortion pedal → `projects/pedal.html`
-- [ ] Lint: dimension-aware language → `projects/lint.html`
+- [x] Lint: dimension-aware language → `projects/lint.html`
 - [ ] Homemade metal foundry → `projects/old-metal-foundry.html`
-- [ ] Python rate table controller → `projects/rate-table-controller.html`
-- [ ] Modular material pallet → `projects/pallet.html`
+- [x] Python rate table controller → `projects/rate-table-controller.html`
+- [x] Modular material pallet → `projects/pallet.html`
 - [ ] Actuator failure analysis → `projects/actuator-analysis.html`
 - [x] Mechanical component design → `classes/me314.html`
 - [x] View full curriculum → `classes/curriculum-skills.html`
@@ -171,21 +180,21 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 
 - [ ] Inspect `assets/showcase/portrait.webp` and `images/IMG_6881.jpg`
 - [ ] Inspect `assets/showcase/running.webp`
-- [ ] Inspect `assets/oxiranyl/thermal-leaders.webp`
+- [x] Inspect `assets/oxiranyl/thermal-leaders.webp`
 - [ ] Inspect `assets/bio-mim/finished-chamber.webp`
 - [ ] Inspect `assets/bio-mim/design-day-poster.webp`
 - [ ] Inspect `assets/showcase/gimbal.mp4`
 - [ ] Inspect `assets/showcase/maze.webp`
 - [ ] Inspect `assets/visuals/headlight-ring.mp4`
-- [ ] Inspect `assets/visuals/washer-fitting.mp4`
+- [x] Inspect `assets/visuals/washer-fitting.mp4`
 - [ ] Inspect `assets/showcase/jeep-cad.webp`
 - [ ] Inspect `assets/showcase/fin-spar.webp`
-- [ ] Inspect `assets/visuals/washer-fitting.webp`
+- [x] Inspect `assets/visuals/washer-fitting.webp`
 - [x] Inspect `assets/pedal/breadboard.jpg`
-- [ ] Inspect `assets/visuals/desk-concept.webp`
+- [x] Inspect `assets/visuals/desk-eyes.svg`
 - [ ] Inspect `assets/old-metal-foundry/foundry-cover.webp`
-- [ ] Inspect `assets/visuals/rate-table.webp`
-- [ ] Inspect `assets/visuals/pallet-concept.webp`
+- [x] Inspect `assets/visuals/rate-table.webp`
+- [x] Inspect `assets/visuals/pallet-concept.webp`
 - [ ] Inspect `assets/visuals/actuator-workflow.webp`
 - [ ] Inspect `assets/visuals/gearbox-layout.webp`
 - [ ] Inspect `assets/showcase/math-conditioning.webp`
@@ -216,18 +225,22 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] Vessel expansion, silicone stiffness and hydrogel comparison with mouse brain tissue.
 - [x] Procedure and report previews, Design Day photos and full poster.
 
-### [Local LLM desk robot](portfolio-source/projects/desk-robot.html)
+### [Local LLM desk robot](portfolio-source/projects/desk-robot.html) · Done for now
 
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Interface and compute
-- [ ] Where the build stands
+- [x] Review opening copy, page title, navigation and return path.
+- [x] A face with four expressions
+- [x] Turning in place
+- [x] Motion data over Wi-Fi
+- [x] Enclosure and local AI
 
 **Links and downloads**
 
-- [ ] Skip to content → `projects/desk-robot.html#main`
-- [ ] Interface and compute → `projects/desk-robot.html#concept`
-- [ ] Where the build stands → `projects/desk-robot.html#status`
-- [ ] Concept diagram linking a GTX 1080 Ti computer to an OLED face → `assets/visuals/desk-concept.webp`
+- [x] Skip to content → `projects/desk-robot.html#main`
+- [x] A face with four expressions → `projects/desk-robot.html#concept`
+- [x] Turning in place → `projects/desk-robot.html#motion`
+- [x] Motion data over Wi-Fi → `projects/desk-robot.html#telemetry`
+- [x] Enclosure and local AI → `projects/desk-robot.html#status`
+- [x] OLED expression previews → `assets/visuals/desk-eyes.svg`
 
 ### [Claude SDK GUI](portfolio-source/projects/claude-sdk-gui.html) — Done
 
@@ -309,20 +322,24 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 
 - [x] Inspect `assets/visuals/headlight-ring.mp4`
 
-### [Lint: a dimension-aware language experiment](portfolio-source/projects/lint.html)
+### [Lint: a dimension-aware language experiment](portfolio-source/projects/lint.html) · Done
 
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] The idea
-- [ ] Current prototype
-- [ ] Open questions
-- [ ] Verify code excerpt beginning with `force = 98.1 [mass·length·time⁻²]`
+- [x] Review opening copy, page title, navigation and return path.
+- [x] Quantities in C
+- [x] Deriving force
+- [x] Fractional dimensions
+- [x] Rounding and MATH 543
+- [x] Verify C excerpts against quantity.h, quantity.c and test_numerical.c
+- [x] Check dimension sizes and rounding example against test output
 
 **Links and downloads**
 
-- [ ] Skip to content → `projects/lint.html#main`
-- [ ] The idea → `projects/lint.html#idea`
-- [ ] Current prototype → `projects/lint.html#prototype`
-- [ ] Open questions → `projects/lint.html#research`
+- [x] Skip to content → `projects/lint.html#main`
+- [x] Quantities in C → `projects/lint.html#idea`
+- [x] Deriving force → `projects/lint.html#prototype`
+- [x] Fractional dimensions → `projects/lint.html#fractions`
+- [x] Rounding and MATH 543 → `projects/lint.html#research`
+- [x] MATH 543 · Gram–Schmidt → `classes/math543.html#qr`
 
 ### [Maze-solving robot](portfolio-source/projects/maze-car.html) — Done
 
@@ -368,56 +385,57 @@ Update skill evidence with every project or course change. See [AGENTS.md](AGENT
 - [x] Black metal foundry shell with a round opening near the base → `assets/old-metal-foundry/foundry-exterior.webp`
 - [x] Two small, silver-colored pieces of cast metal held in a palm → `assets/old-metal-foundry/cast-ingots.webp`
 
-### [Oxiranyl — 3D Molecular Docking & Thermal Density Visualization](portfolio-source/projects/oxiranyl.html)
+### [Oxiranyl · 3D Molecular Docking & Thermal Density Visualization](portfolio-source/projects/oxiranyl.html) · Done
 
-- [ ] Choose every screenshot and verify the large image and caption. Play both views together and independently. Check hardware, timing and attribution against the linked PR and build.
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Native Rust desktop app with Vulkan and CUDA
-- [ ] Interactive docking score heatmap
-- [ ] Stick models and thermal density clouds
-- [ ] Docking scores and spatial overlap
-- [ ] Color · local score
-- [ ] Opacity · spatial overlap
-- [ ] Gaussian weighting by nearest atom
-- [ ] GPU and JavaScript volume rendering
-- [ ] Binding free-energy calculator
-- [ ] Windows and macOS build verification
+- [x] Choose every screenshot and verify the large image and caption. Play both views together and independently. Check hardware, timing and attribution against the linked PR and build.
+- [x] Review opening copy, page title, navigation and return path.
+- [x] Native Rust desktop app with Vulkan and CUDA
+- [x] Interactive docking score heatmap
+- [x] Stick models and thermal density clouds
+- [x] Docking scores and spatial overlap
+- [x] Color · local score
+- [x] Opacity · spatial overlap
+- [x] Gaussian weighting by nearest atom
+- [x] GPU and JavaScript volume rendering
+- [x] Binding free-energy calculator
+- [x] Windows and macOS build verification
 
 **Links and downloads**
 
-- [ ] Skip to content → `projects/oxiranyl.html#main`
-- [ ] View Merged Pull Request ↗ → [https://github.com/Snifim/oxiranyl/pull/2](https://github.com/Snifim/oxiranyl/pull/2)
-- [ ] A pink ligand extends beyond a cyan cloud in a gray protein cutaway. The grid… → `assets/oxiranyl/thermal-leaders.webp`
-- [ ] Colored stick models cross one another in the ABL kinase pocket. → `assets/oxiranyl/thermal-sticks.webp`
-- [ ] A cyan rank-one ligand sits inside the multicolored density cloud for all six… → `assets/oxiranyl/thermal-all.webp`
-- [ ] Oxiranyl → [https://github.com/Snifim/oxiranyl](https://github.com/Snifim/oxiranyl)
-- [ ] native desktop port → [https://github.com/Snifim/oxiranyl/commit/2fa6acdb83c095f49a213939e15494e35add1881](https://github.com/Snifim/oxiranyl/commit/2fa6acdb83c095f49a213939e15494e35add1881)
-- [ ] GeForce RTX 4070 SUPER desktop → [https://github.com/Snifim/oxiranyl/blob/2fa6acdb83c095f49a213939e15494e35add1881/docs/native.md](https://github.com/Snifim/oxiranyl/blob/2fa6acdb83c095f49a213939e15494e35add1881/docs/native.md)
-- [ ] my changes as Ky13r13 → [https://github.com/Snifim/oxiranyl/pull/2/files](https://github.com/Snifim/oxiranyl/pull/2/files)
-- [ ] Windows release build → [https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137050754](https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137050754)
-- [ ] Apple Silicon build → [https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137051153](https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137051153)
-- [ ] Snifim added numerical checks and a capture tool → [https://github.com/Snifim/oxiranyl/commit/b3c5759823df596498d4f7436b57e49ec260a8be](https://github.com/Snifim/oxiranyl/commit/b3c5759823df596498d4f7436b57e49ec260a8be)
-- [ ] render check → [https://github.com/Ky13r13/oxiranyl/actions/runs/49714414123/job/153142549186](https://github.com/Ky13r13/oxiranyl/actions/runs/49714414123/job/153142549186)
+- [x] Skip to content → `projects/oxiranyl.html#main`
+- [x] View Merged Pull Request ↗ → [https://github.com/Snifim/oxiranyl/pull/2](https://github.com/Snifim/oxiranyl/pull/2)
+- [x] A pink ligand extends beyond a cyan cloud in a gray protein cutaway. The grid… → `assets/oxiranyl/thermal-leaders.webp`
+- [x] Colored stick models cross one another in the ABL kinase pocket. → `assets/oxiranyl/thermal-sticks.webp`
+- [x] A cyan rank-one ligand sits inside the multicolored density cloud for all six… → `assets/oxiranyl/thermal-all.webp`
+- [x] Oxiranyl → [https://github.com/Snifim/oxiranyl](https://github.com/Snifim/oxiranyl)
+- [x] native desktop version → [https://github.com/Snifim/oxiranyl/commit/2fa6acdb83c095f49a213939e15494e35add1881](https://github.com/Snifim/oxiranyl/commit/2fa6acdb83c095f49a213939e15494e35add1881)
+- [x] Windows build → [https://github.com/Snifim/oxiranyl/blob/2fa6acdb83c095f49a213939e15494e35add1881/docs/native.md](https://github.com/Snifim/oxiranyl/blob/2fa6acdb83c095f49a213939e15494e35add1881/docs/native.md)
+- [x] my changes as Ky13r13 → [https://github.com/Snifim/oxiranyl/pull/2/files](https://github.com/Snifim/oxiranyl/pull/2/files)
+- [x] Windows release build → [https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137050754](https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137050754)
+- [x] macOS packaging job → [https://github.com/Ky13r13/oxiranyl/actions/runs/49712987867/job/153137779674](https://github.com/Ky13r13/oxiranyl/actions/runs/49712987867/job/153137779674)
+- [x] Apple Silicon launch check → [https://github.com/Ky13r13/oxiranyl/actions/runs/49714039698/job/153141282623](https://github.com/Ky13r13/oxiranyl/actions/runs/49714039698/job/153141282623)
+- [x] Snifim added numerical checks and a capture tool → [https://github.com/Snifim/oxiranyl/commit/b3c5759823df596498d4f7436b57e49ec260a8be](https://github.com/Snifim/oxiranyl/commit/b3c5759823df596498d4f7436b57e49ec260a8be)
+- [x] render check → [https://github.com/Ky13r13/oxiranyl/actions/runs/49714414123/job/153142549186](https://github.com/Ky13r13/oxiranyl/actions/runs/49714414123/job/153142549186)
 
 **Embedded media**
 
-- [ ] Inspect `assets/oxiranyl/sticks.mp4`
-- [ ] Inspect `assets/oxiranyl/cloud.mp4`
+- [x] Inspect `assets/oxiranyl/sticks.mp4`
+- [x] Inspect `assets/oxiranyl/cloud.mp4`
 
-### [Modular material pallet](portfolio-source/projects/pallet.html)
+### [Modular material pallet](portfolio-source/projects/pallet.html) · Done
 
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Standardizing the fixture
-- [ ] CAD, simulation, and fabrication
-- [ ] Equipment integration
+- [x] Review opening copy, page title, navigation and return path.
+- [x] Adjustable clamps
+- [x] Stacking under load
+- [x] Clearance sensing
 
 **Links and downloads**
 
-- [ ] Skip to content → `projects/pallet.html#main`
-- [ ] Standardizing the fixture → `projects/pallet.html#problem`
-- [ ] CAD, simulation, and fabrication → `projects/pallet.html#analysis`
-- [ ] Equipment integration → `projects/pallet.html#integration`
-- [ ] Concept illustration of an adjustable pallet with side clamps and a clearance… → `assets/visuals/pallet-concept.webp`
+- [x] Skip to content → `projects/pallet.html#main`
+- [x] Adjustable clamps → `projects/pallet.html#problem`
+- [x] Stacking under load → `projects/pallet.html#analysis`
+- [x] Clearance sensing → `projects/pallet.html#integration`
+- [x] Concept illustration of an adjustable pallet with side clamps and a clearance… → `assets/visuals/pallet-concept.webp`
 
 ### [Gain & distortion pedal](portfolio-source/projects/pedal.html) · Done for now
 
@@ -439,25 +457,28 @@ The [proposed schematic](portfolio-source/assets/pedal/lm324-pedal.svg) remains 
 - [x] Illustrated sinusoidal input and a clipped output → `assets/visuals/pedal-clipping.webp`
 - [x] Open the breadboard photo → `assets/pedal/breadboard.jpg`
 
-### [Python rate table controller](portfolio-source/projects/rate-table-controller.html)
+### [Python rate table controller](portfolio-source/projects/rate-table-controller.html) · Done
 
-- [ ] Review opening copy, page title, navigation and return path.
-- [ ] Why use a rate table?
-- [ ] Where the controller fits
-- [ ] Integration and verification
+- [x] Review opening copy, page title, navigation and return path.
+- [x] The operator’s workflow
+- [x] Concurrent testing
+- [x] Motion and temperature
+- [x] Production results
+- [x] Gyro times include dwells. IMU timing remains unquantified.
 
 **Links and downloads**
 
-- [ ] Skip to content → `projects/rate-table-controller.html#main`
-- [ ] Why use a rate table? → `projects/rate-table-controller.html#context`
-- [ ] Where the controller fits → `projects/rate-table-controller.html#interface`
-- [ ] Integration and verification → `projects/rate-table-controller.html#outcome`
-- [ ] Illustration of a sensor rotating on a table beside a schematic telemetry trace → `assets/visuals/rate-table.webp`
+- [x] Skip to content → `projects/rate-table-controller.html#main`
+- [x] The operator’s workflow → `projects/rate-table-controller.html#context`
+- [x] Concurrent testing → `projects/rate-table-controller.html#threads`
+- [x] Motion and temperature → `projects/rate-table-controller.html#interface`
+- [x] Production results → `projects/rate-table-controller.html#outcome`
+- [x] Illustration of a sensor rotating on a table beside a schematic telemetry trace → `assets/visuals/rate-table.webp`
 
-### [Washer hose fitting](portfolio-source/projects/washer-hose-fitting.html)
+### [Washer hose fitting](portfolio-source/projects/washer-hose-fitting.html) · Done
 
-- [ ] Open from the CAD card and rotating preview. Check the description, video and Back to CAD link.
-- [ ] Download and open `assets/showcase/washer-hose-fitting.stl`.
+- [x] Open from the CAD card and rotating preview. Check the description, video and Back to CAD link.
+- [x] Download and open `assets/showcase/washer-hose-fitting.stl`.
 
 ## Coursework
 

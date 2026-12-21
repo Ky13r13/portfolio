@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
   <link rel="stylesheet" href="../styles/site-theme.css">
+  <link rel="stylesheet" href="../styles/project-detail.css">
   <script defer src="../assets/liquid/motion.js"></script>
 </head>
 <body>
@@ -18,33 +19,89 @@
     <nav aria-label="Main navigation"><a href="../index3.html#personal-projects">Back to projects</a><a class="nav-contact" href="../index3.html#contact">Contact</a><button class="motion-toggle" type="button" aria-label="Pause ambient motion" title="Pause ambient motion" hidden><span aria-hidden="true"></span></button></nav>
   </div></header>
   <main id="main" class="case-main">
-    <p class="label accent">Personal software / In development</p>
-    <h1>Lint: a dimension-aware language experiment</h1>
-    <p class="case-lead">I’m developing Lint to build my skills in C and compiler theory. The idea is to make physical dimensions part of a quantity’s type, so invalid operations can be caught instead of silently accepted.</p>
+    <p class="label accent">Personal software / Early C17 prototype</p>
+    <h1>Lint</h1>
+    <p class="case-lead">I wanted to learn how compilers work, so I started with a question from engineering. Could a language figure out that mass times acceleration is a force and catch me if I tried to add a mass to it?</p>
+    <p>My goal is a compiled language with physical dimensions built into its types. So far I’ve built the arithmetic in C. The prototype checks dimensions as the code runs.</p>
     <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#idea">The idea</a><a href="#prototype">Current prototype</a><a href="#research">Open questions</a></nav>
-    <div class="case-body">
+      <nav class="case-nav" aria-label="On this page">
+        <a href="#idea">Quantities in C</a>
+        <a href="#prototype">Deriving force</a>
+        <a href="#fractions">Fractional dimensions</a>
+        <a href="#research">Rounding and MATH 543</a>
+      </nav>
+      <div class="case-body">
+        <section id="idea">
+          <h2>Quantities in C</h2>
+          <p>If I subtract a length from itself, I get zero meters. If I divide a nonzero length by itself, I get a dimensionless one. I needed a way to keep track of what a number means even when its value is zero.</p>
+          <p>I store each quantity as a pair <strong>(v, d)</strong>. The magnitude <em>v</em> is a double. The vector <em>d</em> holds one signed exponent for each of the seven SI base dimensions.</p>
+          <h3><code>src/quantity.h</code></h3>
+          <pre class="project-code" tabindex="0" aria-label="C excerpt from quantity.h"><code>typedef struct {
+    int64_t exponent[DIMCOUNT];
+} Dimension;
 
-    <section id="idea"><h2>The idea</h2>
-      <p>Every quantity has a dimension, represented by exponents for base dimensions such as mass, length, and time. Addition is defined only when both quantities have matching dimensions; multiplication and division combine their exponents. Lint’s design aims to make dimensional consistency mandatory, with no implicit dimensional conversions.</p>
-      <pre class="project-code"><code>force = 98.1 [mass·length·time⁻²]
-mass  = 10.0 [mass]
+typedef struct {
+    double magnitude;
+    Dimension dimension;
+} Quantity;</code></pre>
+          <p>Addition and subtraction require identical exponent vectors. I return a separate status code so a caller can distinguish a valid zero from a failed operation. The destination changes only after the checks pass.</p>
+        </section>
+        <section id="prototype">
+          <h2>Deriving force</h2>
+          <p>Multiplication follows the exponent rule <strong>x<sup>m</sup> × x<sup>n</sup> = x<sup>m+n</sup></strong>. I multiply the magnitudes and add the exponents component by component. For mass, length and time, the calculation looks like this.</p>
+          <div class="dimension-example">
+            <span>Mass</span><code>(1, 0, 0)</code>
+            <span>Acceleration</span><code>+ (0, 1, −2)</code>
+            <strong>Force</strong><code>(1, 1, −2)</code>
+          </div>
+          <p>The result is <strong>MLT<sup>−2</sup></strong>, or kg·m/s² in SI units. The other four exponents stay zero. There’s no special case for force in the code.</p>
+          <h3><code>multiply()</code> in <code>src/quantity.c</code></h3>
+          <p>This loop checks each sum before storing it. If an exponent would overflow a signed 64-bit integer, the operation stops.</p>
+          <pre class="project-code" tabindex="0" aria-label="C excerpt from quantity.c"><code>Dimension dimension = {0};
 
-force + force  // compatible dimensions
-force + mass   // dimensional error</code></pre>
-      <p>This illustrates the design goal, not working Lint syntax. The current project is still at the C implementation stage.</p>
-    </section>
+for (int i = 0; i &lt; DIMCOUNT; i++) {
 
-    <section id="prototype"><h2>Current prototype</h2>
-      <p>The early C17 foundation represents a quantity with a <code>double</code> magnitude and seven integer dimension exponents. It currently supports quantity construction, dimension comparison, and addition with checks for mismatched dimensions, invalid arguments, and non-finite results.</p>
-      <p>This is a small foundation for the project, not a completed compiler or usable programming language. I’m building it step by step while working through the type rules and implementation details.</p>
-    </section>
+    if (!exponent_add(
+        a.dimension.exponent[i],
+        b.dimension.exponent[i],
+        &amp;dimension.exponent[i])) {
 
-    <section id="research"><h2>Open questions</h2>
-      <p>The longer-term direction is to explore how numerical behavior could be made more explicit alongside dimensions. Questions I’m investigating include how floating-point error propagates through operations, how equivalent expressions differ in numerical stability, and whether adaptive precision or error compensation can improve results without excessive memory use.</p>
-      <p>I’m also interested in applying those ideas to numerical linear algebra and measuring the tradeoffs between accuracy, efficiency, and representational limits.</p>
-    </section>
-    </div>
+        return QUANTITY_EXPONENT_OVERFLOW;
+    }
+}
+
+double magnitude = a.magnitude * b.magnitude;</code></pre>
+          <p>Division subtracts exponents. Raising a quantity to an integer power scales each exponent by that integer. To test the dimensional rules separately from floating-point rounding, I ran 100,000 randomized algebra trials with every magnitude set to 1.</p>
+        </section>
+        <section id="fractions">
+          <h2>Fractional dimensions</h2>
+          <p>Fracture mechanics exposed a limit in my design. A stress intensity factor has the dimensions of stress times the square root of length. That gives <strong>ML<sup>−1/2</sup>T<sup>−2</sup></strong>. My integer exponents can’t store that half power.</p>
+          <p>I prototyped two ways to store exact fractions. One gives each exponent its own denominator. The other uses a common denominator for all seven, so I can store the first three exponents of stress intensity as (2, −1, −4) / 2.</p>
+          <table class="dimension-sizes">
+            <caption>Dimension storage in my C tests, excluding the magnitude</caption>
+            <thead><tr><th scope="col">Representation</th><th scope="col">Bytes</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Integer exponents</th><td>56</td></tr>
+              <tr><th scope="row">Independent fractions</th><td>112</td></tr>
+              <tr><th scope="row">Shared denominator</th><td>64</td></tr>
+            </tbody>
+          </table>
+          <p>Sharing a denominator saves 48 bytes per vector, but the least common multiple can exceed the 64-bit limit even when each denominator fits on its own. Both fraction designs are experiments. I’m keeping integer exponents in the core until I can compare runtime and how often each design runs out of range.</p>
+        </section>
+        <section id="research">
+          <h2>Rounding and MATH 543</h2>
+          <p>In <a href="../classes/math543.html#qr">MATH 543, I compared two versions of Gram–Schmidt</a> and saw how the order of operations affected accuracy. I wanted to explore that same problem in Lint, starting with a calculation small enough to check by hand.</p>
+          <h3><code>src/test_numerical.c</code></h3>
+          <pre class="project-code" tabindex="0" aria-label="C excerpt from test_numerical.c"><code>Quantity a = quantity_create(1e16, dim);
+Quantity b = quantity_create(1.0, dim);
+Quantity intermediate;
+
+assert(add(a, b, &amp;intermediate) == QUANTITY_OK);
+assert(subtract(intermediate, a, &amp;result) == QUANTITY_OK);</code></pre>
+          <p><strong>Expected 1. Computed 0.</strong> Both calls returned <code>QUANTITY_OK</code>. At 10<sup>16</sup>, adjacent double values are two units apart. Adding 1 lands halfway between them and rounds back to 10<sup>16</sup> under round-to-nearest-even. The subtraction then cancels everything.</p>
+          <p>The dimensions agree and the result is finite, so my checks miss the lost increment. I’d like to investigate whether keeping extra precision in intermediate results could reduce that loss in calculations like matrix products, and what it would cost in memory and time.</p>
+        </section>
+      </div>
     </div>
   </main>
   <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>

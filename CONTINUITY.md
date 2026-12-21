@@ -4,14 +4,21 @@ The buildless portfolio opens at `portfolio-source/index3.html`. The landing pag
 
 Skills graph — permanent work in progress. Update evidence alongside project and course changes per `AGENTS.md`.
 
+All 15 project reviews complete, including the washer hose fitting. Pedal audio remains open. Lint review complete. Three C excerpts, dimensional arithmetic, experimental rational storage and the MATH 543 link are live locally. The graph has 52 nodes.
+
+Desk robot review complete for now. The build is still an early prototype. The OLED preview follows the MicroPython drawing coordinates. Wi-Fi telemetry is disabled in the joystick loop. The enclosure and GTX 1050 Ti integration are in progress and planned, respectively.
+
 See [SITE-INVENTORY.md](SITE-INVENTORY.md) for the 25 pages, skill evidence, curriculum and file list. Refresh it with the checklist when the public site changes. The CS 420 demo sources live in `tools/cs420/source/` outside the public directory.
 
 ## Done (recent)
 
-- Added the pedal breadboard photo and retired three projects previously linked only through the skill map. The site now has 15 project pages and 46 skill dialogs.
+- Oxiranyl review complete. Linked it to five skills. Distinguished the Rust desktop port from merged PR #2 and removed unmeasured performance claims.
 
-- Verified the public file inventory and moved C++ sources out of the deployment tree. Removed unlinked source media, old course material and obsolete visual styles.
-- Retained four coursework pages. Other classes remain in the curriculum and skills map.
+- Expanded the rate table case study and linked multithreading as a software skill. Gyro time includes dwells, about 90 minutes to 30. IMU time savings remain unconfirmed.
+
+- Added the pedal breadboard photo and retired three projects previously linked only through the skill map. The site has 15 project pages.
+
+- Verified the public file inventory and moved C++ sources out of the deployment tree. Removed unlinked source media, old course material and obsolete visual styles. Retained four coursework pages. Other classes remain in the curriculum and skills map.
 - Simplified project labels, actions and poster styling. Pedal and desk robot use the shared theme. Home has three scroll-responsive Prism scenes, with decorative optics on project and coursework pages.
 - The user approved the biomimetic chamber, IMU gimbal, maze robot, Jeep mount, fin spar, foundry, actuator analysis, Claude SDK GUI, ME 314, MATH 543, CS 420/496 and curriculum.
 - Added Glass agents, Survival RPG and three WebAssembly demos. See the verification history below.

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 152" width="1152" height="608">
+  <title>Desk robot OLED expressions</title>
+  <desc>Neutral and happy eyes above dizzy and angry eyes. Each screen uses a 128 by 64 coordinate grid.</desc>
+  <rect width="288" height="152" fill="#151928"/>
+  <g fill="#050912" stroke="#313c55" stroke-width=".5">
+    <rect x="12" y="8" width="128" height="64" rx="4"/>
+    <rect x="148" y="8" width="128" height="64" rx="4"/>
+    <rect x="12" y="80" width="128" height="64" rx="4"/>
+    <rect x="148" y="80" width="128" height="64" rx="4"/>
+  </g>
+  <!-- SSD1306 drawing coordinates from eyes.py, with neutral gaze centered. -->
+  <g fill="#86deff" transform="translate(12 8)">
+    <rect x="36" y="24" width="16" height="32"/>
+    <rect x="76" y="24" width="16" height="32"/>
+  </g>
+  <g fill="none" stroke="#86deff" stroke-linejoin="round" stroke-linecap="square">
+    <path transform="translate(148 8)" d="M34 46L44 30L54 46 M74 46L84 30L94 46"/>
+    <path transform="translate(12 80)" d="M34 26L54 50 M54 26L34 50 M74 26L94 50 M94 26L74 50"/>
+    <path transform="translate(148 80)" d="M34 28L54 40H34 M94 28L74 40H94"/>
+  </g>
+</svg>

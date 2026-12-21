@@ -27,3 +27,18 @@
 }
 
 .project-code:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.dimension-example {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  max-width: 22rem;
+  margin-block: 1rem;
+  row-gap: .4rem;
+}
+.dimension-example code { text-align: right; font-variant-numeric: tabular-nums; }
+.dimension-example :nth-last-child(-n+2) { border-top: 1px solid var(--line); padding-top: .4rem; }
+.dimension-sizes { width: 100%; max-width: 34rem; border-collapse: collapse; margin-block: 1.4rem; }
+.dimension-sizes caption { text-align: left; color: var(--muted); margin-bottom: .5rem; }
+.dimension-sizes :is(th, td) { text-align: left; padding: .5rem 0; border-bottom: 1px solid var(--line); }
+.dimension-sizes tbody th { font-weight: 400; }
+.dimension-sizes tr > :last-child { text-align: right; font-variant-numeric: tabular-nums; }

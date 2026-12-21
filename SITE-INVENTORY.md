@@ -2,7 +2,7 @@
 
 Local review of the current working tree. The [release checklist](PORTFOLIO-CHECKLIST.md) tracks sign-off separately.
 
-**25 pages** including the homepage, 15 project pages, four coursework pages and five interactive demos. The curriculum contains 41 entries, with both semesters of senior design grouped together. The skills map has 46 selectable skills.
+**25 pages** including the homepage, 15 project pages, four coursework pages and five interactive demos. The curriculum contains 41 entries, with both semesters of senior design grouped together. The skills map has 52 selectable skills.
 
 [Homepage](#homepage) · [Pages](#pages) · [Curriculum](#curriculum) · [Skills](#skills) · [Media and downloads](#media-and-downloads) · [External destinations](#external-destinations) · [Site files](#site-files)
 
@@ -27,7 +27,7 @@ Each entry links to the page source. Section names and controls describe the ava
 
 ### Projects
 
-- **[Local LLM desk robot](portfolio-source/projects/desk-robot.html)**  Interface and compute · Where the build stands
+- **[Local LLM desk robot](portfolio-source/projects/desk-robot.html)**  A face with four expressions · Turning in place · Motion data over Wi-Fi · Enclosure and local AI
 - **[Oxiranyl, 3D Molecular Docking & Thermal Density Visualization](portfolio-source/projects/oxiranyl.html)**  Native Rust desktop app with Vulkan and CUDA · Interactive docking score heatmap · Stick models and thermal density clouds · Docking scores and spatial overlap · Color · local score · Opacity · spatial overlap · Gaussian weighting by nearest atom · GPU and JavaScript volume rendering · Binding free-energy calculator · Windows and macOS build verification
 - **[Biomimetic test chamber and materials research](portfolio-source/projects/bio-mim.html)**  Flow loop and chamber assembly · Test procedure · Measuring vessel expansion · Testing the materials · Manufacturing the vessel and chamber · Hollow silicone vessel · Machining the acrylic · Making the tissue model · Pulsatile flow videos · Test results · Vessel expansion · Silicone stiffness · How closely did our gels match mouse brain tissue? · What remains open · Final procedure and report · Design Day · Design Day poster
 - **[Two-axis IMU gimbal](portfolio-source/projects/imu-gimbal.html)**  Why I built it · Overview · How I built it · Wiring and ESP32 communication · Using the Arduino as a serial bridge · Power supply and first working build · ESP32 I²C scanner · PID control · Pitch and roll corrections · Solution and final test · Takeaways
@@ -36,10 +36,10 @@ Each entry links to the page source. Section names and controls describe the ava
 - **[Washer hose fitting](portfolio-source/projects/washer-hose-fitting.html)**  Replacement fitting, turntable and STL download
 - **[Fin spar](portfolio-source/projects/fin-spar.html)**  SolidWorks model and buckling simulation
 - **[Gain & distortion pedal](portfolio-source/projects/pedal.html)**  Gain and clipping · Bench debugging · First-iteration outcome
-- **[Lint · Dimension-aware language experiment](portfolio-source/projects/lint.html)**  The idea · Current prototype · Open questions
+- **[Lint · Dimension-aware language experiment](portfolio-source/projects/lint.html)**  Quantities in C · Deriving force · Fractional dimensions · Rounding and MATH 543
 - **[Homemade metal foundry](portfolio-source/projects/old-metal-foundry.html)**  Foundry and cast ingots
-- **[Python rate table controller](portfolio-source/projects/rate-table-controller.html)**  Why use a rate table? · Where the controller fits · Integration and verification
-- **[Modular material pallet](portfolio-source/projects/pallet.html)**  Standardizing the fixture · CAD, simulation, and fabrication · Equipment integration
+- **[Python rate table controller](portfolio-source/projects/rate-table-controller.html)**  The operator’s workflow · Concurrent testing · Motion and temperature · Production results
+- **[Modular material pallet](portfolio-source/projects/pallet.html)**  Adjustable clamps · Stacking under load · Clearance sensing
 - **[Actuator failure-trend analysis](portfolio-source/projects/actuator-analysis.html)**  Original workflow · Python analysis tool · Results
 - **[Claude SDK GUI](portfolio-source/projects/claude-sdk-gui.html)**  Who gets to edit a file? · Claude requests: Edit · Keeping the window responsive · Picking up where I left off · Simulated permission prompt
 
@@ -134,11 +134,11 @@ These are the rendered skill dialogs, including self-assessments. The graph rema
 
 ### Mechanical
 
-- **SolidWorks & fixture design 5/5**  [Terran Orbital · Optics and Sensors](portfolio-source/index3.html#terran-orbital) · [Jeep headlight mount](portfolio-source/projects/jk-jeep-mt.html) · [Modular material pallet](portfolio-source/projects/pallet.html) · [Biomimetic test chamber and materials research](portfolio-source/projects/bio-mim.html) · [ME 190](portfolio-source/classes/curriculum-skills.html#me190) · [ME 490 / ME 490W](portfolio-source/classes/curriculum-skills.html#me490)
+- **SolidWorks & fixture design 5/5**  [Terran Orbital · Optics and Sensors](portfolio-source/index3.html#terran-orbital) · [Jeep headlight mount](portfolio-source/projects/jk-jeep-mt.html) · [Adjustable pallet clamps](portfolio-source/projects/pallet.html#problem) · [Biomimetic test chamber and materials research](portfolio-source/projects/bio-mim.html) · [ME 190](portfolio-source/classes/curriculum-skills.html#me190) · [ME 490 / ME 490W](portfolio-source/classes/curriculum-skills.html#me490)
 - **Prototyping & fit checks 4/5**  [Jeep headlight mount](portfolio-source/projects/jk-jeep-mt.html) · [Biomimetic test chamber and materials research](portfolio-source/projects/bio-mim.html) · [ME 490 / ME 490W](portfolio-source/classes/curriculum-skills.html#me490)
-- **Structural analysis & FEA 3/5**  [Modular material pallet](portfolio-source/projects/pallet.html) · [Mechanical component design](portfolio-source/classes/me314.html) · [ME 304](portfolio-source/classes/curriculum-skills.html#me304)
-- **Autodesk Inventor**  [Modular material pallet](portfolio-source/projects/pallet.html)
-- **ANSYS structural simulation**  [Modular material pallet](portfolio-source/projects/pallet.html)
+- **Structural analysis & FEA 3/5**  [Loaded pallet stacking](portfolio-source/projects/pallet.html#analysis) · [Mechanical component design](portfolio-source/classes/me314.html) · [ME 304](portfolio-source/classes/curriculum-skills.html#me304)
+- **Autodesk Inventor**  [Pallet model transfer to SolidWorks](portfolio-source/projects/pallet.html#analysis)
+- **ANSYS structural simulation**  [Pallet stacking analysis](portfolio-source/projects/pallet.html#analysis)
 - **3D printing**  [Jeep headlight mount](portfolio-source/projects/jk-jeep-mt.html) · [ME 490 / ME 490W](portfolio-source/classes/curriculum-skills.html#me490) · [ME 596](portfolio-source/classes/curriculum-skills.html#me596)
 - **Load paths & fatigue analysis**  [Torsion-bar and gearbox design](portfolio-source/classes/me314.html) · [ME 200](portfolio-source/classes/curriculum-skills.html#me200) · [ME 304](portfolio-source/classes/curriculum-skills.html#me304) · [ME 314](portfolio-source/classes/curriculum-skills.html#me314)
 - **Fluid mechanics experiments**  [ME 360](portfolio-source/classes/curriculum-skills.html#me360) · [AE 341](portfolio-source/classes/curriculum-skills.html#ae341)
@@ -149,21 +149,27 @@ These are the rendered skill dialogs, including self-assessments. The graph rema
 ### Electrical
 
 - **Analog circuits & measurement 4/5**  [Gain & distortion pedal](portfolio-source/projects/pedal.html#debug) · [ME 230](portfolio-source/classes/curriculum-skills.html#me230) · [PHYS 196](portfolio-source/classes/curriculum-skills.html#phys196) · [PHYS 196L](portfolio-source/classes/curriculum-skills.html#phys196l)
-- **Embedded sensors & motor control 4/5**  [Maze-solving robot](portfolio-source/projects/maze-car.html) · [Two-axis IMU gimbal](portfolio-source/projects/imu-gimbal.html) · [ME 330](portfolio-source/classes/curriculum-skills.html#me330)
+- **Embedded sensors & motor control 4/5**  [Maze-solving robot](portfolio-source/projects/maze-car.html) · [Two-axis IMU gimbal](portfolio-source/projects/imu-gimbal.html) · [ME 330](portfolio-source/classes/curriculum-skills.html#me330) · [Desk robot · Joystick and servo control](portfolio-source/projects/desk-robot.html#motion)
 - **Feedback control & PID tuning 3/5**  [Two-axis IMU gimbal](portfolio-source/projects/imu-gimbal.html)
-- **ESP32-CAM**  [ESP32 communication](portfolio-source/projects/imu-gimbal.html#debug)
+- **ESP32-CAM**  [ESP32 communication](portfolio-source/projects/imu-gimbal.html#debug) · [Desk robot · OLED expressions](portfolio-source/projects/desk-robot.html#concept)
 - **Arduino firmware**  [Maze rover firmware](portfolio-source/projects/maze-car.html#architecture) · [ME 330](portfolio-source/classes/curriculum-skills.html#me330)
-- **I²C sensor debugging**  [ESP32 I²C scanner](portfolio-source/projects/imu-gimbal.html#scan-excerpt)
+- **I²C sensor debugging**  [ESP32 I²C scanner](portfolio-source/projects/imu-gimbal.html#scan-excerpt) · [Desk robot · ICM-20948 identity check](portfolio-source/projects/desk-robot.html#telemetry)
 - **Electric & magnetic fields**  [ME 696](portfolio-source/classes/curriculum-skills.html#me696) · [PHYS 196](portfolio-source/classes/curriculum-skills.html#phys196)
 - **Frequency response**  [ME 230](portfolio-source/classes/curriculum-skills.html#me230)
 - **Electronic materials**  [ME 544](portfolio-source/classes/curriculum-skills.html#me544) · [ME 696](portfolio-source/classes/curriculum-skills.html#me696)
 - **Quantum circuits**  [Elective](portfolio-source/classes/curriculum-skills.html#quantum)
 ### Software
 
-- **Python & test automation 5/5**  [Claude SDK GUI · Python and Tkinter](portfolio-source/projects/claude-sdk-gui.html) · [Python rate table controller](portfolio-source/projects/rate-table-controller.html) · [Actuator failure-trend analysis](portfolio-source/projects/actuator-analysis.html) · [MATH 543](portfolio-source/classes/curriculum-skills.html#math543) · [CS 496](portfolio-source/classes/curriculum-skills.html#cs496)
+- **Python & test automation 5/5**  [Claude SDK GUI · Python and Tkinter](portfolio-source/projects/claude-sdk-gui.html) · [Production gyroscope and IMU testing](portfolio-source/projects/rate-table-controller.html#outcome) · [Actuator failure-trend analysis](portfolio-source/projects/actuator-analysis.html) · [MATH 543](portfolio-source/classes/curriculum-skills.html#math543) · [CS 496](portfolio-source/classes/curriculum-skills.html#cs496) · [Desk robot · UDP telemetry receiver](portfolio-source/projects/desk-robot.html#telemetry)
+- **Multithreading**  [Concurrent testing on the rate table](portfolio-source/projects/rate-table-controller.html#threads)
+- **Rust desktop development**  [Oxiranyl · Native Windows executable](portfolio-source/projects/oxiranyl.html#desktop)
+- **GPU computing**  [Oxiranyl · CUDA and Vulkan](portfolio-source/projects/oxiranyl.html#gpu)
+- **Scientific visualization**  [Oxiranyl · Interactive pose heatmap](portfolio-source/projects/oxiranyl.html#heatmap)
+- **Shader programming**  [Oxiranyl · WGSL volume rendering](portfolio-source/projects/oxiranyl.html#shaders)
+- **C programming**  [Lint · Checked multiplication](portfolio-source/projects/lint.html#prototype)
 - **C++ & object-oriented design 4/5**  [CS 420 / 496](portfolio-source/classes/computing.html) · [CS 420](portfolio-source/classes/curriculum-skills.html#cs420)
 - **Data analysis & SQL 3/5**  Python and SQLite query experience
-- **Numerical modeling 3/5**  [Numerical matrix analysis](portfolio-source/classes/math543.html) · [ME 314](portfolio-source/classes/curriculum-skills.html#me314) · [AE 341](portfolio-source/classes/curriculum-skills.html#ae341) · [MATH 543](portfolio-source/classes/curriculum-skills.html#math543) · [ME 202](portfolio-source/classes/curriculum-skills.html#me202)
+- **Numerical modeling 3/5**  [Numerical matrix analysis](portfolio-source/classes/math543.html) · [Oxiranyl · Gaussian weighting](portfolio-source/projects/oxiranyl.html#weighting) · [ME 314](portfolio-source/classes/curriculum-skills.html#me314) · [AE 341](portfolio-source/classes/curriculum-skills.html#ae341) · [MATH 543](portfolio-source/classes/curriculum-skills.html#math543) · [ME 202](portfolio-source/classes/curriculum-skills.html#me202) · [Lint · Floating-point cancellation](portfolio-source/projects/lint.html#research)
 - **MATLAB**  [Torsion-bar analysis and source code](portfolio-source/classes/me314.html#matlab) · [Numerical matrix analysis](portfolio-source/classes/math543.html) · [ME 314](portfolio-source/classes/curriculum-skills.html#me314) · [AE 341](portfolio-source/classes/curriculum-skills.html#ae341) · [PHYS 354](portfolio-source/classes/curriculum-skills.html#phys354) · [MATH 543](portfolio-source/classes/curriculum-skills.html#math543)
 - **Numerical linear algebra**  [MATH 543 · Conditioning, factorization and eigenvalues](portfolio-source/classes/math543.html) · [MATH 254](portfolio-source/classes/curriculum-skills.html#math254) · [MATH 342A](portfolio-source/classes/curriculum-skills.html#math342a) · [MATH 543](portfolio-source/classes/curriculum-skills.html#math543)
 - **AI agent integration**  [Claude SDK GUI · Tool approval](portfolio-source/projects/claude-sdk-gui.html#permission) · [Glass agents · Scripted walkthrough](portfolio-source/demos/glass/index.html)
@@ -174,11 +180,11 @@ These are the rendered skill dialogs, including self-assessments. The graph rema
 - **Fourier analysis**  [PHYS 406](portfolio-source/classes/curriculum-skills.html#phys406) · [MATH 342B](portfolio-source/classes/curriculum-skills.html#math342b)
 ### Optics & test
 
-- **Optical alignment 4/5**  [Terran Orbital · Optics and Sensors](portfolio-source/index3.html#terran-orbital)
+- **Optical alignment 4/5**  [Terran Orbital · Laser focuser and star tracker qualification](portfolio-source/index3.html#terran-orbital)
 - **Environmental qualification 4/5**  [Terran Orbital · Optics and Sensors](portfolio-source/index3.html#terran-orbital)
-- **Instrumentation & data acquisition 4/5**  [Python rate table controller](portfolio-source/projects/rate-table-controller.html) · [AE 341](portfolio-source/classes/curriculum-skills.html#ae341) · [ME 330](portfolio-source/classes/curriculum-skills.html#me330)
+- **Instrumentation & data acquisition 4/5**  [Motion and thermal control over TCP/IP](portfolio-source/projects/rate-table-controller.html#interface) · [Laser clearance sensing and PLC integration](portfolio-source/projects/pallet.html#integration) · [AE 341](portfolio-source/classes/curriculum-skills.html#ae341) · [ME 330](portfolio-source/classes/curriculum-skills.html#me330)
 - **FFT vibration analysis**  [Terran Orbital · IMU qualification](portfolio-source/index3.html#terran-orbital)
-- **Shear plate interferometry**  [Terran Orbital · Star tracker qualification](portfolio-source/index3.html#terran-orbital)
+- **Shear plate interferometry**  [Terran Orbital · Laser focuser and star tracker qualification](portfolio-source/index3.html#terran-orbital)
 - **Photoelectric modeling**  [PHYS 354](portfolio-source/classes/curriculum-skills.html#phys354)
 - **Classical mechanics modeling**  [ME 220](portfolio-source/classes/curriculum-skills.html#me220) · [PHYS 195](portfolio-source/classes/curriculum-skills.html#phys195) · [PHYS 195L](portfolio-source/classes/curriculum-skills.html#phys195l) · [PHYS 350](portfolio-source/classes/curriculum-skills.html#phys350)
 - **Geometric & wave optics**  [PHYS 197](portfolio-source/classes/curriculum-skills.html#phys197) · [PHYS 197L](portfolio-source/classes/curriculum-skills.html#phys197l) · [PHYS 406](portfolio-source/classes/curriculum-skills.html#phys406)
@@ -209,7 +215,7 @@ All local media and downloads, including posters, alternate formats, skill previ
 - [jeep-cad.webp](portfolio-source/assets/showcase/jeep-cad.webp)  FEA stress plot of the headlight ring
 - [fin-spar.webp](portfolio-source/assets/showcase/fin-spar.webp)  Finite element results for the fin spar
 - [Pedal card and analog circuits skill preview](portfolio-source/assets/pedal/breadboard.jpg)
-- [desk-concept.webp](portfolio-source/assets/visuals/desk-concept.webp)  Desk assistant architecture concept
+- [desk-eyes.svg](portfolio-source/assets/visuals/desk-eyes.svg)  OLED eye designs in reading order, neutral, happy, dizzy and angry
 - [foundry-cover.webp](portfolio-source/assets/old-metal-foundry/foundry-cover.webp)
 - [rate-table.webp](portfolio-source/assets/visuals/rate-table.webp)
 - [pallet-concept.webp](portfolio-source/assets/visuals/pallet-concept.webp)
@@ -223,7 +229,7 @@ All local media and downloads, including posters, alternate formats, skill previ
 
 ### Local LLM desk robot
 
-- [desk-concept.webp](portfolio-source/assets/visuals/desk-concept.webp)  Concept diagram linking a GTX 1080 Ti computer to an OLED face
+- [desk-eyes.svg](portfolio-source/assets/visuals/desk-eyes.svg)  OLED eye designs in reading order, neutral, happy, dizzy and angry
 
 ### Oxiranyl, 3D Molecular Docking & Thermal Density Visualization
 
@@ -400,12 +406,13 @@ All local media and downloads, including posters, alternate formats, skill previ
 
 - [View Merged Pull Request ↗](https://github.com/Snifim/oxiranyl/pull/2)
 - [Oxiranyl](https://github.com/Snifim/oxiranyl)
-- [native desktop port](https://github.com/Snifim/oxiranyl/commit/2fa6acdb83c095f49a213939e15494e35add1881)
-- [GeForce RTX 4070 SUPER desktop](https://github.com/Snifim/oxiranyl/blob/2fa6acdb83c095f49a213939e15494e35add1881/docs/native.md)
+- [native desktop version](https://github.com/Snifim/oxiranyl/commit/2fa6acdb83c095f49a213939e15494e35add1881)
+- [Windows build](https://github.com/Snifim/oxiranyl/blob/2fa6acdb83c095f49a213939e15494e35add1881/docs/native.md)
 - [pull request #2](https://github.com/Snifim/oxiranyl/pull/2)
 - [my changes as Ky13r13](https://github.com/Snifim/oxiranyl/pull/2/files)
 - [Windows release build](https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137050754)
-- [Apple Silicon build](https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137051153)
+- [macOS packaging job](https://github.com/Ky13r13/oxiranyl/actions/runs/49712987867/job/153137779674)
+- [Apple Silicon launch check](https://github.com/Ky13r13/oxiranyl/actions/runs/49714039698/job/153141282623)
 - [Snifim added numerical checks and a capture tool](https://github.com/Snifim/oxiranyl/commit/b3c5759823df596498d4f7436b57e49ec260a8be)
 - [render check](https://github.com/Ky13r13/oxiranyl/actions/runs/49714414123/job/153142549186)
 

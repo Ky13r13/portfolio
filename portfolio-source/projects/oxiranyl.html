@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050506">
-  <title>Oxiranyl — 3D Molecular Docking &amp; Thermal Density Visualization · Kyler Bock</title>
+  <title>Oxiranyl · 3D Molecular Docking &amp; Thermal Density Visualization · Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
   <link rel="stylesheet" href="../styles/site-theme.css">
@@ -28,8 +28,8 @@
     <div class="overview">
       <div>
         <span class="merge-badge">Merged Open-Source Contribution</span>
-        <h1>Oxiranyl <span>— 3D Molecular Docking &amp; Thermal Density Visualization</span></h1>
-        <p class="case-lead">I built the Rust backend for Oxiranyl’s move from the browser to a standalone Windows app. Molecular models rendered faster on our desktop, and I used the new viewer to show where six docking runs agree.</p>
+        <h1>Oxiranyl <span>3D Molecular Docking &amp; Thermal Density Visualization</span></h1>
+        <p class="case-lead">I ported Oxiranyl’s browser-based viewer to Rust and compiled it into a standalone Windows executable. I then built an interactive heatmap and a 3D density cloud to compare 26 saved molecular poses across six runs.</p>
         <p class="stack">Rust · Vulkan · CUDA · wgpu · WGSL · JavaScript · Metal</p>
         <a class="button primary" href="https://github.com/Snifim/oxiranyl/pull/2">View Merged Pull Request ↗</a>
       </div>
@@ -54,13 +54,12 @@
         <p class="hint">Select an image to open it at full resolution.</p>
       </div>
     </div>
-    <section>
+    <section id="desktop">
       <h2>Native Rust desktop app with Vulkan and CUDA</h2>
-      <p>When I started helping my roommate with <a href="https://github.com/Snifim/oxiranyl">Oxiranyl</a>, we could only inspect molecular structures in the browser. I wanted to make rotating a protein and exploring its binding pocket feel more responsive. The <a href="https://github.com/Snifim/oxiranyl/commit/2fa6acdb83c095f49a213939e15494e35add1881">native desktop port</a> compiles to a Windows executable that opens its own window without starting a local web server.</p>
-      <p>I split the GPU work into two jobs. Vulkan draws the 3D scene through wgpu. CUDA calculates the density grid used to build molecular surfaces. If CUDA is unavailable, Rust computes the grid on the CPU while Vulkan keeps drawing on the GPU.</p>
-      <p>On our <a href="https://github.com/Snifim/oxiranyl/blob/2fa6acdb83c095f49a213939e15494e35add1881/docs/native.md">GeForce RTX 4070 SUPER desktop</a>, rotating a structure felt faster than it did in the browser. The viewer used saved results from the existing chemistry engines. We didn’t time docking searches or measure a frame-rate gain.</p>
+      <p>When I started helping my roommate with <a href="https://github.com/Snifim/oxiranyl">Oxiranyl</a>, we viewed molecular structures in a browser. I wrote a <a href="https://github.com/Snifim/oxiranyl/commit/2fa6acdb83c095f49a213939e15494e35add1881">native desktop version</a> that opens its own window and reads saved results from the existing chemistry engines. The <a href="https://github.com/Snifim/oxiranyl/blob/2fa6acdb83c095f49a213939e15494e35add1881/docs/native.md">Windows build</a> runs without a browser or a local web server.</p>
+      <p id="gpu">I split the GPU work into two jobs. Vulkan draws the 3D scene through wgpu. CUDA calculates the density grid used to build molecular surfaces. If CUDA is unavailable, Rust computes the grid on the CPU while Vulkan keeps drawing on the GPU.</p>
     </section>
-    <section>
+    <section id="heatmap">
       <h2>Interactive docking score heatmap</h2>
       <p>Once we had the desktop viewer, I tackled a second problem in <a href="https://github.com/Snifim/oxiranyl/pull/2">pull request #2</a>. Oxiranyl’s imatinib example has 26 saved orientations, or poses, in the binding pocket of ABL kinase. A table can tell you that the first two poses in run 1 scored −13.297 and −11.329 kcal/mol. Where does the molecule actually move?</p>
       <p>I made the color-coded score heatmap a control for the 3D viewer. Select a cell to overlay that pose, hide the sticks to isolate the cloud, or adjust transparency to see through it. Switching to the six leaders keeps the camera and score range fixed. Picking a lower rank changes the overlay without changing the reference cloud.</p>
@@ -89,9 +88,9 @@
         <div><h3>Opacity · spatial overlap</h3><div class="scale depth"><span>Fainter</span><span>Denser</span></div>
           <p>Overlapping poses make the cloud more opaque. Looking through a deeper part of the cloud also increases opacity. Rotate the pocket to check the overlap from another angle.</p></div>
       </div>
-      <h3>Gaussian weighting by nearest atom</h3>
+      <h3 id="weighting">Gaussian weighting by nearest atom</h3>
       <p>Counting every nearby atom would give a dense ring too much influence. I kept the saved receptor coordinates and used only the nearest atom from each pose at each grid point. Its weight falls off as a Gaussian with σ = 0.8 Å and a cutoff of 2.4 Å.</p>
-      <h3>GPU and JavaScript volume rendering</h3>
+      <h3 id="shaders">GPU and JavaScript volume rendering</h3>
       <p>On desktop, my Rust code packs occupancy and weighted score into a filterable 3D texture. A WGSL fragment shader uses wgpu to sample the volume along each viewing ray and accumulate color and opacity on the GPU. I wrote a JavaScript software renderer for browsers using the same definitions of score and overlap.</p>
       <h3>Binding free-energy calculator</h3>
       <p>I also added a binding free-energy calculator using <strong>ΔG° = RT ln(K<sub>d</sub> / 1 M)</strong>. It takes a supplied dissociation constant and temperature. The docking scores alone give neither an experimental binding free energy nor the probability of a pose.</p>
@@ -99,7 +98,7 @@
     <section>
       <h2>Windows and macOS build verification</h2>
       <p>Snifim merged <a href="https://github.com/Snifim/oxiranyl/pull/2/files">my changes as Ky13r13</a> into Oxiranyl. I extended the existing Mac packaging checks to compile the translated density shader with Apple’s Metal compiler.</p>
-      <p>In GitHub Actions, the <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137050754">Windows release build</a> passed 14 tests and the <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137051153">Apple Silicon build</a> passed 15. Each suite ignored three tests. The hosted Mac also opened an application window.</p>
+      <p>In GitHub Actions, the <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49712771265/job/153137050754">Windows release build</a> passed 14 tests. The <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49712987867/job/153137779674">macOS packaging job</a> passed 15 tests on an Intel Mac. Both suites skipped three tests. A separate <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49714039698/job/153141282623">Apple Silicon launch check</a> confirmed that the packaged app opened a window.</p>
       <p>After the merge, <a href="https://github.com/Snifim/oxiranyl/commit/b3c5759823df596498d4f7436b57e49ec260a8be">Snifim added numerical checks and a capture tool</a>. The three images above come from that <a href="https://github.com/Ky13r13/oxiranyl/actions/runs/49714414123/job/153142549186">render check</a> on a hosted Apple Silicon Mac with a virtual Metal adapter.</p>
     </section>
   </main>

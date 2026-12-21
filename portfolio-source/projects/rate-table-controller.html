@@ -19,26 +19,47 @@
   <main id="main" class="case-main">
     <p class="label accent">Terran Orbital / Test automation</p>
     <h1>Python rate table controller</h1>
-    <p class="case-lead">A reusable Python interface for operating a thermal rate table from sensor test scripts.</p>
+    <p class="case-lead">I built the Python test suite that cut a production gyroscope test from about 90 minutes to 30, including dwell time. I’m the responsible engineer for the stand, which now tests both gyroscopes and inertial measurement units (IMUs).</p>
     <div class="reading-layout">
-    <nav class="case-nav" aria-label="On this page"><a href="#context">Why use a rate table?</a><a href="#interface">Where the controller fits</a><a href="#outcome">Integration and verification</a></nav>
-    <div class="case-body">
+      <nav class="case-nav" aria-label="On this page">
+        <a href="#context">The operator’s workflow</a>
+        <a href="#threads">Concurrent testing</a>
+        <a href="#interface">Motion and temperature</a>
+        <a href="#outcome">Production results</a>
+      </nav>
+      <div class="case-body">
+        <section id="context">
+          <h2>The operator’s workflow</h2>
+          <p>The original test required a technician to rotate the gyroscope by hand through a difficult sequence. Mishandling the unit or running a step out of order could cause a test failure.</p>
+          <p>Now, once the unit is mounted, the technician enters its inventory number and presses <strong>Start</strong>. The software runs the sequence, collects telemetry and analyzes the data without further operator input.</p>
+        </section>
 
-    <section id="context"><h2>Why use a rate table?</h2>
-<p>A rate table applies controlled rotation to a sensor fixture so engineers can compare its telemetry with a known motion input. Integrating the table into a test script makes it possible to coordinate command sequencing and measurement capture in the same workflow.</p>
+        <section id="threads">
+          <h2>Concurrent testing</h2>
+          <p>The main engineering challenge was keeping data collection running while the stand was moving or waiting through a dwell. I used Python threads so the suite could communicate with the table, read sensor telemetry, monitor and control the power supplies, and analyze the incoming data concurrently.</p>
+          <p>The suite logs commands sent to the hardware and records power supply readings alongside sensor telemetry. That gives me a record of what the stand was doing when a sensor reported an unexpected value.</p>
+          <figure class="evidence-figure">
+            <a href="../assets/visuals/rate-table.webp"><img src="../assets/visuals/rate-table.webp" alt="Illustration of a sensor rotating on a table beside a schematic telemetry trace" loading="lazy" decoding="async"></a>
+            <figcaption>The table applies a known rotation for comparison with the sensor’s response. The trace is illustrative.</figcaption>
+          </figure>
+        </section>
 
-      <figure class="evidence-figure">
-        <a href="../assets/visuals/rate-table.webp"><img src="../assets/visuals/rate-table.webp" alt="Illustration of a sensor rotating on a table beside a schematic telemetry trace" loading="lazy" decoding="async"></a>
-        <figcaption>Test principle. The table supplies a controlled motion input and the sensor produces telemetry for comparison. The trace is illustrative.</figcaption>
-      </figure>
-</section>
-    <section id="interface"><h2>Where the controller fits</h2>
-<p>The class wraps the documented text-based protocol and handles command encoding and response parsing across the network connection. Test scripts call the class instead of operating a separate controller application. Readable responses make it easier to diagnose communication failures and distinguish them from downstream test failures.</p>
-    </section>
-    <section id="outcome"><h2>Integration and verification</h2>
-<p>The class enabled scripted motion requests and provided a shared interface for further automation. A controller acknowledgment establishes that the interface received a response. Motion completion and achievement of a commanded condition require separate checks from the test workflow.</p>
-    </section>
-    </div>
+        <section id="interface">
+          <h2>Motion and temperature</h2>
+          <p>The motion controller and thermal chamber each had their own Ethernet connection. I wrote Python interfaces for both so the production suite could control the stand directly over TCP/IP without running the vendor’s application.</p>
+          <h3>Motion controller</h3>
+          <p>I used the controller’s ASCII command for checking all faults as a handshake. A response confirmed communication. I then implemented the documented commands for readiness, status, velocity, acceleration and movement.</p>
+          <p>After a move command, the controller returned <code>&gt;</code>. That acknowledgment alone couldn’t tell me whether the table had reached the requested condition. Checking the table’s status was a separate step.</p>
+          <h3>Thermal chamber</h3>
+          <p>I used SCLOOP commands on the second connection to program temperature profiles, including ramps and dwells. I also built a standalone graphical interface so I could operate the table directly during development and troubleshooting.</p>
+        </section>
+
+        <section id="outcome">
+          <h2>Production results</h2>
+          <p>Automating the rotation sequence saved roughly an hour per gyroscope test and removed the manual handling between steps. I also integrated the IMU test into the same suite. I haven’t yet measured the time savings for that test.</p>
+          <p>I took the stand from the first controller interface through production deployment. The suite reads the current test requirements document (TRD), and I wrote the operating and troubleshooting guides for the people running the stand.</p>
+        </section>
+      </div>
     </div>
   </main>
   <footer><div class="wrap"><span>© 2026 Kyler Bock</span><a href="../index3.html">Portfolio home</a></div></footer>

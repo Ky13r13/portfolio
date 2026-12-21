@@ -127,6 +127,7 @@ main { overflow-x: clip; }
 /* ---------- Section headings ---------- */
 .featured { padding-top: clamp(70px, 9vw, 130px); }
 .section-heading { margin-bottom: clamp(30px, 4vw, 52px); }
+.coursework .section-heading { align-items: center; grid-template-columns: 1fr; }
 .section-heading h2, .contact h2 { font-size: clamp(2.65rem, 5.7vw, 5rem); line-height: 1; }
 
 /* ---------- Bento ---------- */
