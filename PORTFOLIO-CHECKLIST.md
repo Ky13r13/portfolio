@@ -10,7 +10,7 @@ Browser behavior, public access, file contents and claims still need review. Use
 
 - [ ] Open the exact URL from the résumé in a signed-out mobile browser. Confirm it lands on the portfolio. The local entry is `index.html`, so check the domain root separately.
 - [ ] Give someone 15 seconds on the homepage. Ask which roles you want, what you built and how they would reach you. Record anything they missed.
-- [ ] Compare job titles, dates, locations, degrees, current projects and contact details with the résumé and LinkedIn. Keep the résumé off the public site for now.
+- [ ] Compare job titles, dates, locations, degrees, current projects and contact details with the résumé and LinkedIn. Publish only the approved PDF.
 - [ ] Clear employer and team material for public use, including the gyro cycle times. Check photos, screenshots, test data, CAD, source code, student information, PDF metadata and ZIP contents. Remove sensitive details and credit collaborators.
 - [ ] Confirm the deployment excludes private source trees, keys and local configuration. Check what visitors can download directly.
 
@@ -191,6 +191,7 @@ Update skill evidence with every confirmed résumé skill, project or course cha
 - [ ] Maze rover · Depth-first search → `projects/maze-car.html#search`
 - [x] Email Kyler → `mailto:` built by `assets/portfolio.js` from `data-email-*` (masked from scrapers)
 - [x] LinkedIn → [https://www.linkedin.com/in/kyler-b-2bb276214/](https://www.linkedin.com/in/kyler-b-2bb276214/)
+- [x] Résumé (PDF) → `Kyler_Bock_Resume.pdf`
 - [x] GitHub profile → [Ky13r13](https://github.com/Ky13r13)
 
 **Embedded media**

@@ -19,7 +19,7 @@ The [homepage](portfolio-source/index.html) includes a skip link, KB home link, 
 | [AI & Agent Development](portfolio-source/index.html#ai) | Glass dashboard screenshots, interactive file check, Claude SDK GUI, simulated permission request and repository links |
 | [Demos](portfolio-source/index.html#demos) | Blackjack, Pet Simulator, Grading Calculator and Survival RPG |
 | [Skills & tools](portfolio-source/index.html#skills) | Four branches, zoom and fit controls, skill ratings where supplied, evidence dialogs and links to coursework |
-| [Contact](portfolio-source/index.html#contact) | Email, LinkedIn and GitHub, followed by the footer |
+| [Contact](portfolio-source/index.html#contact) | Email, [résumé PDF](portfolio-source/Kyler_Bock_Resume.pdf), LinkedIn and GitHub, followed by the footer |
 
 ## Pages
 
