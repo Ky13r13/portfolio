@@ -6,7 +6,6 @@
   const svg = map.querySelector('svg');
   const evidence = map.querySelector('.map-evidence');
   const source = document.querySelector('.skill-panels');
-  const colors = ['#76dbcc', '#efbb82', '#a7b6ff', '#e5a6dc'];
   let zoom = 1;
   let focusedBranch = -1;
   const core = world.querySelector('.map-core');
@@ -51,7 +50,7 @@
   }
 
   const branches = [...source.children].map((panel, index) => {
-    const color = colors[index];
+    const color = 'var(--accent)';
     const label = node('button', 'map-branch', panel.querySelector('h3').textContent);
     label.type = 'button';
     label.setAttribute('aria-pressed', 'false');

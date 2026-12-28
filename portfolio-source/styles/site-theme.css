@@ -1,25 +1,17 @@
-/* Shared color, type, and navigation. Load after the base and liquid styles. */
-:root {
-  --ink: #080911;
-  --panel: #111320;
-  --line: #2a2d40;
-  --glass-edge: #ffffff24;
-  --glass: var(--panel);
-  --highlight: inset 0 1px 0 #ffffff07;
-  --pane-shadow: 0 20px 50px -28px #000;
-  --tile-radius: 3px;
-}
-
+/* Shared navigation and reading layout */
+h1, h2 { font-family: var(--display); font-weight: 500; }
+.case-main h1 { font-size: clamp(2.5rem, 6vw, 5rem); letter-spacing: normal; line-height: 1.06; overflow-wrap: anywhere; }
+.case-main h2 { letter-spacing: normal; line-height: 1.15; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 html { background: var(--ink); }
 body { font-family: var(--sans); -webkit-font-smoothing: antialiased; }
-::selection { background: var(--indigo); color: #fff; }
-h2 { font-weight: 600; letter-spacing: -.055em; }
+h2 { letter-spacing: normal; }
 footer { background: var(--ink); border-color: var(--line); }
 footer a { text-decoration: none; }
 footer a:hover { color: var(--accent); }
 
 .site-header {
-  top: 0; padding: 0; background: #09090bf0; border-bottom: 1px solid var(--line);
+  top: 0; padding: 0; background: var(--ink); border-bottom: 1px solid var(--line);
   transition: background-color .25s;
 }
 .site-header.is-scrolled { background: var(--ink); }
@@ -27,11 +19,11 @@ footer a:hover { color: var(--accent); }
   padding: 0; min-height: 62px; border: 0; border-radius: 0;
   background: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none;
 }
-.brand span { background: #19191f; border: 1px solid var(--line); border-radius: 3px; box-shadow: none; }
+.brand span { color: var(--accent); background: var(--panel); border: 1px solid var(--line); border-radius: var(--tile-radius); box-shadow: none; }
 .header-inner nav a { color: var(--muted); }
 .header-inner nav a:hover, .header-inner nav a.is-current { color: var(--text); text-decoration: underline; }
 .nav-contact { border: 0; padding: 0; background: none; }
-.motion-toggle { background: transparent; border-color: var(--line); border-radius: 3px; }
+.motion-toggle { background: transparent; border-color: var(--line); border-radius: var(--tile-radius); }
 
 .case-main .label { color: var(--accent); }
 .case-main .case-lead { color: var(--muted); }
@@ -59,4 +51,16 @@ footer a:hover { color: var(--accent); }
   .header-inner { padding-block: 6px; }
   .header-inner nav { flex-wrap: wrap; justify-content: end; }
   .course-files li { grid-template-columns: minmax(0, 1fr); }
+}
+
+::selection { background: var(--accent); color: var(--ink); }
+.button.primary, .model-switch button[aria-pressed=true] {
+  background: var(--accent); color: var(--ink); border-color: transparent;
+}
+.case-nav a:hover { color: var(--accent); }
+.case-main .evidence-figure { background: var(--panel); border: 1px solid var(--line); }
+
+/* Match the diagrams' #AFA5FF strokes to the #98B9D6 accent, keeping labels neutral. */
+img:is([src$="/rate-table.webp"], [src$="/pallet-concept.webp"], [src$="/actuator-workflow.webp"]) {
+  filter: saturate(.522) hue-rotate(-40.6deg) brightness(1.0372);
 }
