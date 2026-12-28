@@ -66,3 +66,12 @@ footer a:hover { color: var(--accent); }
 img:is([src$="/rate-table.webp"], [src$="/pallet-concept.webp"], [src$="/actuator-workflow.webp"]) {
   filter: saturate(.522) hue-rotate(-40.6deg) brightness(1.0372);
 }
+
+.last-updated {
+  display: block;
+  margin-block: 8px 16px;
+  font-size: .875rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.role-details .last-updated, #course-list .last-updated { margin-bottom: 0; }

@@ -12,6 +12,10 @@
     return element;
   }
 
+  const dateFormat = new Intl.DateTimeFormat('en-US', {
+    month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC'
+  });
+
   const sections = coursework.subjects.map(({ id, title, courses }) => {
     const jump = append(nav, 'a', title);
     jump.href = '#' + id;
@@ -38,6 +42,10 @@
         work.href = course.url;
         work.className = 'course-work';
       }
+      const note = append(row, 'small', 'Last updated ');
+      note.className = 'last-updated';
+      const date = append(note, 'time', dateFormat.format(new Date(course.updated)));
+      date.dateTime = course.updated;
       return { row, terms: normalize([title, course.code, course.name, course.description, links.textContent].join(' ')) };
     });
     return { section, jump, rows };

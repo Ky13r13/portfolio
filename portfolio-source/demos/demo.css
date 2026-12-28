@@ -57,3 +57,11 @@ textarea { resize: vertical; font-family: ui-monospace, monospace; }
 .pet-stats { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin: 0 0 .75rem; }
 .pet-stats div { display: flex; align-items: baseline; gap: .35rem; }
 .pet-stats dd { margin: 0; font-weight: 600; }
+
+.last-updated {
+  display: block;
+  margin-block: 8px 16px;
+  color: var(--muted);
+  font-size: .875rem;
+}
+header .last-updated { margin-inline: 4%; }
