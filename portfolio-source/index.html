@@ -79,8 +79,8 @@
           </a>
           <a class="side-card" href="projects/desk-robot.html">
             <span class="label">Current project</span>
-            <strong>Local LLM desk robot <span aria-hidden="true">→</span></strong>
-            <span class="card-summary">I’m giving a desk assistant expressive OLED eyes and a rotating base. I plan to run its language model locally on my GTX 1050 Ti.</span>
+            <strong>ESP32 desk robot <span aria-hidden="true">→</span></strong>
+            <span class="card-summary">I’m testing the robot’s motion sensor by sending readings to my desktop over Wi-Fi.</span>
           </a>
         </nav>
       </div>
@@ -233,11 +233,11 @@
         <h3>More projects</h3>
         <div class="side-grid">
           <a class="side-card" href="projects/desk-robot.html">
-            <img src="assets/visuals/desk-eyes.svg" alt="OLED eye designs in reading order, neutral, happy, dizzy and angry" loading="lazy">
+            <img src="assets/visuals/desk-telemetry.svg" alt="IMU readings sent through the ESP32 to a desktop" loading="lazy">
             <div class="card-meta"><span class="label">Robotics / In progress</span><span class="card-date"><time datetime="2026-11">Nov 2026</time></span></div>
-            <strong>Local LLM desk robot</strong>
-            <span class="card-summary">I’m building a desk robot that turns in place with a servo and shows four expressions on an OLED screen.</span>
-            <ul class="card-skills" role="list" aria-label="Skills"><li>MicroPython</li><li>ESP32-CAM</li><li>Servo control</li></ul>
+            <strong>ESP32 desk robot</strong>
+            <span class="card-summary">I used an ESP32 to send acceleration and angular velocity data to a Python receiver over Wi-Fi.</span>
+            <ul class="card-skills" role="list" aria-label="Skills"><li>MicroPython</li><li>ESP32</li><li>I²C</li></ul>
           </a>
           <a class="side-card" href="projects/pedal.html">
             <img class="pedal-preview" src="assets/pedal/breadboard.jpg" alt="Gain and distortion pedal prototype wired on a breadboard" loading="lazy">
@@ -614,12 +614,12 @@ public:
               <summary>Materials selection &amp; testing</summary>
               <ul><li><a href="#workflow-materials">Terran Orbital · COTS parts for a development unit</a></li></ul>
             </details></div>
-          <div id="skills-electrical" class="skill-panel"><h3>Electrical</h3><details data-skill="circuits"><summary>Analog circuits &amp; measurement <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/pedal.html#debug" data-image="assets/pedal/breadboard.jpg">Gain &amp; distortion pedal</a></li></ul></details>
-            <details data-skill="embedded"><summary>Embedded sensors &amp; motor control <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/maze-car.html" data-image="assets/maze-car/build-ultrasonic.webp">Maze-solving robot</a></li><li><a href="projects/imu-gimbal.html" data-image="assets/imu-gimbal/build-soldering.webp">Two-axis IMU gimbal</a></li><li><a href="projects/desk-robot.html#motion">Desk robot · Joystick and servo control</a></li></ul></details>
+          <div id="skills-electrical" class="skill-panel"><h3>Electrical</h3><details data-skill="circuits"><summary>Analog circuits &amp; measurement <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/pedal.html#debug" data-image="assets/pedal/breadboard.jpg">Distortion pedal · Troubleshooting with a multimeter</a></li></ul></details>
+            <details data-skill="embedded"><summary>Embedded sensors &amp; motor control <span class="skill-rating" title="Self-assessed proficiency">4/5</span></summary><ul><li><a href="projects/maze-car.html" data-image="assets/maze-car/build-ultrasonic.webp">Maze-solving robot</a></li><li><a href="projects/imu-gimbal.html" data-image="assets/imu-gimbal/build-soldering.webp">Two-axis IMU gimbal</a></li><li><a href="projects/desk-robot.html#motion">Desk robot · IMU readings</a></li></ul></details>
             <details><summary>Feedback control &amp; PID tuning <span class="skill-rating" title="Self-assessed proficiency">3/5</span></summary><ul><li><a href="projects/imu-gimbal.html" data-image="assets/imu-gimbal/build-soldering.webp">Two-axis IMU gimbal</a></li></ul></details>
-            <details><summary>ESP32-CAM</summary><p>I used an Arduino Uno as a USB-to-serial bridge to program the ESP32-CAM for the gimbal.</p><ul><li><a href="projects/imu-gimbal.html#debug" data-image="assets/imu-gimbal/build-soldering.webp">ESP32 communication</a></li><li><a href="projects/desk-robot.html#concept">Desk robot · OLED expressions</a></li></ul></details>
+            <details><summary>ESP32-CAM</summary><p>I used an Arduino Uno as a USB-to-serial bridge to program the ESP32-CAM for the gimbal.</p><ul><li><a href="projects/imu-gimbal.html#debug" data-image="assets/imu-gimbal/build-soldering.webp">ESP32 communication</a></li></ul></details>
             <details data-skill="firmware"><summary>Arduino firmware</summary><p>The maze rover’s Arduino sketch turned serial commands into motor actions and ultrasonic readings.</p><ul><li><a href="projects/maze-car.html#architecture" data-image="assets/maze-car/build-ultrasonic.webp">Maze rover firmware</a></li></ul></details>
-            <details><summary>I²C sensor debugging</summary><p>I used a bus scanner while bringing up the gimbal’s IMU.</p><ul><li><a href="projects/imu-gimbal.html#scan-excerpt" data-image="assets/imu-gimbal/build-soldering.webp">ESP32 I²C scanner</a></li><li><a href="projects/desk-robot.html#telemetry">Desk robot · ICM-20948 identity check</a></li></ul></details></div>
+            <details><summary>I²C sensor debugging</summary><p>I used a bus scanner while bringing up the gimbal’s IMU.</p><ul><li><a href="projects/imu-gimbal.html#scan-excerpt" data-image="assets/imu-gimbal/build-soldering.webp">ESP32 I²C scanner</a></li><li><a href="projects/desk-robot.html#motion">Desk robot · ICM-20948 identity check</a></li></ul></details></div>
           <div id="skills-software" class="skill-panel"><h3>Software</h3><details data-skill="python"><summary>Python &amp; test automation <span class="skill-rating" title="Self-assessed proficiency">5/5</span></summary>
               <p>I wrote Python replacements for LabVIEW tests from the test requirements. I’m familiar with LabVIEW.</p>
               <p>Other tools I use include Linux, NumPy, SciPy, pandas and Matplotlib.</p>

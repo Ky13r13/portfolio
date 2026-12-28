@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">ICM-20948 to ESP32 via I²C, then to a desktop via Wi-Fi and UDP</title>
+  <rect width="640" height="360" fill="#101720"/>
+  <g fill="#182936" stroke="#70cfca" stroke-width="2">
+    <rect x="22" y="135" width="166" height="90" rx="10"/>
+    <rect x="250" y="135" width="140" height="90" rx="10"/>
+    <rect x="452" y="135" width="166" height="90" rx="10"/>
+    <path d="M188 180h58m-10-8 10 8-10 8m154-8h58m-10-8 10 8-10 8" fill="none"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle" font-size="25" fill="#f0fbff">
+    <text x="105" y="189">ICM-20948</text><text x="320" y="189">ESP32</text><text x="535" y="189">Desktop</text>
+    <g fill="#86e3da" font-size="21">
+      <text x="219" y="113">I²C</text><text x="421" y="113">Wi-Fi / UDP</text>
+      <text x="320" y="274">Acceleration (g)  ·  Angular velocity (°/s)</text>
+    </g>
+  </g>
+</svg>

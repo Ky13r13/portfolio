@@ -21,7 +21,7 @@
   </defs>
   <rect width="1120" height="760" fill="#f8f9fc"/>
   <text x="36" y="51" class="head">LM324 distortion pedal</text>
-  <text x="1084" y="49" text-anchor="end" class="small">Proposed circuit · Verify against breadboard</text>
+  <text x="1084" y="49" text-anchor="end" class="small">Proposed circuit</text>
   <path class="rule" d="M36 76H1084M36 480H1084M435 503V730"/>
 
   <!-- Non-inverting stage. Only the inverting node joins the feedback path. -->
