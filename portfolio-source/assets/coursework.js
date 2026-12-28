@@ -53,7 +53,7 @@ const coursework = (() => {
       ['ME 220', 'Dynamics', 'Analyzed how forces, energy and momentum govern the motion of particles and rigid bodies.', 'dynamics mechanics'],
       ['ME 304', 'Mechanics of materials', 'Stress, strain, beam bending and deflection.', 'structures loads'],
       ['ME 314', 'Mechanical component design', 'Sized a torsion-bar suspension in MATLAB and checked gear and shaft stresses for an aircraft accessory drive.', 'loads matlab modeling', 'me314.html', 'Design reports and MATLAB'],
-      ['ME 490 / ME 490W', 'Senior design · Two semesters', 'I led a five-person team that designed, machined and tested a transparent flow chamber for silicone aneurysm models. We compared hydrogel stiffness with brain tissue data.', 'cad prototyping printing materials measurement communication', '../projects/bio-mim.html', 'Chamber, test data and report']
+      ['ME 490 / ME 490W', 'Senior design — Two semesters', 'I led a five-person team that designed, machined and tested a transparent flow chamber for silicone aneurysm models. We compared hydrogel stiffness with brain tissue data.', 'cad prototyping printing materials measurement communication', '../projects/bio-mim.html', 'Chamber, test data and report']
     ]],
     ['materials', 'Materials and manufacturing', [
       ['CHEM 202', 'Chemistry for engineers', 'Related atomic structure, chemical bonds and reactions to the behavior of engineering materials.', 'materials'],
@@ -79,11 +79,11 @@ const coursework = (() => {
       ['ME 330', 'Mechatronics laboratory', 'Used analog-to-digital conversion to sample signals and programmed a microcontroller to drive a DC motor.', 'embedded firmware instruments']
     ]],
     ['physics', 'Physics and astronomy', [
-      ['PHYS 195', 'Principles of physics · Mechanics', 'Applied Newton’s laws and conservation of energy and momentum to moving systems.', 'mechanics dynamics'],
+      ['PHYS 195', 'Principles of physics — Mechanics', 'Applied Newton’s laws and conservation of energy and momentum to moving systems.', 'mechanics dynamics'],
       ['PHYS 195L', 'Mechanics laboratory', 'Compared motion measurements with predictions from mechanics.', 'measurement mechanics'],
-      ['PHYS 196', 'Principles of physics · Electricity and magnetism', 'Analyzed fields, electric potential, currents and magnetic induction.', 'fields circuits'],
+      ['PHYS 196', 'Principles of physics — Electricity and magnetism', 'Analyzed fields, electric potential, currents and magnetic induction.', 'fields circuits'],
       ['PHYS 196L', 'Electricity and magnetism laboratory', 'Measured electrical quantities and compared circuit behavior with predictions.', 'circuits measurement'],
-      ['PHYS 197', 'Principles of physics · Waves and modern physics', 'Studied wave motion, light propagation, thermodynamics and relativity.', 'optics thermal'],
+      ['PHYS 197', 'Principles of physics — Waves and modern physics', 'Studied wave motion, light propagation, thermodynamics and relativity.', 'optics thermal'],
       ['PHYS 197L', 'Waves and optics laboratory', 'Compared measured wave and optical behavior with physical models.', 'optics measurement'],
       ['PHYS 350', 'Classical mechanics', 'Equations of motion, symmetry and conservation laws.', 'mechanics equations'],
       ['PHYS 354', 'Modern physics', 'Modeled how the maximum energy of emitted electrons changes with incident light frequency.', 'photoelectric radiation matlab'],

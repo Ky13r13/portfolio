@@ -21,7 +21,7 @@
   display: inline-block;
   padding: 5px 10px;
   border: 1px solid #64ddff55;
-  border-radius: 6px;
+  border-radius: var(--tile-radius);
   background: #42cfff0e;
 }
 .oxy .stack { margin: 18px 0; color: var(--text); }
@@ -84,7 +84,7 @@
 .oxy .pose-films video {
   display: block;
   height: auto;
-  border-radius: 8px;
+  border-radius: var(--tile-radius);
   border: 1px solid var(--line);
 }
 .oxy .pose-films figcaption { color: var(--muted); }

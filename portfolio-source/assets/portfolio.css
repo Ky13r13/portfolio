@@ -10,7 +10,7 @@
   --sans: var(--font);
   --display: var(--font);
   --mono: var(--font);
-  --tile-radius: 4px;
+  --tile-radius: 0;
   --glass-edge: var(--line);
   --glass: var(--panel);
 }
@@ -215,7 +215,7 @@ footer .wrap { display: flex; justify-content: space-between; padding-block: 22p
 .model-switch button[aria-pressed=true]:hover { color: var(--panel); }
 .gallery-tools { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
 .carousel-controls { display: flex; gap: 8px; }
-.carousel-controls button { cursor: pointer; border: 1px solid var(--glass-edge); border-radius: 50%; background: var(--glass); color: var(--text); width: 44px; height: 44px; display: grid; place-content: center; }
+.carousel-controls button { cursor: pointer; border: 1px solid var(--glass-edge); border-radius: 0; background: var(--glass); color: var(--text); width: 44px; height: 44px; display: grid; place-content: center; }
 .carousel-controls span { font: 1.9rem/1 var(--sans); transform: translateY(-2px); }
 .carousel-controls button:disabled { opacity: .35; cursor: default; }
 .carousel-controls button:hover:enabled { border-color: var(--accent); }

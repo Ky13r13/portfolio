@@ -41,7 +41,7 @@
     const courses = node('ul', 'map-courses');
     for (const course of skill.courses) {
       const item = document.createElement('li');
-      const link = node('a', '', course.code + ' · ' + course.name);
+      const link = node('a', '', course.code + ' — ' + course.name);
       link.href = 'classes/curriculum-skills.html#' + course.slug;
       item.append(link);
       courses.append(item);
@@ -88,8 +88,8 @@
         const heading = node('h3', '', name);
         heading.id = 'skill-evidence-title';
         const meta = node('p', 'map-meta', label.textContent);
-        if (rating) meta.append(' · Self-rated ' + rating);
-        if (row.classList.contains('course-only')) meta.append(' · Coursework');
+        if (rating) meta.append(' — Self-rated ' + rating);
+        if (row.classList.contains('course-only')) meta.append(' — Coursework');
         const content = [...row.children].filter(el => el !== summary).map(el => el.cloneNode(true));
         const body = evidence.querySelector('.map-evidence-body');
         body.replaceChildren(meta, heading, ...content);

@@ -3,7 +3,7 @@
 .curriculum label { font-weight: 600; font-size: .95rem; }
 #course-search {
   display: block; margin: 8px 0; width: 100%; padding: 12px; color: var(--text);
-  background: var(--panel); border: 1px solid #585667; border-radius: 8px; font: inherit;
+  background: var(--panel); border: 1px solid #585667; border-radius: var(--tile-radius); font: inherit;
 }
 #course-search:focus-visible { outline: 2px solid var(--accent); }
 #course-count { font-size: .88rem; margin: 6px 0 14px; }
@@ -19,10 +19,9 @@
 .course-skills { display: flex; flex-wrap: wrap; gap: 8px; }
 .course-skills a {
   display: inline-flex; align-items: center; gap: 7px; padding: 7px 10px;
-  font-size: .86rem; line-height: 1.35; border: 1px solid #474554; border-radius: 7px;
+  font-size: .86rem; line-height: 1.35; border: 1px solid #474554; border-radius: var(--tile-radius);
   text-decoration: none; background: var(--panel); color: var(--text);
 }
-.course-skills a::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--branch); flex: none; }
 .course-skills a:hover { border-color: var(--branch); }
 .mechanical { --branch: #76dbcc; }
 .electrical { --branch: #efbb82; }

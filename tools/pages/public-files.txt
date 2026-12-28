@@ -186,6 +186,7 @@ text  projects/washer-hose-fitting.html
 text  styles/bio-mim.css
 text  styles/claude-sdk-gui.css
 text  styles/curriculum.css
+text  styles/frames.css
 text  styles/me314.css
 text  styles/oxiranyl.css
 text  styles/project-detail.css

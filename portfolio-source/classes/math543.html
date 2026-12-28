@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050506">
-  <title>Numerical matrix analysis · Kyler Bock</title>
+  <title>Numerical matrix analysis — Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
   <link rel="stylesheet" href="../styles/site-theme.css">
@@ -19,7 +19,7 @@
   <main id="main" class="case-main">
     <p class="label accent">MATH 543 / Graduate numerical methods</p>
     <h1>Numerical matrix analysis</h1>
-    <p class="case-lead">Python and MATLAB experiments on how rounding and small input changes affect matrix factorizations, least-squares solutions, and computed eigenvalues.</p>
+    <p class="case-lead">I used Python and MATLAB to study how rounding affects matrix calculations.</p>
     <div class="reading-layout">
       <nav class="case-nav" aria-label="On this page">
         <a href="#overview">Course overview</a>
@@ -44,7 +44,7 @@
           </nav>
 
         <article class="course-assignment" id="hw2">
-          <h3>HW 2 · Singular value decomposition</h3>
+          <h3>HW 2 — Singular value decomposition</h3>
           <p>I used NumPy to factor small square and rectangular matrices into left singular vectors, singular values, and right singular vectors. The plots connect points on a unit circle to their images under each matrix, showing how the singular directions stretch.</p>
           <p>For a rank-deficient example, a zero singular value collapses one direction. The image of the circle becomes a line segment.</p>
           <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW2/Math543_HW2_Complete_KylerBock.pdf">HW 2 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW2/HW%202.py" download>Download Python script</a></div>
@@ -55,7 +55,7 @@
         </article>
 
         <article class="course-assignment" id="hw3">
-          <h3>HW 3 · Classical Gram–Schmidt</h3>
+          <h3>HW 3 — Classical Gram–Schmidt</h3>
           <p>I implemented classical Gram–Schmidt in Python and tested it on 3×3, 5×5, and 251×251 matrices. The checks measure whether the columns of Q are orthonormal and whether QR reconstructs the input matrix.</p>
           <p>Comparing with NumPy’s QR routine exposed a sign ambiguity: flipping a column of Q and the corresponding row of R leaves the product intact. The nearly dependent test case illustrates why a small reconstruction error alone does not establish that Q is orthogonal.</p>
           <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW3/M543_Hw3.pdf">HW 3 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW3/HW3-GS-Process.py" download>Download Python script</a></div>
@@ -66,7 +66,7 @@
         </article>
 
         <article class="course-assignment" id="qr">
-          <h3>HW 4 · Modified Gram–Schmidt</h3>
+          <h3>HW 4 — Modified Gram–Schmidt</h3>
           <p>I compared classical and modified Gram–Schmidt on sampled monomials and on a test matrix with decaying scales. The first experiment compares the discrete QR basis with continuous Legendre polynomials. The second checks how far the diagonal of R follows the expected decay before rounding error dominates.</p>
           <p>A separate exercise examines an upper-bidiagonal Toeplitz matrix and its computed inverse, using heat maps to compare their structure.</p>
           <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW4/M543_Hw_4.pdf">HW 4 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW4/HW4.py" download>Download Python script</a></div>
@@ -77,7 +77,7 @@
         </article>
 
         <article class="course-assignment" id="hw5">
-          <h3>HW 5 · Spectra of random matrices</h3>
+          <h3>HW 5 — Spectra of random matrices</h3>
           <p>I sampled 100 scaled Gaussian matrices per size in MATLAB, from 8×8 through 512×512. I plotted their complex eigenvalues and compared distributions for the spectral radius, the 2-norm, and the smallest singular value.</p>
           <p>As the matrices grew, the eigenvalue cloud became more circular. The box plots show the spectral radius clustering near 1 while the 2-norm moves toward 2. The report also considers what changes for triangular matrices, whose eigenvalues are their diagonal entries.</p>
           <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW5/M543_Hw5.pdf">HW 5 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW5/hw5.m" download>Download MATLAB script</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW5/HW5.py" download>Download Python script</a></div>
@@ -88,7 +88,7 @@
         </article>
 
         <article class="course-assignment" id="conditioning">
-          <h3>HW 6 · Least squares and conditioning</h3>
+          <h3>HW 6 — Least squares and conditioning</h3>
           <p>I used MATLAB’s symbolic tools to compute the pseudoinverse and projection matrix for a 3×2 system with nearly identical columns. I then perturbed the data vector and the matrix separately along directions associated with the smallest singular value and compared the resulting changes in the fitted coefficients.</p>
           <p>A second experiment used evenly spaced points to build Vandermonde matrices of increasing polynomial degree. The condition-number plot shows why adding more terms can make the coefficients harder to compute reliably.</p>
           <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW6/hw6complete.pdf">HW 6 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW6/hw6.m" download>Download MATLAB script</a></div>
@@ -99,7 +99,7 @@
         </article>
 
         <article class="course-assignment" id="hw65">
-          <h3>HW 6.5 · Growth during elimination</h3>
+          <h3>HW 6.5 — Growth during elimination</h3>
           <p>I used Gaussian elimination with partial pivoting on matrices drawn from normal and uniform distributions. Scatter plots track the growth factor with matrix size, and density plots show how much it varies across samples at fixed sizes.</p>
           <p>The reported samples show larger growth factors as matrix size increases. The normal samples have a wider spread in parts of the experiment, which illustrates why a typical result and an occasional large result are both worth measuring.</p>
           <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW6.5/hw_6_5.pdf">HW 6.5 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW6.5/homework6_5_FIXED.m" download>Download MATLAB script</a></div>
@@ -110,7 +110,7 @@
         </article>
 
         <article class="course-assignment" id="hw7">
-          <h3>HW 7 · Eigenvalue algorithms and sensitivity</h3>
+          <h3>HW 7 — Eigenvalue algorithms and sensitivity</h3>
           <p>I implemented Householder reduction to upper Hessenberg form and compared it with MATLAB’s <code>hess</code>. I also tested Rayleigh quotient iteration on a symmetric matrix against <code>eig</code> and compared the norm of the matrix exponential with the trend suggested by the eigenvalues.</p>
           <p>The perturbation experiment plots Bauer–Fike disks around the original eigenvalues. The disks connect the size of an input perturbation and the conditioning of the eigenvectors to how far eigenvalues can move.</p>
           <div class="course-file-links"><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW7/hw_7-2.pdf">HW 7 report (PDF)</a><a href="../assets/math-543/MATH%20-%20543%20-%20Numerical%20Matrix%20analysis/HW7/hw7.m" download>Download MATLAB script</a></div>
@@ -122,7 +122,7 @@
         </section>
 
         <section id="eigen">
-          <h2>Final project · Eigenvalue recovery</h2>
+          <h2>Final project — Eigenvalue recovery</h2>
           <p>I built symmetric and nonsymmetric 20×20 test matrices in MATLAB, reduced them to Hessenberg form, and ran QR iteration with Wilkinson shifts. I recorded the relative eigenvalue errors and iteration counts, then used inverse iteration and Rayleigh quotients to check selected eigenpairs. The inverse-iteration solves can become nearly singular when the shift is close to an eigenvalue.</p>
           <p>The symmetric construction preserves the prescribed values of 3, 6, and so on up to 60. The nonsymmetric script takes the real part after a complex similarity transform, which can change the spectrum. MATLAB’s eigenvalues for the resulting matrix provide a better reference for that case.</p>
           <ul class="course-files">

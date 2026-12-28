@@ -1,9 +1,13 @@
+@import "../styles/frames.css";
+
 :root {
   color-scheme: dark;
   font-family: system-ui, sans-serif;
   color: #faf9ff;
   background: #09090b;
-  --accent: #7d84f5;
+  --accent: #98B9D6;
+  --ink: #171917;
+  --panel: #232622;
   --muted: #c4c2cd;
   --line: #35343e;
 }
@@ -17,12 +21,12 @@ main { width: min(100% - 2rem, 45rem); margin: auto; padding-block: clamp(2rem, 
 h1 { font-size: clamp(2.8rem, 9vw, 5rem); line-height: 1; letter-spacing: -.06em; margin: .5em 0 .15em; }
 .intro { color: var(--muted); margin: 0 0 1.75rem; }
 
-.table { background: #121216; border: 1px solid var(--line); border-radius: .6rem; padding: clamp(1rem, 4vw, 1.5rem); }
+.table { background: #121216; border: 1px solid var(--line); border-radius: 0; padding: clamp(1rem, 4vw, 1.5rem); }
 .table + .table { margin-top: 1rem; }
 h2 { font-size: 1rem; margin: 0 0 .75rem; }
 .console-output {
   max-height: min(22rem, 46vh); overflow: auto; overflow-wrap: anywhere;
-  border: 1px solid var(--line); border-radius: .25rem;
+  border: 1px solid var(--line); border-radius: 0;
   background: #060607; color: #f2f1ff; margin: 0; padding: .85rem;
   font: .9rem/1.65 ui-monospace, monospace; tab-size: 3; white-space: pre-wrap;
 }
@@ -31,7 +35,7 @@ h2 { font-size: 1rem; margin: 0 0 .75rem; }
 .controls { display: flex; flex-wrap: wrap; gap: .6rem; }
 button {
   min-height: 44px; min-width: 5rem; padding: .45rem .9rem; border: 1px solid var(--line);
-  border-radius: .25rem; background: #211f2a; color: inherit; font: 600 1rem/1.3 system-ui, sans-serif;
+  border-radius: 0; background: #211f2a; color: inherit; font: 600 1rem/1.3 system-ui, sans-serif;
 }
 button:enabled { cursor: pointer; }
 .primary:enabled { background: #4939bd; color: #fff; }
@@ -43,7 +47,7 @@ form button { justify-self: start; }
 label { display: block; font-weight: 600; }
 input, textarea, select {
   width: 100%; min-height: 44px; padding: .55rem .65rem; margin-top: .25rem;
-  border: 1px solid var(--line); border-radius: .25rem;
+  border: 1px solid var(--line); border-radius: 0;
   color: inherit; background: #09090b; font: inherit;
 }
 textarea { resize: vertical; font-family: ui-monospace, monospace; }

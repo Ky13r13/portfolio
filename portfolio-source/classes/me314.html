@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050506">
-  <title>Mechanical component design · Kyler Bock</title>
+  <title>Mechanical component design — Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
   <link rel="stylesheet" href="../styles/site-theme.css">
@@ -27,7 +27,7 @@
           <span class="label accent">Individual report</span>
           <h2>Torsion-bar suspension</h2>
           <p>I used MATLAB to size a hollow steel torsion bar and check how the suspension would handle peak wheel loads and repeated travel.</p>
-          <strong>Open report · PDF, 35 pages ↗</strong>
+          <strong>Open report — PDF, 35 pages ↗</strong>
         </div>
       </a>
       <a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Gearbox%20Group%20Design/ME%20314%20GEARBOX%20FINAL%20DESIGN%20REPORT%20.pdf#page=6">
@@ -36,7 +36,7 @@
           <span class="label accent">Team report</span>
           <h2>Aircraft accessory gearbox</h2>
           <p>Our team designed a gear train to drive three pumps and a generator at different speeds within a fixed housing and a 260 lbf weight limit.</p>
-          <strong>Open report · PDF, 72 pages ↗</strong>
+          <strong>Open report — PDF, 72 pages ↗</strong>
         </div>
       </a>
     </div>
@@ -52,7 +52,7 @@
       </ul>
       <h3>How much torque does the bar carry?</h3>
       <p>The lever moves between 47° and 51° relative to a 45° starting position. That gives 2° and 6° of twist. I used the hollow bar’s polar moment of inertia (<code>J_tbar</code>) and the steel’s shear modulus (<code>material.G</code>) to calculate torque at both positions.</p>
-      <figure class="matlab"><figcaption>MAIN.m · Lines 125–135</figcaption>
+      <figure class="matlab"><figcaption>MAIN.m — Lines 125–135</figcaption>
         <pre tabindex="0" aria-label="MATLAB source lines 125 through 135"><code>L= 145;
 Lever = 15; <i>%in</i>
 deg_nom = 45;
@@ -67,11 +67,11 @@ T2 = (theta_min * <b>material.G</b> * J_tbar) / L;  <i>% corresponds to minimum 
       </figure>
       <h3>Checking repeated loads</h3>
       <p>I combined bending and torsional stresses separately for the alternating and mean loads. The modified Goodman calculation compares those stresses with the corrected endurance limit (<code>Se</code>) and ultimate tensile strength (<code>Sut</code>).</p>
-      <figure class="matlab"><figcaption>MAIN.m · Lines 200–201</figcaption>
+      <figure class="matlab"><figcaption>MAIN.m — Lines 200–201</figcaption>
         <pre tabindex="0" aria-label="MATLAB source lines 200 through 201"><code>sigma_a_eq = <b>sqrt</b>(sigma_a^2 + 3*tau_a^2);
 sigma_m_eq = <b>sqrt</b>(sigma_m^2 + 3*tau_m^2);</code></pre>
       </figure>
-      <figure class="matlab"><figcaption>MAIN.m · Lines 215–216</figcaption>
+      <figure class="matlab"><figcaption>MAIN.m — Lines 215–216</figcaption>
         <pre tabindex="0" aria-label="MATLAB source lines 215 through 216"><code>fatigue_FOS2 = ((sigma_a_eq / <b>Se</b>) + (sigma_m_eq / <b>Sut</b>))^-1;
 display(fatigue_FOS2)</code></pre>
       </figure>
@@ -81,8 +81,8 @@ display(fatigue_FOS2)</code></pre>
       <p>I modeled how wheel loads travel through the axle, torsion bar, splines, bearing-support lug, and fixed coupling. The report separates static checks at peak load from fatigue checks for repeated service. The modeled axle has a reported design factor of safety of 2.25.</p>
       <p>I chose a hollow 4140 steel bar with a 1.25-inch outside diameter and a 0.55-inch bore. The report gives a peak torque of <strong>1,916 in·lbf</strong>. The bearing support lug had the lower fatigue safety factor of the two locations I checked, <strong>3.73</strong> compared with <strong>4.49</strong> at the spline.</p>
       <div class="report-pages">
-        <a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Torsion%20Bar%20Individual%20Design/ME_314_SPRING_2025_INDIVIDUAL_REPORT.pdf#page=7"><img loading="lazy" src="../assets/me-314/previews/torsion.webp" alt=""><strong>Torque and fatigue results</strong>PDF · Page 7 ↗</a>
-        <a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Torsion%20Bar%20Individual%20Design/ME_314_SPRING_2025_INDIVIDUAL_REPORT.pdf#page=8"><img loading="lazy" src="../assets/me-314/previews/fatigue.webp" alt=""><strong>Stress–life curve</strong>PDF · Page 8 ↗</a>
+        <a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Torsion%20Bar%20Individual%20Design/ME_314_SPRING_2025_INDIVIDUAL_REPORT.pdf#page=7"><img loading="lazy" src="../assets/me-314/previews/torsion.webp" alt=""><strong>Torque and fatigue results</strong>PDF — Page 7 ↗</a>
+        <a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Torsion%20Bar%20Individual%20Design/ME_314_SPRING_2025_INDIVIDUAL_REPORT.pdf#page=8"><img loading="lazy" src="../assets/me-314/previews/fatigue.webp" alt=""><strong>Stress–life curve</strong>PDF — Page 8 ↗</a>
       </div>
 
       <figure class="evidence-figure">
@@ -104,8 +104,8 @@ display(fatigue_FOS2)</code></pre>
         <figcaption>Team report, Figures 7–8. The assembly view shows the gear train in three dimensions, and the drawing documents the housing dimensions.</figcaption>
       </figure>
       <div class="report-pages">
-        <a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Gearbox%20Group%20Design/ME%20314%20GEARBOX%20FINAL%20DESIGN%20REPORT%20.pdf#page=11"><img loading="lazy" src="../assets/me-314/previews/layout.webp" alt=""><strong>Gear layout inside the housing</strong>PDF · Page 11 ↗</a>
-        <a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Gearbox%20Group%20Design/Accessory%20Shaft%20Fatigue%20Calculations%20.pdf#page=1"><img loading="lazy" src="../assets/me-314/previews/shaft.webp" alt=""><strong>Handwritten shaft fatigue checks</strong>PDF · Page 1 ↗</a>
+        <a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Gearbox%20Group%20Design/ME%20314%20GEARBOX%20FINAL%20DESIGN%20REPORT%20.pdf#page=11"><img loading="lazy" src="../assets/me-314/previews/layout.webp" alt=""><strong>Gear layout inside the housing</strong>PDF — Page 11 ↗</a>
+        <a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Gearbox%20Group%20Design/Accessory%20Shaft%20Fatigue%20Calculations%20.pdf#page=1"><img loading="lazy" src="../assets/me-314/previews/shaft.webp" alt=""><strong>Handwritten shaft fatigue checks</strong>PDF — Page 1 ↗</a>
       </div>
       <ul class="course-files">
         <li><strong>Team gearbox design report</strong><span class="course-file-links"><a href="../assets/me-314/ME%20-%20314%20-%20Mechanical%20Component%20Design/ME%20314%20-%20Gearbox%20Group%20Design/ME%20314%20GEARBOX%20FINAL%20DESIGN%20REPORT%20.pdf">Read gearbox report (PDF)</a></span></li>

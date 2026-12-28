@@ -1,0 +1,32 @@
+/* Four one-pixel rules. The gaps are fixed even when the box grows. */
+html body :is(
+  .table, .console-output, .table button, .table input, .table select, .table textarea,
+  .brand span, .button, .tags span, .tile, .agent-preview, .model-stage,
+  .cad-tools button, .tile-cad .model-switch button, .carousel-controls button,
+  .skill-map, .map-toolbar button, .map-branch, .map-skill,
+  .map-evidence, .map-evidence a, .map-evidence form button,
+  .case-nav, .case-main .evidence-figure, .project-code, .request-panel,
+  .matlab, .report-pages a, .design-reports a, .merge-badge, .captures,
+  .curriculum input, .curriculum select, .course-skills a
+) {
+  --edge: color-mix(in srgb, var(--muted) 52%, transparent);
+  --rule: linear-gradient(var(--edge), var(--edge));
+  border: 1px solid transparent;
+  border-radius: 0;
+  background-image: var(--rule), var(--rule), var(--rule), var(--rule);
+  background-repeat: no-repeat;
+  background-origin: border-box;
+  background-position: center top, center bottom, left center, right center;
+  background-size: calc(100% - 10px) 1px, calc(100% - 10px) 1px,
+                   1px calc(100% - 10px), 1px calc(100% - 10px);
+  background-clip: border-box;
+}
+html body :is(.button, button, .course-skills a, .map-evidence a, .agent-preview):is(:hover, :focus-visible, [aria-pressed="true"]) {
+  --edge: var(--accent);
+}
+html body .table button.primary, html body .button.primary, html body .tile-cad .model-switch button[aria-pressed="true"] {
+  --edge: var(--accent);
+  background-color: var(--ink);
+  color: var(--accent);
+}
+html body .button.primary:hover { background-color: var(--panel); }

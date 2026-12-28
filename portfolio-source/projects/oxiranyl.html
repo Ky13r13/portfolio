@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050506">
-  <title>Oxiranyl · 3D Molecular Docking &amp; Thermal Density Visualization · Kyler Bock</title>
+  <title>Oxiranyl — Molecular docking viewer — Kyler Bock</title>
   <link rel="stylesheet" href="../assets/portfolio.css">
   <link rel="stylesheet" href="../assets/liquid/surface.css">
   <link rel="stylesheet" href="../styles/site-theme.css">
@@ -28,9 +28,9 @@
     <div class="overview">
       <div>
         <span class="merge-badge">Merged Open-Source Contribution</span>
-        <h1>Oxiranyl <span>3D Molecular Docking &amp; Thermal Density Visualization</span></h1>
-        <p class="case-lead">I ported Oxiranyl’s browser-based viewer to Rust and compiled it into a standalone Windows executable. I then built an interactive heatmap and a 3D density cloud to compare 26 saved molecular poses across six runs.</p>
-        <p class="stack">Rust · Vulkan · CUDA · wgpu · WGSL · JavaScript · Metal</p>
+        <h1>Oxiranyl <span>Molecular docking viewer</span></h1>
+        <p class="case-lead">I ported the viewer to Rust for Windows and added two ways to compare 26 molecular poses.</p>
+        <p class="stack">Rust, Vulkan, CUDA, wgpu, WGSL, JavaScript, Metal</p>
         <a class="button primary" href="https://github.com/Snifim/oxiranyl/pull/2">View Merged Pull Request ↗</a>
       </div>
       <div class="captures" role="group" aria-label="Compare Oxiranyl screenshots">
@@ -70,11 +70,11 @@
       <div class="pose-films">
         <figure>
           <video controls playsinline muted preload="none" width="896" height="560" poster="../assets/oxiranyl/sticks.webp" src="../assets/oxiranyl/sticks.mp4" aria-label="Rotating ABL pocket with 26 imatinib stick models" aria-describedby="sticks-caption"></video>
-          <figcaption id="sticks-caption"><strong>Stick models</strong> · The thicker pink bonds mark run 1, rank 2.</figcaption>
+          <figcaption id="sticks-caption"><strong>Stick models</strong> — The thicker pink bonds mark run 1, rank 2.</figcaption>
         </figure>
         <figure>
           <video controls playsinline muted preload="none" width="896" height="560" poster="../assets/oxiranyl/cloud.webp" src="../assets/oxiranyl/cloud.mp4" aria-label="Rotating ABL pocket with a thermal density cloud" aria-describedby="cloud-caption"></video>
-          <figcaption id="cloud-caption"><strong>Thermal density cloud</strong> · The same pink pose stays visible inside the volume.</figcaption>
+          <figcaption id="cloud-caption"><strong>Thermal density cloud</strong> — The same pink pose stays visible inside the volume.</figcaption>
         </figure>
       </div>
       <button class="button secondary compare-poses" type="button" hidden>Play both views</button>
@@ -83,9 +83,9 @@
     <section>
       <h2>Docking scores and spatial overlap</h2>
       <div class="key">
-        <div><h3>Color · local score</h3><div class="scale"><span>Lower</span><span>Higher</span></div>
+        <div><h3>Color shows local score</h3><div class="scale"><span>Lower</span><span>Higher</span></div>
           <p>Cyan marks a lower weighted mean AutoDock Vina score. Gold marks a higher one. Each region takes its color from the poses that pass through it.</p></div>
-        <div><h3>Opacity · spatial overlap</h3><div class="scale depth"><span>Fainter</span><span>Denser</span></div>
+        <div><h3>Opacity shows spatial overlap</h3><div class="scale depth"><span>Fainter</span><span>Denser</span></div>
           <p>Overlapping poses make the cloud more opaque. Looking through a deeper part of the cloud also increases opacity. Rotate the pocket to check the overlap from another angle.</p></div>
       </div>
       <h3 id="weighting">Gaussian weighting by nearest atom</h3>

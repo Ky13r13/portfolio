@@ -1,7 +1,7 @@
 .matlab, .report-pages a {
   background: var(--glass);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: var(--tile-radius);
   overflow: hidden;
 }
 .matlab { margin: 16px 0; }
@@ -43,12 +43,12 @@
   padding: 20px;
   background: var(--glass);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: var(--tile-radius);
   text-decoration: none;
   color: var(--text);
 }
 .design-reports a:hover { border-color: var(--accent); }
-.design-reports img { width: 100%; border-radius: 4px; }
+.design-reports img { width: 100%; border-radius: var(--tile-radius); }
 .design-reports h2 { margin: 6px 0; font-size: 1.45rem; line-height: 1.15; }
 .design-reports p { margin: 10px 0 14px; font-size: .97rem; color: var(--muted); }
 .design-reports strong { color: var(--accent); font-size: .9rem; }

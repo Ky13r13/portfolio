@@ -6,7 +6,7 @@
 .bio-intro { align-items: center; gap: clamp(24px, 4vw, 54px); }
 .bio h1 { font-size: clamp(2rem, 4.4vw, 4rem); text-wrap: balance; }
 .bio .case-lead { font-size: clamp(1.12rem, 1.6vw, 1.3rem); }
-.bio :is(.bio-intro, .bio-pair, .bio-process) img { width: 100%; height: auto; border-radius: 10px; }
+.bio :is(.bio-intro, .bio-pair, .bio-process) img { width: 100%; height: auto; border-radius: var(--tile-radius); }
 .bio figure a { display: block; }
 .bio .evidence-figure img { height: auto; }
 .bio .bio-intro img { box-shadow: var(--pane-shadow); }
@@ -35,7 +35,7 @@
   display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 24px; max-width: 880px; margin: 24px auto 48px;
 }
-.bio-documents img { margin-bottom: 12px; border-radius: 8px; }
+.bio-documents img { margin-bottom: 12px; border-radius: var(--tile-radius); }
 .bio-documents a:hover img { outline: 2px solid var(--accent); }
 .bio #deliverables h2 { margin-bottom: 20px; }
 .bio #poster .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }

@@ -50,7 +50,7 @@
 .landing-links .side-card strong span { color: var(--accent); }
 .landing-links .side-card:is(:hover, :focus-visible) strong { color: var(--accent); }
 
-.button { border-radius: 4px; }
+.button { border-radius: var(--tile-radius); }
 .button.secondary { background: transparent; border-color: var(--line); }
 .button.secondary:hover { border-color: var(--accent); }
 
@@ -159,7 +159,7 @@
 .cad-tools { display: flex; gap: 5px; }
 .cad-tools button, .tile-cad .model-switch button {
   padding: .4rem .7rem; min-height: 42px; min-width: 42px; border: 1px solid var(--line);
-  background: transparent; color: var(--muted); border-radius: 4px; font: 600 .94rem var(--sans); cursor: pointer;
+  background: transparent; color: var(--muted); border-radius: var(--tile-radius); font: 600 .94rem var(--sans); cursor: pointer;
 }
 .cad-tools button:not([data-view="reset"]) { font-size: 1.3rem; }
 .cad-tools button:hover, .tile-cad .model-switch button:hover { color: var(--text); border-color: var(--accent); }
@@ -179,7 +179,7 @@
   border: 1px solid var(--line); background: var(--line); transition: background .25s, border-color .25s;
 }
 .cad-list a:hover { background: var(--line); border-color: var(--line); }
-.cad-list img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 4px; background: var(--text); }
+.cad-list img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--tile-radius); background: var(--text); }
 .cad-copy { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .cad-list strong { font-size: clamp(1.1rem, 1.6vw, 1.4rem); letter-spacing: normal; }
 .cad-copy .card-summary { color: var(--muted); font-size: .92rem; line-height: 1.45; }
@@ -199,7 +199,7 @@
 }
 .career-projects a, .course-library a, .skill-card { position: relative; }
 .career-projects a, .course-library a, .skill-card, .education-overview, .roles { border-radius: var(--tile-radius); }
-.career-thumbnail, .course-thumbnail, .side-card img { border-radius: 4px; }
+.career-thumbnail, .course-thumbnail, .side-card img { border-radius: var(--tile-radius); }
 .side-card:hover, .career-projects a:hover, .course-library a:hover { border-color: var(--accent); box-shadow: none; }
 .career-projects a, .course-library a { transition: border-color .3s, translate .45s var(--ease-out), background .2s; }
 .side-card :is(img, .lint-preview) { width: 100%; height: auto; aspect-ratio: 1.9; object-fit: contain; background: var(--panel); margin-bottom: 10px; }
@@ -208,7 +208,7 @@
   display: grid;
   align-content: center;
   gap: 8px;
-  border-radius: 4px;
+  border-radius: var(--tile-radius);
 }
 .lint-preview > * { margin-inline: 6%; font: min(4.4cqi, 18px)/1.55 var(--font); }
 .lint-preview > span { color: var(--muted); }
