@@ -95,7 +95,7 @@ a43d256a003e257016c898f9bf6393c02675b404a5faa076df2332723287c8d2  assets/oxirany
 bd896230864354cac82bb6384b70eb4261c3de1c1427c91747cbfff57b5cc49d  assets/oxiranyl/thermal-leaders.webp
 eea9c6e3c8cb074e684011217467377613b74af9bb2df2bbb90e7a21cd9a7121  assets/oxiranyl/thermal-sticks.webp
 fb11746bf790b336a82b03973463853b987525092198aac553530c571bf523e8  assets/pedal/breadboard.jpg
-1874a02eed3f5dff2383aa6ce7cdd14e7ca8f56fcaddc8d665646074ebeaa36e  assets/pedal/lm324-pedal.svg
+b57beff85b8ba6d20a4251ebc2fbfa742c5d4fe36e6502133d220b5d5ba6e1f2  assets/pedal/lm324-pedal.svg
 text  assets/permission-demo.js
 text  assets/portfolio.css
 text  assets/portfolio.js
@@ -119,7 +119,7 @@ afe3806ce26211d9c1df4fb8882164420fd278f0b834be4c867ba66d5fbc9cb6  assets/showcas
 text  assets/skills.css
 text  assets/skills.js
 2039b70922bf0d91f903dfe32598a91515f6556d3497e6077769284d7b8bf842  assets/visuals/actuator-workflow.webp
-954f2cfb3389c870c1d42dacd9fffd0a21e3fd44f73388f8409209be4ebffa1d  assets/visuals/desk-eyes.svg
+365b545250efd270c4b4f88cd754c31a0547fc444c0fbe74eab960e3d166bab9  assets/visuals/desk-telemetry.svg
 83f2d36a32886a320f309d790c4cb510e7eed6d949d04690df08bfe2c7734cea  assets/visuals/gearbox-layout.webp
 97a042931b70e61cfdcaf22dcc1191709efb863bd4a01390bad81bef47d02a88  assets/visuals/gimbal-wiring.webp
 af00a10ba5cf751ee68618e202c4198883f77557c3ae4ec99427f8e351d4e050  assets/visuals/headlight-ring.mp4
